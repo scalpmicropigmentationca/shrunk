@@ -25,8 +25,11 @@ with sync_playwright() as p:
         tap("b.textContent.trim()==='Start'");t=time.time()
         g.wait_for_function("document.querySelector('.cz22')?.getAttribute('aria-label')",timeout=40000);c=g.evaluate("[...document.querySelectorAll('.cz22')].map(e=>e.getAttribute('aria-label'))")
         say('notice','code shown in %.1fs, as planned: %s'%(time.time()-t,c==[CODE]))
-        tap(r"/^Go! · 2/.test(b.textContent.trim())",480);say('notice','friend is in');g.wait_for_timeout(6000)
-        tap(r"/^Go!/.test(b.textContent.trim())")
+        
+        for i in range(480):
+            if g.evaluate(r"[...document.querySelectorAll('button')].some(b=>/^Go! · 2/.test(b.textContent.trim()))"):break
+            g.wait_for_timeout(1000)
+        say('notice','friend is in');g.wait_for_timeout(8000);tap(r"/^Go!/.test(b.textContent.trim())")
         g.wait_for_timeout(3000);g.evaluate("[...document.querySelectorAll('button')].find(b=>/^(START|Start|Continue)/.test(b.textContent.trim())&&b.offsetWidth)?.click()")
         for i in range(9):
             g.wait_for_timeout(10000)
@@ -41,8 +44,9 @@ with sync_playwright() as p:
                 if m=='p+' or(on and time.time()-t>1):break
             if m=='p+':ok=1;break
             if 'No game' not in txt:say('warning','try failed after %.0fs: %s'%(time.time()-t,txt))
-            g.wait_for_timeout(6000)
-            if not g.evaluate("!!document.querySelector('#ty18 input')?.offsetWidth"):tap("/Type your friend.s code/.test(b.textContent)",20)
+            g.wait_for_timeout(5000)
+            if g.evaluate("!!document.querySelector('.c14')?.offsetWidth"):tap("b.classList.contains('c14')&&b.textContent===%s"%json.dumps(G));g.wait_for_timeout(2500)
+            tap("/Type your friend.s code/.test(b.textContent)",20)
         if not ok:say('error','JOIN FAIL');raise SystemExit(1)
         T=time.time()-t;g.wait_for_timeout(1500);l=g.evaluate("[...document.querySelectorAll('#pk28 button')].filter(b=>b.disabled).map(b=>b.textContent)");g.evaluate("[...document.querySelectorAll('#pk28 button')].find(b=>b.textContent==='Dog').click()")
         say('notice','joined in %.1fs, locked %s, %s'%(T,l,g.evaluate(STAT)));v=[]
