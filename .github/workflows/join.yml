@@ -1,0 +1,28 @@
+name: two computers join
+on: {push: {branches: [join-test]}}
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    strategy:
+      fail-fast: false
+      matrix:
+        game: [Run, Multiplayer, Hide & Seek]
+        net: [cell, strict]
+        side: [host, join]
+    name: ${{ matrix.game }} / ${{ matrix.net }} / ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: make the network as bad as a phone abroad
+        env: {NET: "${{ matrix.net }}"}
+        run: |
+          D=$(ip route show default | awk '{print $5}' | head -1)
+          sudo modprobe sch_netem || (sudo apt-get install -yq linux-modules-extra-$(uname -r) >/dev/null && sudo modprobe sch_netem) || true
+          sudo iptables -I OUTPUT 1 -o lo -j ACCEPT
+          sudo iptables -I OUTPUT 2 -p udp --dport 53 -j ACCEPT
+          if [ "$NET" = cell ]; then sudo iptables -I OUTPUT 3 -p udp --dport 3478 -j ACCEPT; sudo iptables -I OUTPUT 4 -p udp -j DROP; else sudo iptables -I OUTPUT 3 -p udp -j DROP; fi
+          sudo tc qdisc replace dev $D root netem delay 120ms 25ms loss 2% rate 4mbit && echo "::notice::slow line on" || echo "::warning::no slow line"
+      - run: python3 test.py
+        env: {GAME: "${{ matrix.game }}", NET: "${{ matrix.net }}", SIDE: "${{ matrix.side }}", RUN: "${{ github.run_id }}"}
