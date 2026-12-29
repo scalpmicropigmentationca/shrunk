@@ -1,5 +1,5 @@
 
-// ======== CERES: RECESS. Dodgeball and Kickball, three against three. Nobody is ever sent off: a hit is a point, and everybody keeps playing ========
+// ======== VESTA: RECESS. Dodgeball and Kickball, three against three. Nobody is ever sent off: a hit is a point, and everybody keeps playing ========
 // Dodgeball: walk over a ball to pick it up, press to throw, press just before a ball lands to catch it. First to 5 wins a round, two rounds win the match.
 // Kickball: press as the ball rolls in, then run. Every base is a point. Fielders pick the ball up and throw it at the runner; standing on a base is safe.
 const PG76={dodge:3,kick:4},BS76=[[0,3.9],[6.6,-.2],[0,-4.1],[-6.6,-.2]],pl76=()=>pick([1,-1]);
@@ -31,8 +31,8 @@ function tickD76(S,V,dt){
 // ---- kickball
 function turn76(S){const V=S.vs,K=V.kb,t=K.in&1,L=V.f.filter(p=>p.tm===t),H=L.filter(vHum),Q=H.length?H:L;K.k=Q[K.ord[t]++%Q.length];Object.assign(K,{t:0,ph:'pit',ms:0,nb:1,sc:0,ov:0,hd:null,ht:0,fly:0,go:0});let i=0,j=0;
  for(const p of V.f){p.hb=null;p.sw=p.st=0;p.vx=p.vz=0;p.ch=0;if(p===K.k)Object.assign(p,{x:-.1,z:4.75,yaw:Math.PI});else if(p.tm===t)Object.assign(p,{x:(i%2?1:-1)*(3.6+(i>>1)*1.6),z:4.8,yaw:Math.PI,i:i++});else Object.assign(p,{x:[0,4.4,-4.4,2.4,-2.4,0][j%6],z:[-1.1,-2.6,-2.6,-.6,-.6,-3.6][j%6],yaw:0,j:j++})}
- ball76(V);if(vHum(K.k))setTimeout(()=>TM===S&&V.kb?.ph==='pit'&&cute2('Your turn! Kick!'),500)}
-function ball76(V){Object.assign(V.b,{x:0,y:1.6,z:-.2,vx:0,vy:0,vz:0,big:0});V.kb.ph='pit';V.kb.t=0;V.kb.thr=-1}
+ kbl76(V);if(vHum(K.k))setTimeout(()=>TM===S&&V.kb?.ph==='pit'&&cute2('Your turn! Kick!'),500)}
+function kbl76(V){Object.assign(V.b,{x:0,y:1.6,z:-.2,vx:0,vy:0,vz:0,big:0});V.kb.ph='pit';V.kb.t=0;V.kb.thr=-1}
 function boot76(S,p,au){const V=S.vs,K=V.kb,b=V.b,big=p.gg>=1,hu=vHum(p),q=au?.3:1-Math.min(1,Math.abs(b.z-p.z+.9)/1.9),a=clamp((p.ix||0)*.95+(R()-.5)*(hu?.35:1.5),-1.15,1.15),v=big?21:9+q*6.5;if(big)p.gg=0;else gig7(p,.34);b.vx=Math.sin(a)*v;b.vz=-Math.cos(a)*v*.8;b.vy=big?9:5.5+q*4;b.y=Math.max(b.y,.9);b.big=big?1.2:0;b.q=1;K.ph='run';K.t=0;K.fly=1;p.hd=1;if(!p.sw)p.sw=.4;tPuff(b.x,b.y,b.z,big?30:14,big?1:0);squeak9(p.c,.06);nt75(big?[196,392,784]:[220,440],.07,45);if(hu)cute2('Run to the bases!')}
 const safe76=(K,p)=>BS76.some((q,i)=>i>0&&i<K.nb&&Math.hypot(p.x-q[0],p.z-q[1])<1.35);
 function over76(S,why){const V=S.vs,K=V.kb;if(K.ov)return;K.ov=1;K.t=0;K.ph='done';const p=K.k;if(why==='out'){p.st=.8;p.vy=5;p.on=0;tPuff(p.x,p.y+1.3,p.z,30,1);note(150,.2,.07,'triangle');giggle(p.c&1);if(vHum(p))cute2(K.sc?'Tagged! '+K.sc+(K.sc>1?' points!':' point!'):'Tagged! Next time!');for(const q of V.f)if(q.tm!==p.tm)q.ch=1.2}else{for(const q of V.f)if(q.tm===p.tm)q.ch=1.4;if(why==='home'){fanfare();tPuff(p.x,p.y+2,p.z,44,1);if(vHum(p))cute2('Home run!')}}}
@@ -45,7 +45,7 @@ function botK76(S,p,dt){const V=S.vs,K=V.kb,b=V.b,r=K.k,big=big75(),ez=1-Math.mi
  const dx=x-p.x,dz=z-p.z,d=Math.hypot(dx,dz);p.ix=d>.3?dx/d*k:0;p.iz=d>.3?dz/d*k:0}
 function tickK76(S,V,dt){const K=V.kb,b=V.b;if(!V.f.includes(K.k)){turn76(S);return}const p=K.k;V.cl=80*(1-K.n/K.to);if(V.ph!=='go'){for(const q of V.f)q.bo=0;b.y=1.6+Math.sin(S.t*3)*.1;return}K.t+=dt;K.tt=Math.max(0,(K.tt||0)-dt);
  if(K.ph==='pit'){b.y=1.6+Math.sin(S.t*4)*.12;if(K.t>1.1){K.ph='rol';K.hs=0;b.y=.8;b.vz=(big75()?6.6:4.4)-K.ms*.7;note(260,.1,.04,'triangle')}}
- else if(K.ph==='rol'){b.y=.8;b.z+=b.vz*dt;if(b.z>SZ+.2){K.ms++;tPuff(b.x,.8,SZ,10);if(K.ms>1)K.au=1;ball76(V)}else if(K.au&&b.z>p.z-.9){K.au=0;boot76(S,p,1)}}
+ else if(K.ph==='rol'){b.y=.8;b.z+=b.vz*dt;if(b.z>SZ+.2){K.ms++;tPuff(b.x,.8,SZ,10);if(K.ms>1)K.au=1;kbl76(V)}else if(K.au&&b.z>p.z-.9){K.au=0;boot76(S,p,1)}}
  for(const q of V.f){if(q.bo&&q.st<=0){if(K.hd===q&&K.ph==='run')throwK76(S,q);else if(q===p&&q.sw<=0){q.sw=.4;q.hd=0;note(300,.08,.03,'triangle')}}q.bo=0}
  if(K.ph==='rol'&&p.sw>.05&&!p.hd&&Math.hypot(b.x-p.x,b.z-p.z)<2.3){K.au=0;boot76(S,p)}
  if(K.ph==='run'||K.ph==='done'){if(K.hd){const h=K.hd;if(!V.f.includes(h))K.hd=null;else{b.x=h.x+Math.sin(h.yaw)*.6;b.z=h.z+Math.cos(h.yaw)*.6;b.y=h.y+2.9;b.vx=b.vy=b.vz=0}}else{b.vy-=20*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;b.z+=b.vz*dt;if(b.y<.8){if(b.vy<-3){b.q=.7;note(110,.08,.045,'triangle')}b.y=.8;b.vy=Math.abs(b.vy)*.55;if(b.vy<1)b.vy=0;K.fly=0;K.thr=-1;const f=Math.exp(-dt*(b.vy?5:1.4));b.vx*=f;b.vz*=f}if(Math.abs(b.z)>SZ){b.z=Math.sign(b.z)*SZ;b.vz*=-.55;K.fly=0}if(Math.abs(b.x)>SX){b.x=Math.sign(b.x)*SX;b.vx*=-.55;K.fly=0}}}
