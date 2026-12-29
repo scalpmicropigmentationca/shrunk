@@ -5839,7 +5839,7 @@ function pads(){let l=[];try{l=[...navigator.getGamepads?.()||[]].filter(g=>g&&g
    if(S.hub===1&&sol9?.w.isConnected){if(sx||R||Lf)sol9.turn(Math.round(sol9.to)+(sx||(R?1:-1)));if(X)sol9.pick();if(Q)sol9.pick(1);if(O)$('hm').click();if(op)$('sk').querySelector('.st22')?.click();return}return nav44(sx,sy,X,O)}
   if(!D||D.home||D.menu||D.end||D.pack||S&&S.ph==='end'||SK&&SK.ph==='end'||D.sky&&SY?.ph==='end'||$('vs7')&&!$('vs7').hidden||$('td7')&&!$('td7').hidden)return D||!$('dash').hidden?nav44(sx,sy,X,O||op):0;
   if(op){$('hm').click();return}
-  if(D.team&&S?.ph==='play'){if(l.length>1&&S.st===4&&S.loc!==2&&!tnet&&i===1&&any){S.loc=2;teamUI()}const n=IN4[S.loc===2?i:0];if(S.loc!==2&&i)return;
+  if(D.team&&S?.ph==='play'){if(l.length>1&&S.st===4&&S.loc!==2&&!tnet&&i===1&&any){S.loc=2;teamUI()}if(S.st===10&&i===1&&any&&S.lv74?.sm?.length>1)S.lv74.two=1;const n=IN4[S.loc===2?i:0];if(S.loc!==2&&i)return;
    if(S.st===5){PD.q.x=x;PD.q.z=z;PD.q.h=b(0)?1:0;PD.q.e=b(2)?1:0;PD.q.last=nw;KEYS.j=b(0)?1:0;st.k5=1;if(Q)act40(all4()[ld4()],ld4());if(T)chg43();return}
    if(x||z||st.m){const d=Math.max(1,Math.hypot(x,z));n.x=x/d;n.z=z/d}st.m=!!(x||z);if(X)n.a++;n.h=b(0)?1:0;if(Q)n.c++;n.ch=b(2)?1:0;
    if(S.st===10)return;if(S.st===6){if(T)wg48.hidden||wg48.click();return}if(S.st===7){if(O||R||Lf)n.bn=(n.bn||0)+1;n.bh=b(1)||b(5)||b(7)||b(4)||b(6)?1:0;return}
@@ -6632,9 +6632,34 @@ function startLv(){const S=TM;stay21();Object.assign(S,{hub:0,pn:null,gm:'lava',
  S.lv74={f:[],hm:[],r:1,sd:1+ri(9999),ph:'in',T:0,men:0,ly:-4.2,kp:{},pom:[],pt:2,cam:null,wn:null,gl:1};S.lv74.b=course74(S.lv74);S.lv74.best=PF.lv74||null;crew74(S);S.p=S.lv74.f;S.lv74.f.forEach((p,i)=>home74(p,i));teamUI();tn74([262,330,392,523,659],100)}
 const home74=(p,i=TM.lv74.f.indexOf(p))=>{const n=TM.lv74.f.length;p.x=n>1?-3.4+6.8*i/(n-1):0;p.y=1.5+i*.4;p.z=(i%2)*.9-.2;p.on=0;p.vx=p.vy=p.vz=0};
 // everyone who joined is on the mountain, all the time. Back from a nap? Your flag and your crown time are still yours
-function crew74(S){const V=S.lv74,H=awake20().slice(0,12);if(H.join()===V.hj)return;V.hj=H.join();V.hm=H;for(const p of V.f)if(!H.includes(p.c)){V.kp[p.c]={fg:p.fg,T:p.T};tPuff(p.x,p.y+1,p.z,20,1)}
+function crew74(S){const V=S.lv74,H=awake20().slice(0,12),hj=H.map(c=>c+(rem21(c)?'r':'')).join()+(V.two?'+2':'');if(hj===V.hj)return;V.hj=hj;V.hm=H;for(const p of V.f)if(!H.includes(p.c)){V.kp[p.c]={fg:p.fg,T:p.T};tPuff(p.x,p.y+1,p.z,20,1)}
  V.f=V.f.filter(p=>H.includes(p.c));for(const c of H)if(!V.f.some(p=>p.c===c)){const p=mk74(c);Object.assign(p,V.kp[c]||{});V.f.push(p);const b=safe74(p);if(p.fg||V.ly>-1){p.x=b.cx;p.y=b.cy+3}else home74(p);tPuff(p.x,p.y,0,26,1);squeak9(c,.06)}
- S.p=V.f;S.hm=H;const L=H.filter(c=>!rem21(c));S.loc=L.length>1?2:1;V.lc=L}
+ S.p=V.f;S.hm=H;const L=H.filter(c=>!rem21(c));V.sm=L;V.lc=L.slice(0,V.two?2:1);S.loc=V.lc.length>1?2:1;V.bt=L.slice(V.lc.length);V.i0=V.i1=null}
+// ---- everybody you add who has no kid holding them plays by themselves (Joe, 29 Dec 2026). They climb, slap and want the crown, but they dawdle,
+// they trip, and their crown fills slowly, so a kid who keeps going wins. Player one's stick and buttons stay exactly the same however many join
+const isB74=p=>!!TM.lv74?.bt?.includes(p.c);
+function bots74(S,V,dt){if(V.sm?.[0]!==undefined)NZ.id[V.sm[0]]=0;for(const c of V.bt||[])NZ.id[c]=0;V.bs=Math.max(0,(V.bs??(yR()?9:5))-dt);V.bb=Math.max(0,(V.bb||0)-dt);if(!V.bt?.length)return;
+ const hu=V.f.filter(p=>!isB74(p)),hy=Math.max(-9,...hu.map(p=>p.y)),up=V.f.filter(p=>isB74(p)&&p.y>TI74*3+.6).length;for(const p of V.f)if(isB74(p))bot74(p,dt,V,hy,up)}
+function bot74(p,dt,V,hy,up){const lil=yR(),m=p.m74||={w:.3+R()*1.2,sl:3+R()*4,wu:0,at:null,tg:null,fp:0,tp:0,wx:0};p.ix=p.iz=p.ja=p.bo=0;m.sl-=dt;
+ if(V.ph!=='go'){m.w=.2+R()*1.3;m.tg=null;m.wu=0;return}if(p.fl||p.tb>0){m.tg=null;m.wu=0;m.fp=0;m.tp=0;return}
+ // the big hand: first a look, a squeak and a little squash, so there is time to hop away or slap first
+ if(m.wu>0){const o=lF74(m.at);if(o)p.yaw=Math.atan2(o.x-p.x,(o.z-p.z)*.5+.01);m.wu-=dt;if(m.wu<=0){m.wu=0;if(o&&!o.fl&&Math.abs(o.x-p.x)<3.2)p.bo=1;m.sl=(lil?6:4)+R()*4;if(o&&!isB74(o))V.bs=(lil?10:7)+R()*3}return}
+ if(p.on&&m.sl<=0&&p.cd<=0&&V.ct>4){let o=null,d=2.7;for(const q of V.f){if(q===p||q.fl||q.tb>0||q.iv>0||Math.abs(q.y-p.y)>1.5||(isB74(q)?V.bb>0||p.b?.f===undefined:V.bs>0||q.b?.k!=='top'))continue;const e=Math.abs(q.x-p.x);if(e<d){d=e;o=q}}if(o){if(isB74(o))V.bb=lil?5:3.5;m.at=o.c;m.wu=lil?.75:.55;p.sq=.5;note(240,.16,.03,'triangle');return}m.sl=.4}
+ if(p.on&&p.b){const b=p.b;m.tg=null;m.fp=0;
+  if(b.k==='top'){if(!m.tp)p.iv=Math.max(p.iv,lil?1.2:1.1);m.tp+=dt;if(Math.abs(m.wx-p.x)<.4||R()<dt*.4)m.wx=(R()-.5)*5.4;p.ix=Math.sign(m.wx-p.x)*.42;p.iz=Math.sin(TM.t*1.3+p.c)*.3;
+   // had a good turn up here? A happy cannonball off the side, and the top is free again
+   if(m.tp>(lil?9:14)+p.c%5){m.tp=0;m.w=1+R()*2;m.fp=2;m.dv=p.x<0?-1:1}if(m.fp===2)p.ja=1;return}
+  m.tp=0;m.w-=dt*(V.ly>p.y-3.2?4:p.y>hy+6?.4:p.y<hy-3?(lil?4:6):1);const t=V.b[b.i+1];if(!t)return;if(t.k==='top')m.w=Math.min(m.w,lil?.35:.1);
+  if(b.f===3&&up>=(lil?2:3)&&V.ly<p.y-1.5)m.w=Math.max(m.w,.5+R());
+  if(b.g||t.no||m.w>0){const e=b.cx+Math.sin(TM.t*.9+p.c*2)*b.w*.24-p.x;if(Math.abs(e)>.3)p.ix=Math.sign(e)*.35;return}
+  if(t.k==='top')p.iv=Math.max(p.iv,lil?1.2:1.3);p.ja=1;p.ix=Math.sign(t.cx-p.x)*.95;m.tg=t;m.fp=R()<(p.y<hy-3?.02:lil?.12:.08)?1:0;m.w=(lil?.6:.3)+R()*(lil?.9:.6);return}
+ if(m.fp===2){p.ix=m.dv;return}
+ let t=m.tg;if(!t||t.no||p.y<t.cy-3.4){const h=p.y+(p.vy>0?p.vy*p.vy/G74/2:0)-.2;t=null;for(const q of V.b)if(!q.no&&q.cy<=h&&Math.abs(q.cx-p.x)<5.5&&(!t||q.cy>t.cy))t=q;if(!t)return;if(p.vy<2)m.tg=t}
+ const e=t.cx-p.x;if(Math.abs(e)>.25)p.ix=clamp(e/.9,-.95,.95)*(m.fp?.3:1);if(Math.abs(p.ix)<.2&&Math.abs(e)>.25)p.ix=Math.sign(e)*.2;if(!m.fp&&!p.dj&&p.vy<.5&&p.y<t.cy+.05)p.ja=1}
+// two kids really sharing one phone? One small button gives the second plushie its own stick. A second controller does it by itself
+const k74=document.createElement('button');k74.id='kd74';k74.hidden=true;k74.setAttribute('aria-label','Second kid on this phone');{const c=document.createElement('style');c.textContent='#dash #w4 #kd74{left:auto;top:max(14px,var(--st));right:max(14px,var(--sr));width:auto;height:44px;padding:0 16px;border-radius:22px;font:700 17px "Baloo 2","Trebuchet MS",sans-serif;color:#2b3a6b;background:#b9d3f3;border:2px dashed #fff;opacity:.92}';document.head.append(c)}$('w4').append(k74);
+k74.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();const V=TM?.lv74;if(!V)return;V.two=V.two?0:1;for(const q of IN4)q.x=q.z=0;note(V.two?784:523,.14,.05,'triangle')});
+function kid74(S,V){k74.hidden=!(V.sm?.length>1);const t=V.two?'1 kid':'2 kids';if(k74.textContent!==t)k74.textContent=t}
 // the best flag you have, and never one the lava already covers: a slow climber gets carried UP, so nobody can be locked out
 const safe74=p=>{const V=TM.lv74,F=V.b.filter(b=>b.f!==undefined&&b.f<4);return F.find(b=>b.f===Math.max(p.fg,F.find(b=>b.cy>V.ly+1)?.f??3))||F.at(-1)};
 const near74=(p,r=1e9)=>{let b=null,m=r;for(const o of TM.lv74.f){if(o===p||o.fl)continue;const d=Math.hypot(o.x-p.x,(o.z-p.z)*.8,(o.y-p.y)*1.1);if(d<m){m=d;b=o}}return b};
@@ -6642,9 +6667,9 @@ const near74=(p,r=1e9)=>{let b=null,m=r;for(const o of TM.lv74.f){if(o===p||o.fl
 const fling74=(p,x,y,T=.95,h=3.4)=>{p.fl={t:0,T,x0:p.x,y0:p.y,z0:p.z,x,y,h};p.vx=p.vy=p.vz=0;p.on=0;p.b=null;p.tb=0};
 function lava74(p){const V=TM.lv74,b=safe74(p);p.go=1.7;p.hx=(p.hx||0)+1;V.sp={x:p.x,t:0};for(let i=0;i<3;i++)GFX.yarnFx?.('poof',p.x+(i-1)*.8,V.ly+.6,p.z+.4,'',1.7);GFX.yarnFx?.('conf',p.x,V.ly+1.2,p.z,'',1.2);boing74(.8);giggle(p.c&1);squeak9(p.c,.07);if(b.f>p.fg)p.fg=b.f;fling74(p,b.cx+((p.c*7)%5-2)*.9,b.cy+.4,1.05,Math.max(3.2,b.cy-p.y>12?2.4:4))}
 // ---- THE SLAP: a huge soft hand, a big boing, and head over heels you go
-function hit74(p,o){const V=TM.lv74,s=Math.sign(o.x-p.x)||(p.yaw<0?-1:1);o.vx=s*13;o.vy=8.6;o.vz=(o.z-p.z)*2;o.on=0;o.b=null;o.tb=.95;o.t0=.95;o.sd=s;o.iv=1.5;o.dj=0;o.sq=1;o.sl=0;o.jb=0;o.co=0;V.hits=(V.hits||0)+1;p.sq=.4;const x=(p.x+o.x)/2;tPuff(x,o.y+1.3,o.z,16);GFX.yarnFx?.('poof',x,o.y+1.2,o.z+.4,'',2);GFX.yarnFx?.('conf',x,o.y+1.4,o.z+.4,'',.9);V.pop={x,y:o.y+1.7,z:o.z+.5,t:0};boing74(1.15);squeak9(o.c,.08);setTimeout(()=>giggle(o.c&1),240)}
+function hit74(p,o){const V=TM.lv74,s=Math.sign(o.x-p.x)||(p.yaw<0?-1:1);const sf=isB74(p)&&!isB74(o)?yR()?.4:.62:1;o.vx=s*13*sf;o.vy=sf<1?7.2:8.6;o.vz=(o.z-p.z)*2;o.on=0;o.b=null;o.tb=.95;o.t0=.95;o.sd=s;o.iv=1.5;o.dj=0;o.sq=1;o.sl=0;o.jb=0;o.co=0;V.hits=(V.hits||0)+1;p.sq=.4;const x=(p.x+o.x)/2;tPuff(x,o.y+1.3,o.z,16);GFX.yarnFx?.('poof',x,o.y+1.2,o.z+.4,'',2);GFX.yarnFx?.('conf',x,o.y+1.4,o.z+.4,'',.9);V.pop={x,y:o.y+1.7,z:o.z+.5,t:0};boing74(1.15);squeak9(o.c,.08);setTimeout(()=>giggle(o.c&1),240)}
 function slap74(p){const V=TM.lv74;p.sl=.42;p.cd=.5;p.hd=0;const o=near74(p,3.6);if(o)p.yaw=Math.atan2(o.x-p.x,(o.z-p.z)*.5+.01);else if(Math.abs(p.yaw)<.3||Math.abs(p.yaw)>2.8)p.yaw=1.1;nz52?.(.05,.12,900);note(300,.12,.035,'triangle')}
-function swing74(p){const V=TM.lv74;p.hd=1;const s=Math.sin(p.yaw)<0?-1:1;for(const o of V.f){if(o===p||o.fl||o.iv>0)continue;const dx=o.x-p.x;if(Math.abs(dx)<3.1&&Math.abs(o.y-p.y)<2&&Math.abs(o.z-p.z)<2.6&&(dx*s>-.7))hit74(p,o)}
+function swing74(p){const V=TM.lv74;p.hd=1;const s=Math.sin(p.yaw)<0?-1:1;for(const o of V.f){if(o===p||o.fl||o.iv>0||isB74(p)&&!isB74(o)&&p.m74?.at!==o.c)continue;const dx=o.x-p.x;if(Math.abs(dx)<3.1&&Math.abs(o.y-p.y)<2&&Math.abs(o.z-p.z)<2.6&&(dx*s>-.7))hit74(p,o)}
  for(const m of V.pom)if(!m.of&&Math.abs(m.x-p.x)<3&&Math.abs(m.y-p.y-.7)<2.4){m.of=1;m.vx=Math.sign(m.x-p.x||s)*17;m.vy=11;boing74(1.5);tPuff(m.x,m.y,m.z,12,1);TM.stars++}
  for(const b of V.b)if(b.g&&Math.abs(b.cx-p.x)<3.4&&Math.abs(b.cy-p.y)<2.4){if(b.k==='egg'&&b.no&&!b.st)b.st=.01;if(b.k==='gift'&&!b.st&&b.cd<=0){b.st=.01;b.sl=1}}}
 // ---- what the steps get up to
@@ -6674,7 +6699,7 @@ function step74(p,dt,V){const S=TM,lk=V.ph==='in'&&V.T<V.lk;for(const k of['sl',
    const fl=V.b.filter(q=>q.f!==undefined&&q.cy<=b.cy).at(-1);if(fl&&fl.f>p.fg){p.fg=fl.f;p.ft=S.t;tn74([659,784,988,1319],95,.055);if(fl.f<4&&fl===b){p.vy=6.4;p.on=0;p.b=null;p.sp74=.4}p.ch=.6;GFX.yarnFx?.('conf',fl.cx+(fl.w/2-1),fl.cy+3,.2,'',1.8);if(fl.f===4){fanfare();TM.stars+=3}}}}
  if(Math.abs(p.x)>12){p.x=Math.sign(p.x)*12;p.vx*=-.4}
  // the crown clock only runs while YOU stand on top. Off you go? It waits. It never starts over
- p.cr=V.ph==='go'&&p.on&&p.b?.k==='top'&&!tb;if(p.cr){const a=p.T;p.T=Math.min(WIN74,p.T+dt);if(Math.floor(a/5)<Math.floor(p.T/5))note([523,587,659,784,880,1047][Math.floor(p.T/5)-1]||1047,.18,.05,'triangle');if(p.T>=WIN74&&!V.wn)won74(p)}
+ p.cr=V.ph==='go'&&p.on&&p.b?.k==='top'&&!tb;if(p.cr){const a=p.T;p.T=Math.min(WIN74,p.T+dt*(isB74(p)?(yR()?.35:.6)*(p.T>20?.25:1):1));if(Math.floor(a/5)<Math.floor(p.T/5))note([523,587,659,784,880,1047][Math.floor(p.T/5)-1]||1047,.18,.05,'triangle');if(p.T>=WIN74&&!V.wn)won74(p)}
  if(V.ph!=='end'&&p.y<V.ly+.2||p.y<-9)lava74(p)}
 function won74(p){const S=TM,V=S.lv74;V.wn=p.c;V.ph='end';V.T=0;V.pom=[];p.ch=99;fanfare();S.stars+=5;[0,350,700,1100,1700].forEach((d,i)=>setTimeout(()=>TM===S&&V.ph==='end'&&GFX.yarnFx?.('conf',[-3,3,0,-4,4][i],TOP74+4.6,.4,'',2.4),d));
  if(V.f.length<2){const b=PF.lv74;if(!b||V.ct<b.b){PF.lv74={b:Math.round(V.ct),h:V.hl.slice(0,240)};V.rec=1;keep()}}
@@ -6685,7 +6710,7 @@ function cam74(q,L,dt){const n=L.length,X=L.map(p=>p.x),Y=L.map(p=>p.y),y=(Math.
  // up quickly enough, sideways gently, and no jitter from little hops
  const dy=y-q.y,hop=n<2&&!L[0].on&&!L[0].fl&&Math.abs(dy)<1.5?.35:1;q.x+=(x*.62-q.x)*Math.min(1,dt*3.4);q.y+=dy*Math.min(1,dt*(Math.abs(dy)>6?5.5:3.6)*hop);q.d+=(d-q.d)*Math.min(1,dt*1.6);const lo=TM.lv74.ly+1.5;if(q.y<lo)q.y+=(lo-q.y)*Math.min(1,dt*9);return q}
 function lvTick(dt){const S=TM,V=S.lv74;crew74(S);V.T+=dt;if(V.pop&&(V.pop.t+=dt)>.8)V.pop=null;if(V.sp&&(V.sp.t+=dt)>1.6)V.sp=null;V.gl=Math.min(1,V.gl+dt/1.7);if(V.lk===undefined)V.lk=2.9;
- V.lc.slice(0,2).forEach((c,j)=>{const p=lF74(c),I=IN4[j],o=V['i'+j]||=[I.a,I.c];if(!p)return;p.ix=I.x;p.iz=I.z;const pr=I.a!==o[0]||I.c!==o[1];if(Math.hypot(I.x,I.z)>.05||pr)NZ.id[c]=0;if(I.a!==o[0])p.ja=1;if(I.c!==o[1])p.bo=1;o[0]=I.a;o[1]=I.c});for(const c of V.hm)if(rem21(c)&&!own40(c)){const p=lF74(c);if(p)p.ix=p.iz=0}
+ V.lc.slice(0,2).forEach((c,j)=>{const p=lF74(c),I=IN4[j],o=V['i'+j]||=[I.a,I.c];if(!p)return;p.ix=I.x;p.iz=I.z;const pr=I.a!==o[0]||I.c!==o[1];if(Math.hypot(I.x,I.z)>.05||pr)NZ.id[c]=0;if(I.a!==o[0])p.ja=1;if(I.c!==o[1])p.bo=1;o[0]=I.a;o[1]=I.c});for(const c of V.hm)if(rem21(c)&&!own40(c)){const p=lF74(c);if(p)p.ix=p.iz=0}bots74(S,V,dt);
  // in a hurry? any button skips the look around
  if(V.ph==='in'&&V.T>.5&&V.r<2&&V.f.some(p=>p.ja||p.bo))V.lk=Math.min(V.lk,V.T+.35);
  if(V.ph==='end'&&V.T>2.6&&V.f.some(p=>p.ja))return again74();
@@ -6714,7 +6739,7 @@ function lvHud(x,w,h,fr){const S=TM,V=S.lv74;if(!fr)drawBurst(x,w,h);const u=cla
  const N=V.f.length,z=Math.min(42*u,(w*.5)/N-8),T=N*(z+10*u);V.f.forEach((p,i)=>{const X=w/2-T/2+i*(z+10*u)+z/2+5*u,Y=9+z/2,k=p.T/WIN74;x.beginPath();x.arc(X,Y,z/2+2,0,7);x.fillStyle='#0f243cd8';x.fill();dr7(x,fc7(p.k),X-z*.42,Y-z*.42,z*.84);x.lineWidth=4.6*u;x.strokeStyle='#eeddce50';x.beginPath();x.arc(X,Y,z/2+2,0,7);x.stroke();if(k>0){x.strokeStyle=p.cr?'#ffc84d':'#c9902f';x.beginPath();x.arc(X,Y,z/2+2,-Math.PI/2,-Math.PI/2+k*Math.PI*2);x.stroke()}if(p.cr||V.wn===p.c)dr7(x,src7('crn74'),X-z*.36,Y-z*.86,z*.72)});
  if(V.pop){const[a,b]=GFX.spotR(V.pop.x,V.pop.y+V.pop.t,V.pop.z),q=(34+30*Math.min(1,V.pop.t*6))*u;x.globalAlpha=Math.max(0,1-V.pop.t/.8);x.strokeStyle='#ffd3a0';x.lineWidth=5*u;for(let i=0;i<9;i++){const r=i*.698;x.beginPath();x.moveTo(a+Math.cos(r)*q*.62,b+Math.sin(r)*q*.62);x.lineTo(a+Math.cos(r)*q,b+Math.sin(r)*q);x.stroke()}x.globalAlpha=1}
  x.restore()}
-function ui74(){const S=TM,V=S.lv74,e=$('w4'),on=S.ph==='play'&&!!V&&!V.men;e.hidden=!on;if(!on)return;const two=S.loc===2;if(e.dataset.m!==(two?'2':'1')){e.dataset.m=two?'2':'1';e.className=two?'two':''}for(const j of[0,1]){const b=$('ca'+j);b.hidden=!!j&&!two;b.classList.remove('hot','big7');if(b.dataset.k!=='slap74'){b.dataset.k='slap74';b.replaceChildren(im7('slap74'))}$('ja'+j).hidden=!!j&&!two;blk7[j].hidden=true}$('swp').hidden=true}
+function ui74(){const S=TM,V=S.lv74,e=$('w4'),on=S.ph==='play'&&!!V&&!V.men;e.hidden=!on;if(!on)return;kid74(S,V);const two=S.loc===2;if(e.dataset.m!==(two?'2':'1')){e.dataset.m=two?'2':'1';e.className=two?'two':''}for(const j of[0,1]){const b=$('ca'+j);b.hidden=!!j&&!two;b.classList.remove('hot','big7');if(b.dataset.k!=='slap74'){b.dataset.k='slap74';b.replaceChildren(im7('slap74'))}$('ja'+j).hidden=!!j&&!two;blk7[j].hidden=true}$('swp').hidden=true}
 // ======== THREE NEW PLANETS (Joe, 29 Dec 2026): no more "soon". The Moon is Star Catchers, Jupiter is Sports, Saturn is Driving.
 // They sit on the same seat, code and button wiring as Plushie Versus, so a friend who joins always has their own controls ========
 const X75={moon:3,sport:5,drive:6,maze:7,worm:8,bird:9},KD75=()=>TM?.vs?.kd,nt75=(l,v=.05,g=80,ty='triangle')=>l.forEach((n,i)=>setTimeout(()=>note(n,.16,v,ty),i*g));
