@@ -5,3 +5,10 @@ Source for the Dec 29 update: Star Catchers (The Moon), Sports (Jupiter), Drivin
 - patch.py: joins them to any newer index.html (base.html = the new build, old.html = index.html at 123269d).
 
 If index.html is rebuilt from another copy of the source, run patch.py on it before pushing, or these games disappear.
+
+Second Dec 29 update: Bay Area places everywhere, the San Francisco driving map, island people, Chatterbox (Pluto), Night Shift back on the Moon, controller pairing.
+
+- folk76.js: the people on the Flying islands. bay76.js: bridges, landmarks, signs, cable car, Pluto.
+- city76.js: roads, deliveries and sights of the San Francisco map.
+- where76.js: the place-name banner. talk76.js: Chatterbox. pad76.js: pairing help for controllers.
+- patch76.py with hooks76.py: puts all of it into ../index.html, after patch.py. Run it once, on an index.html that does not have it yet.
