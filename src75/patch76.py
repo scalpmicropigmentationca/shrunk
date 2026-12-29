@@ -11,7 +11,7 @@ def once(a,b):
     global s
     assert s.count(a)==1,(s.count(a),a[:90]);s=s.replace(a,b)
 a='/* ---- FLYING: small living things';assert s.count(a)==1
-s=s.replace(a,'/*76<*/'+code(rd('folk76.js')+rd('bay76.js'))+'/*>76*/'+a)
+s=s.replace(a,'/*76<*/'+code(rd('folk76.js')+rd('bay76.js')+rd('ball76.js'))+'/*>76*/'+a)
 once('life75(o,e,n,l);let c=e.p','life75(o,e,n,l);folk77(o,e,n,l);let c=e.p')
 exec(rd('hooks76.py'))
 open(P,'w').write(s)

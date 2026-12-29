@@ -12,3 +12,4 @@ Second Dec 29 update: Bay Area places everywhere, the San Francisco driving map,
 - city76.js: roads, deliveries and sights of the San Francisco map.
 - where76.js: the place-name banner. talk76.js: Chatterbox. pad76.js: pairing help for controllers.
 - patch76.py with hooks76.py: puts all of it into ../index.html, after patch.py. Run it once, on an index.html that does not have it yet.
+- recess76.js, ball76.js: Dodgeball and Kickball on Ceres (rules and drawing). They use the Sports field and seats.

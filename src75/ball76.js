@@ -1,0 +1,12 @@
+/* ---- Ceres and recess: the red ball planet, soft dodge balls, bases ---- */
+var ceres76=()=>[N("#ff9c8f",0,0,0,1.17,.05,[P/2,0,0]),N("#ff9c8f",0,0,0,1.17,.05,[0,.5,0]),N("#ff9c8f",0,0,0,1.17,.05,[0,.5+P/2,0]),w("#fff6e6",-.5,1.2,.2,.62,.14,.62,[.1,.6,.35],.05),u("#ffd23d",.62,1.2,.3,.27),N("#fff6e6",.62,1.2,.3,.26,.04,[.5,.3,0]),u("#8fc4ff",1.2,.62,.35,.22),N("#fff6e6",1.2,.62,.35,.21,.035,[.2,.8,0])],
+ red76=(r=.8)=>[u("#f0483f",0,0,0,r),N("#ffb0a4",0,0,0,r*.985,r*.045),N("#ffb0a4",0,0,0,r*.985,r*.045,[P/2,0,0]),N("#ffb0a4",0,0,0,r*.985,r*.045,[0,P/2,0]),u("#ffd9d0",r*.3,r*.6,r*.62,r*.13)],
+ soft76=c=>[u(c,0,0,0,.55),N("#fff6e6",0,0,0,.53,.07,[.4,.3,0]),N("#fff6e6",0,0,0,.53,.07,[P/2+.4,0,.3])];
+var BP76=[[0,3.9],[6.6,-.2],[0,-4.1],[-6.6,-.2]];
+function court76(V,n){if(V.sp===3){n([...[-1,1].flatMap(q=>[w(q<0?"#ff9fc0":"#8fc0ff",q*5.7,.02,0,10.6,.05,10.7,[0,0,0],.03),w("#fff6e6",q*8.6,.055,0,.14,.05,10.7,[0,0,0],.02)]),w("#ffd23d",0,.07,0,.3,.08,11.2,[0,0,0],.03)]);return}
+ let L=[];BP76.forEach(([x,z],i)=>{let[a,b]=BP76[(i+1)%4],l=Math.hypot(a-x,b-z);L.push(w("#e0a566",(x+a)/2,.02,(z+b)/2,l+1.4,.05,1.7,[0,-Math.atan2(b-z,a-x),0],.03),w("#fff6e6",(x+a)/2,.055,(z+b)/2,l,.04,.13,[0,-Math.atan2(b-z,a-x),0],.02))});
+ L.push(C("#e0a566",0,.05,-.2,1.3,1.5,.14),w("#fff6e6",0,.14,-.2,.9,.08,.3,[0,0,0],.03));BP76.forEach(([x,z],i)=>L.push(w(i?"#fff6e6":"#ffd23d",x,.13,z,1.5,.2,1.5,[0,i?P/4:0,0],.09),at(["#f0483f","#ff8fb8","#8fc4ff","#5fd6a5"][i],x,.24,z,.42).rotateX(0)));n(L)}
+function draw76(V,t,i,o){let b=V.b,K=V.kb;if(V.sp===3){V.db.forEach((q,j)=>{let m=i("db"+j,"dball"+j,()=>I(soft76(["#ffd23d","#5fd6a5","#b48aff"][j])));m.position.set(q.x,q.y,q.z);m.rotation.set(q.by?0:t*4,j,q.by?0:t*3);let live=q.tm>=0;if(!q.by)D(o.glow,q.x,.09,q.z,live?2.6:2,1,live?2:1.5,0,0,0,live?q.tm?"#4d9dff":"#ff5f9d":"#fff0a0");if(live)for(let U=1;U<5;U++)D(o.star,q.x-q.vx*U*.025,q.y-q.vy*U*.025,q.z-q.vz*U*.025,.7-U*.12,.7-U*.12,.7-U*.12,0,t*8+U,0)});return}
+ let m=i("bal","ballk",()=>I(red76())),q=Math.sin((b.q||0)*P)*.22;m.position.set(b.x,b.y,b.z);m.rotation.set(b.rx||0,0,-(b.ry||0));m.scale.set(1+q,1-q,1+q);D(o.glow,b.x,.09,b.z,2.2,1,1.6,0,0,0,"#fff0a0");
+ if(b.big>0)for(let U=1;U<7;U++)D(o.star,b.x-b.vx*U*.022,b.y-b.vy*U*.022,b.z-b.vz*U*.022,1-U*.12,1-U*.12,1-U*.12,0,t*8+U,0);
+ if(K.ph==="run"){let e=BP76[K.nb%4],s=4+Math.sin(t*7)*.7;D(o.glow,e[0],.3,e[1],s,1,s,0,0,0,"#ffe04d");let r=i("arw","arw",()=>I([$("#ffd23d",0,0,0,.55,1,[P,0,0]),C("#ffd23d",0,.75,0,.2,.2,.7)]));r.position.set(e[0],2.2+Math.sin(t*6)*.25,e[1]);r.rotation.y=t*2}}
