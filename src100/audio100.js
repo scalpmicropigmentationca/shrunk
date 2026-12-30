@@ -1,0 +1,61 @@
+// ======== MUSIC AND SOUND EFFECTS (Joe, 29 Dec 2026: "all the game needs now is sound effects and music"). Seventeen tunes and fifty-five effects, all our own,
+// composed and rendered for this game (see src100/make). Every planet has its own tune. Every tune is in C or A minor, so the notes the games play always fit on top.
+// The sound gate above still rules: nothing loads or plays until the player turns sound on, it all stops when the game is hidden, and it mixes with the phone's own music.
+// If a file cannot be fetched, the old built-in beeps carry on by themselves.
+const FM100=/*FX*/{},ML100=/*LEN*/{},A100={fx:null,off:0,st:0,tries:0,last:{},n:0,buf:{},cur:null,key:'',want:'',wt:0,mus:0,duck:0,ph:'',vs:null,eng:null,sc:''},
+ on100=()=>ac&&!mute&&ac.state==='running';
+function load100(){const Z=A100;if(Z.st||!ac||Z.tries>3)return;Z.st=1;Z.tries++;fetch('kidmade-fx.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(b=>ac.decodeAudioData(b)).then(b=>{const d=b.getChannelData(0),n=Math.min(d.length,b.sampleRate*.17|0);let m=0,k=0;for(let i=0;i<n;i++)if(Math.abs(d[i])>m){m=Math.abs(d[i]);k=i}/* a tick at the front says where everything starts, whatever the phone's decoder adds */Z.off=k/b.sampleRate;Z.fx=b}).catch(()=>setTimeout(()=>{Z.st=0},9000))}
+// one effect: name, how loud, how high, how far left or right
+function fx100(k,v=.5,r=1,pan=0,gap=.045){const Z=A100,m=FM100[k];if(!m||!Z.fx||!on100())return 0;const t=ac.currentTime;if(t-(Z.last[k]??-9)<gap||Z.n>26)return 1;Z.last[k]=t;r*=.97+R()*.06;const s=ac.createBufferSource(),g=ac.createGain();s.buffer=Z.fx;s.playbackRate.value=r;g.gain.value=v;s.connect(g);let e=g;if(pan&&ac.createStereoPanner){e=ac.createStereoPanner();e.pan.value=clamp(pan,-.8,.8);g.connect(e)}e.connect(mainBus());s.start(t,Z.off+m[0],m[1]);s.stop(t+m[1]/r+.05);Z.n++;s.onended=()=>{Z.n--;e.disconnect()};return 1}
+// every little beep in the game is now a toy instrument: marimba, kalimba, a toy organ or a small brass band
+function ins100(q,l,v,ty){const Z=A100,f=ty==='square'?'sq':ty==='sawtooth'?'br':ty==='triangle'?'ma':'ka',w=f==='ma'||f==='ka',k=q<262?'lo':q<1100||!w?'mid':'hi',m=FM100[f+'_'+k];if(Z.n>30||!(q>20&&q<14000&&v>0&&l>0))return;const t=ac.currentTime,s=ac.createBufferSource(),g=ac.createGain(),a=v*(w?1.7:.75),e=w?Math.max(.16,l*2.2):Math.max(.07,l*1.15),r=q/({lo:130.8,mid:523.25,hi:2093}[k]);s.buffer=Z.fx;s.playbackRate.value=r;g.gain.setValueAtTime(a,t);g.gain.setValueAtTime(a,t+e*.6);g.gain.linearRampToValueAtTime(.0001,t+e+.05);s.connect(g).connect(mainBus());s.start(t,Z.off+m[0],Math.min(m[1],(e+.06)*r));s.stop(t+e+.08);Z.n++;s.onended=()=>{Z.n--;g.disconnect()}}
+// which note means what, game by game: 'pitch|length', or '*|length' for any pitch. [effect, loudness, speed, 1 = keep the note too]. 0 = part of an effect that already played
+const S100={
+ '*':{'196|0.1':['nope',.3],'620|0.1':['tap',.45],'600|0.06':['tap',.4],'500|0.06':['tap',.4],'440|0.06':['tap',.4],'494|0.06':['tap',.4,1.1],'880|0.12':['pop',.55,.9],'110|0.08':['land',.5],'130|0.08':['land',.6,.9]},
+ vs:{'150|0.16':['whack',.8],'300|0.12':0,'420|0.2':['swish',.5,.8],'520|0.1':['swish',.45],'190|0.1':['bounce',.5,.8],'294|0.1':['shield',.35],'440|0.12':0,'392|0.12':['whack',.5,1.3],'560|0.07':['tap',.5]},
+ moon:{'140|0.07':['land',.35],'*|0.18':['twinkle',.3,1,1]},
+ sport:{'110|0.08':['bounce',.6],'190|0.06':['bounce',.45,.8],'240|0.07':['clack',.5],'200|0.08':['swish',.4,.8],'300|0.08':['swish',.4],'180|0.05':['kick',.45,1.1],'392|0.1':['kick',.6]},
+ drive:{'130|0.08':['bonk',.6],'160|0.07':['bounce',.6]},
+ bird:{'150|0.06':['bonk',.35,1.2],'120|0.08':['land',.5]},worm:{'190|0.07':['nope',.25]},maze:{'190|0.06':['nope',.25]},
+ flap:{'*|0.07':['flap',.55],'150|0.1':['boing',.5]},roam:{'660|0.16':['swish',.4,.7]},
+ abc:{'200|0.08':['nope',.3],'660|0.08':['tap',.5]},type:{'200|0.09':['nope',.3],'180|0.08':['nope',.3]},
+ pop:{'262|0.12':['swish',.45,1.3],'392|0.1':0,'520|0.08':['swipe',.4,1.3],'*|0.12':['pop',.45,1,1],'180|0.1':['bonk',.4],'330|0.05':['clack',.4]},
+ swap:{'440|0.08':['swish',.4,1.2],'*|0.13':['pop',.4,1,1],'660|0.05':['tap',.4]},
+ chik:{'196|0.05':['bonk',.4],'*|0.05':['hop',.5]},
+ golf:{'523|0.09':['hop',.5],'784|0.12':0,'262|0.08':['land',.4],'*|0.09':['putt',.75],'190|0.07':['clack',.5],'*|0.07':['boing',.35,1.6]},
+ lava:{'300|0.12':['swish',.45],'523|0.12':['pop',.5],'170|0.06':['bounce',.4],'240|0.16':['swish',.4,.7]},
+ parad:{'90|0.35':['boom',.75],'80|0.4':['boom',.6,.8],'1319|0.07':['laser',.3],'160|0.05':['bonk',.35,.8],'*|0.05':['pop',.3],'1800|0.04':['clack',.3,2],'880|0.04':['place',.4,1.3],'*|0.04':['gun',.25,1.2],'300|0.03':['gun',.22],'294|0.18':['cry',.4,1.2],'233|0.2':0,'392|0.08':['place',.6]},
+ kingd:{'98|0.35':['boom',.7],'110|0.4':['boom',.8,.85],'1319|0.07':['laser',.3],'130|0.12':['flame',.35],'330|0.12':['bonk',.4,.8],'247|0.2':0,'*|0.03':['gun',.2,1.1],'*|0.04':['gun',.25,1.1],'392|0.08':['place',.6],'*|0.08':['place',.55]},
+ fly:{'70|0.5':['boom',.8],'140|0.3':0,'150|0.14':['boom',.8,.9],'*|0.14':['pop',.4,.9],'*|0.04':['gun',.1,1.7],'110|0.7':['roar',.7],'98|0.9':0,'180|0.2':['laser',.25,.8],'300|0.2':['whack',.6],'700|0.1':['tap',.5]},
+ team:{'55|0.5':['stomp',.9],'55|0.45':['stomp',.85],'82|0.3':['stomp',.7,1.1],'131|0.5':['roar',.7],'196|0.5':0,'98|0.18':['whack',.85],'147|0.16':['bonk',.6],'294|0.12':0,'220|0.16':['whack',.6],'49|0.7':['boom',.9],'70|0.4':['boom',.8],'160|0.3':0,'98|0.3':['boing',.7],'196|0.3':0,'392|0.35':0,'90|0.4':['roar',.55,1.2],'120|0.12':['bonk',.45,.9],'110|0.2':['stomp',.6,1.2],'1175|0.3':['shield',.5]}},
+// little runs of notes that mean one thing
+ N100={drive:{'587,587':['honk',.5],'494,587':['honk',.45,1.3],'880,660,520,390':['splash',.7],'392,523,784':['boing',.6],'262,330,392,523':['rocket',.45],'523,659,784':['gotcha',.4,1,1],'523,659,784,1047,1319':['cheer',.4,1.1,1]},
+ moon:{'440,554,659,880,1109':['rocket',.4,1.2,1],'330,440':['swish',.5]},bird:{'523,784':['munch',.7,1,1],'660,520,390,300':['splash',.5],'440,330':['swipe',.4,.8],'523,659,784,1047':['win',.35]},
+ worm:{'392,294,220':['bonk',.6,1,1],'262,392,523':['rocket',.35,1.3]},maze:{'330,247':['splash',.4,1.2],'440,370,311':['splash',.5],'659,880,1175':['gotcha',.6],'440,330,247':['bonk',.6,1,1]},
+ flap:{'330,262':['bonk',.6],'784,988,1175':['twinkle',.5],'1047,1319':['coin',.5]},roam:{'330,523':['swish',.5],'392,587,784':['boing',.65],'740,620':['cry',.3,1.4]},
+ abc:{'330,262':['bonk',.4],'523,659,784,1047':['gotcha',.4,1,1]},pop:{'523,659,784,1047,1319':['upgrade',.45]},
+ chik:{'392,294,220':['splash',.7],'330,262,196':['bonk',.7,1,1],'988,988':['whistle',.35],'1047,1319,1568':['cheep',.55],'1047,1319':['honk',.4,.75]},
+ golf:{'523,659,784,1047':['cup',.8,1,1],'392,294,220':['splash',.65]},
+ parad:{'523,659,784,1047':['upgrade',.45],'784,659':['coin',.5],'262,330,392':['build',.6],'392,523,659,784':['ready',.35],'523,659,784,1047,1319':['win',.35],'392,494,587,784':['coin',.6],'196,185,196,185':['roar',.7],'523,659,784':['ready',.35]},
+ kingd:{'392,523,659':['build',.6],'523,659,784,1047':['upgrade',.45],'659,880':['coin',.6],'784,659':['coin',.5],'294,349,294,440':['ready',.45],'523,659,784,1047,1319':['win',.35],'392,523,659,784':['ready',.35],'196,262,523,1047':['rocket',.6,.8],'1319,1175,988':['ice',.6],'659,784,1047':['twinkle',.5]}},
+// and soft bursts of air: 'length|tone'
+ Z100={parad:{'0.09|220':0,'0.1|500':0,'0.035|420':['boomS',.35],'0.03|700':['flame',.3],'0.04|2400':['zap',.35]},kingd:{'0.13|240':0,'0.1|180':0},golf:{'0.08|900':0},lava:{'0.12|900':['swish',.5]}};
+const hit100=(T,k)=>{const a=T[A100.sc]?.[k];if(a!==undefined)return a;return T['*']?.[k]},say100=a=>a===0?1:a?(fx100(...a)&&!a[3]?1:0):0;
+function sig100(q,l){q=Math.round(q);const G=S100[A100.sc];let a=G?.[q+'|'+l];if(a===undefined)a=S100['*'][q+'|'+l];if(a===undefined)a=G?.['*|'+l];return a?(fx100(a[0],a[1],a[2]),!a[3]):a===0}
+const run100=l=>{if(!A100.fx||!on100())return 0;const a=N100[A100.sc]?.[l.join()];return a?(fx100(a[0],a[1],a[2]),!a[3]):0},air100=(l,h)=>{if(!A100.fx||!on100())return 0;const a=Z100[A100.sc]?.[l+'|'+h];return a?(fx100(a[0],a[1],a[2]),1):a===0};
+// every gun has a voice
+const GN100={bl:['gun',.22],dino:['flame',.3],can:['cannon',.4],hero:['cannon',.35],ice:['ice',.35],bub:['ice',.35],mor:['cannon',.5,.75],mort:['cannon',.5,.75],mis:['rocket',.4],rock:['rocket',.4],mega:['laser',.4,.6],dart:['cannon',.35],conf:['cannon',.4,1.2],sky:['gun',.4,.8]},gun100=k=>{const a=GN100[k]||GN100.can;fx100(a[0],a[1],a[2],0,.07);return 0};
+// ---- the band leader: one tune for wherever you are. New place, the old tune fades and the new one starts on its first beat
+const VS100={moon:'moon',sport:'sport',drive:'drive',maze:'arcade',worm:'arcade',bird:'puzzle',flap:'arcade',roam:'sunny',abc:'puzzle',type:'puzzle',pop:'puzzle',swap:'puzzle',chik:'sunny',golf:'sunny',parad:'blast',kingd:'castle'};
+function where100(){const S=TM;A100.sc='';if(document.getElementById('ad9'))return'';if(!D)return twn62()?'sunny':'home';if(D.sky){A100.sc='fly';return SY?.boss&&!SY.win?'boss':'fly'}if(D.seek)return'seek';if(D.home)return'home';if(D.pack||D.menu)return'hub';
+ if(D.team){if(!S)return'hub';if(S.ph!=='play'&&S.cut==='poster')return S.hm9?'home':'hub';if(S.st===7&&S.vs){const k=S.vs.kd;A100.sc=k||'vs';if(k==='kingd'&&S.vs.md!=='home')return'blast';if(k==='parad'&&S.vs.B?.some(b=>b.k==='M'))return'boss';return k?VS100[k]||'puzzle':'versus'}if(S.st===10){A100.sc='lava';return'lava'}if(S.st===6||S.gm==='tidy')return'home';if(S.ph!=='play'&&S.cut!=='')return'hub';A100.sc='team';if(S.bf&&!['fin','gone'].includes(S.bf.st))return'boss';return['adv','sunny','run','castle'][(S.ch||0)%4]}return'run'}
+function tune100(k){const Z=A100;if(Z.cur){const{s,g}=Z.cur,t=ac.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(0,t+.7);try{s.stop(t+.75)}catch{}Z.cur=null}Z.key=k;Z.mus=0;if(!k)return;const go=b=>{Z.buf[k]={b,t:ac.currentTime};/* two tunes at most stay in the phone's memory */const l=Object.keys(Z.buf).filter(q=>q!==k).sort((a,c)=>Z.buf[a].t-Z.buf[c].t);while(l.length>1)delete Z.buf[l.shift()];if(Z.key!==k||Z.cur)return;const s=ac.createBufferSource(),g=ac.createGain(),t=ac.currentTime;s.buffer=b;s.loop=true;s.loopStart=.15;s.loopEnd=.15+ML100[k];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol100(),t+.35);s.connect(g).connect(bus9().out);s.start(t,.25);Z.cur={s,g,k,h:t+.4};Z.mus=1};
+ if(Z.buf[k])return go(Z.buf[k].b);fetch('music/'+k+'.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(b=>ac.decodeAudioData(b)).then(go).catch(()=>{if(Z.key===k)setTimeout(()=>{if(Z.key===k&&!Z.cur)Z.key='?'},12000)})}
+const vol100=()=>{const Z=A100;let v=.5;if(Z.duck>0)v*=.35;try{if(speechSynthesis.speaking)v*=.4}catch{}if(PZ9)v*=.55;if(Z.sc==='team'){v*=1-clamp((DU.m-.3)*3,0,1);if(bus9().tq)v*=.25}return v};
+function aud100(dt){const Z=A100;if(!on100()){if(mute&&Z.cur)tune100('');return}load100();Z.duck=Math.max(0,Z.duck-dt);if((Z.wt-=dt)>0)return;Z.wt=.12;const w=where100();
+ if(w!==Z.want){Z.want=w;Z.hold=2}else if(Z.hold>0)Z.hold--;else if(w!==Z.key)tune100(w);
+ if(Z.cur&&ac.currentTime>Z.cur.h)Z.cur.g.gain.setTargetAtTime(vol100(),ac.currentTime,.12);
+ // ready, goal, win: the same three moments in every planet game
+ const V=Z.sc&&(TM?.st===10?TM.lv74:TM?.st===7?TM.vs:0)||null,p=V?.ph||'';if(V!==Z.vs){Z.vs=V;Z.ph=p}else if(p!==Z.ph){const o=Z.ph;Z.ph=p;if(p==='go'&&o==='in')fx100('ready',.4);else if(p==='goal'){fx100('whistle',.35);fx100('cheer',.55)}else if(p==='end'){Z.duck=2.6;fx100('win',.6);fx100('cheer',.45)}else if(p==='oops'){Z.duck=2;fx100('lose',.5)}}
+ // a small motor under your car
+ const c=TM?.vs?.kd==='drive'&&TM.st===7&&TM.vs.ph==='go'&&TM.vs.f.find(p=>!bt20(p.c));if(c&&Z.fx){if(!Z.eng){const s=ac.createBufferSource(),g=ac.createGain(),m=FM100.engine;s.buffer=Z.fx;s.loop=true;s.loopStart=Z.off+m[0]+.1;s.loopEnd=s.loopStart+10/12;g.gain.value=0;s.connect(g).connect(mainBus());s.start(0,s.loopStart);Z.eng={s,g}}const k=Math.min(1,Math.abs(c.sp||0)/14);Z.eng.g.gain.setTargetAtTime(.05+k*.1,ac.currentTime,.1);Z.eng.s.playbackRate.setTargetAtTime(.8+k*1.1,ac.currentTime,.12)}else if(Z.eng){const e=Z.eng;Z.eng=null;e.g.gain.setTargetAtTime(0,ac.currentTime,.08);e.s.stop(ac.currentTime+.4)}}
