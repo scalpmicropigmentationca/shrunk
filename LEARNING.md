@@ -27,7 +27,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Rhymes: hear which words end the same | ABC Garden, the Rhyme Patch | built, 3 steps |
 | Clap the beats (syllables) in a word | | |
 | Blend three-letter words | | next |
-| Common words; writing your name | | |
+| Common words | Bedtime Book | built: find the word on each page of a new random story |
+| Writing your name | | |
 | Count to 10, 20, 100; how many | Plushie Brawl | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
@@ -49,7 +50,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Fractions: add with the same bottom number | | |
 | Angles in degrees | Sky Mail | built |
 | Money word problems | | |
-| Reading: main idea, details, new words | | |
+| Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
+| Reading: details | | |
 | Spelling, word parts, sentences, paragraphs | | |
 | California history and maps | | |
 | Energy, waves, animals, plants, landforms | | |
