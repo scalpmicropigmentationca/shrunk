@@ -28,6 +28,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Fi
 | Blend three-letter words | | |
 | Common words; writing your name | | |
 | Count to 10, 20, 100; how many | | |
+| Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
 | Add and take away within 5, then 10 | | |
 | Days, weather, feelings, taking turns | | |
@@ -40,7 +41,9 @@ No child's name, age or grade goes in this file. Skills are in our own words. Fi
 | Add and subtract big numbers | | |
 | Multiply bigger numbers | | |
 | Fractions: same size, compare, add | | |
-| Area, perimeter, angles | | |
+| Angles in degrees | Sky Mail | built |
+| Measure in centimeters, half and quarter inches | Snip & Bridge | built |
+| Area and perimeter | | |
 | Clock and money word problems | | |
 | Reading: main idea, details, new words | | |
 | Spelling, word parts, sentences, paragraphs | | |
