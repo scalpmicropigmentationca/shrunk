@@ -1,8 +1,12 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 30, 2026, Plushie Kitchen**
+- Done: Plushie Kitchen on Rhea. Eight real recipes with real amounts (pizza, cookies, parfait, salad, Korean BBQ, sushi, chicken pho, boba) and a recipe card to share or print. Skills: counting scoops (little); fractions with measuring cups, reading an oven dial (big). Safe temperatures from USDA. No raw fish, a grown-up for heat and knives.
+- Next: finish the button check of older games. The recipes were compared with published ones, not cooked by us. Not tested on a real phone, and the voice was not heard in the test.
+
 **Dec 30, 2026, Bedtime Book**
 - Done: Bedtime Book on Oberon. A new random story each time, all written for this game; pick or mix kinds (action, adventure, funny, spooky, magic, space). Skills: finding a word (little), new words and main idea (big). Faster: small pictures no longer build a spare canvas every frame.
-- Next: a cooking game with real recipes (Joe asked: pizza, desserts, salad, Korean BBQ, sushi, pho, boba). Not tested on a real phone, and the voice was not heard in the test.
+- Not tested on a real phone, and the voice was not heard in the test.
 
 **Dec 30, 2026, Plushie Brawl**
 - Done: Plushie Brawl on Titania, the first arena only. Skill: counting to 10 (little) and times tables (big), through the charge move. Helpers fill empty spots, a friend with a code takes one. Nobody is ever out: naps, and a friend beside you wakes you up.

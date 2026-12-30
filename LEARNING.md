@@ -29,7 +29,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Blend three-letter words | | next |
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
 | Writing your name | | |
-| Count to 10, 20, 100; how many | Plushie Brawl | built to 10: the charge move counts up to the bot's number |
+| Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops) | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
 | Add and take away within 5, then 10 | | |
@@ -44,7 +44,9 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Clock and time word problems | | |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
 | Area and perimeter | | |
-| Fractions: same size, compare | | |
+| Fractions: same size, with measuring cups (3 scoops of 1/4 is 3/4) | Plushie Kitchen | built |
+| Fractions: compare | | |
+| Reading a number line (oven dial, by 25s) | Plushie Kitchen | built |
 | Add and subtract big numbers, up to 1,000,000 | | |
 | Multiply bigger numbers | | |
 | Fractions: add with the same bottom number | | |
