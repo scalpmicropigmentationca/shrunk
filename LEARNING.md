@@ -32,7 +32,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops) | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
-| Add and take away within 5, then 10 | | |
+| Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away not built |
 | Days, weather, feelings, taking turns | | |
 
 ## Path: big
@@ -40,7 +40,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 |---|---|---|
 | Typing with all fingers | Type Hop | built |
 | Times tables to 10x10 | Plushie Brawl | built, 3 steps (2, 5, 10; 3, 4; 6 to 9): charge up the table to the bot's number |
-| Dividing | | next |
+| Dividing | Rocket-Bike Rush (after the Plushie Brawl arena) | built: share the tank into equal packs, ride over the right one |
 | Clock and time word problems | | |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
 | Area and perimeter | | |

@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 30, 2026, Rocket-Bike Rush**
+- Done: the second stage of Plushie Brawl, opened with "Next: bikes" after the arena. Skill: adding to a number (little) and dividing into equal packs (big), by steering over yarn packs to fill a tank. A miss is explained and the missing piece rolls in next. Helpers fill empty spots, a friend with a code rides their own bike.
+- Not built, waiting for Joe: climb stage, yarn-ball blaster, mini-game breaks. Taking away is not taught yet. Not tested on a real phone, and the voice was not heard in the test.
+
 **Dec 30, 2026, Plushie Kitchen**
 - Done: Plushie Kitchen on Rhea. Eight real recipes with real amounts (pizza, cookies, parfait, salad, Korean BBQ, sushi, chicken pho, boba) and a recipe card to share or print. Skills: counting scoops (little); fractions with measuring cups, reading an oven dial (big). Safe temperatures from USDA. No raw fish, a grown-up for heat and knives.
 - Next: finish the button check of older games. The recipes were compared with published ones, not cooked by us. Not tested on a real phone, and the voice was not heard in the test.
