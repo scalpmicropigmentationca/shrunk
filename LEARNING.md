@@ -17,15 +17,16 @@ These come before every other request, idea or redesign. Only the owner can chan
 Before publishing, answer in the commit or DAILY.md: which skill does this teach or protect? If the answer is "none" for a new game, it is not finished.
 Drift check: every seventh entry in DAILY.md, count the last seven. If fewer than four moved the path forward, the next ones are learning work.
 
-No child's name, age or grade goes in this file. Skills are in our own words. First builder to work here: check the list against the public California standards and fix the order.
+No child's name, age or grade goes in this file. Skills are in our own words. The list was checked on Dec 30, 2026 against the public California standards for English and math (kindergarten, grades 3 and 4) and the preschool foundations for hearing sounds in words, and put in order. Science and history rows still need that check before their games are built.
 
 ## Path: little
 | Skill | Game | Status |
 |---|---|---|
-| Letter names, big and small | ABC Garden | built, needs spaced practice |
-| Letter sounds; first sound of a word | ABC Garden | started |
-| Rhymes | | next |
-| Blend three-letter words | | |
+| Letter names, big and small | ABC Garden | built, letters come back after 1, 3, 7, 14, 30 days |
+| Letter sounds; first sound of a word | ABC Garden | started, comes after both rounds of letters |
+| Rhymes: hear which words end the same | ABC Garden, the Rhyme Patch | built, 3 steps |
+| Clap the beats (syllables) in a word | | |
+| Blend three-letter words | | next |
 | Common words; writing your name | | |
 | Count to 10, 20, 100; how many | | |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
@@ -38,13 +39,15 @@ No child's name, age or grade goes in this file. Skills are in our own words. Fi
 |---|---|---|
 | Typing with all fingers | Type Hop | built |
 | Times tables to 10x10, then dividing | | next |
-| Add and subtract big numbers | | |
-| Multiply bigger numbers | | |
-| Fractions: same size, compare, add | | |
-| Angles in degrees | Sky Mail | built |
+| Clock and time word problems | | |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
 | Area and perimeter | | |
-| Clock and money word problems | | |
+| Fractions: same size, compare | | |
+| Add and subtract big numbers, up to 1,000,000 | | |
+| Multiply bigger numbers | | |
+| Fractions: add with the same bottom number | | |
+| Angles in degrees | Sky Mail | built |
+| Money word problems | | |
 | Reading: main idea, details, new words | | |
 | Spelling, word parts, sentences, paragraphs | | |
 | California history and maps | | |
@@ -53,6 +56,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Fi
 ## Shared parts
 | Part | Status |
 |---|---|
-| Saved skill level for each player | |
-| Old skills come back | |
-| Grown-ups page behind settings | |
+| Saved skill level for each player | built: every plushie has its own notebook (`mark104`, `g104` in src104) |
+| Old skills come back | built inside ABC Garden (letters, rhymes). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
+| Grown-ups page behind settings | built: the gear on the planet screen, Grown-ups |
+
+For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). `due104('skill')` says when an old one should come back.
