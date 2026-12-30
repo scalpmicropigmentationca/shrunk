@@ -28,7 +28,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Clap the beats (syllables) in a word | | |
 | Blend three-letter words | | next |
 | Common words; writing your name | | |
-| Count to 10, 20, 100; how many | | |
+| Count to 10, 20, 100; how many | Plushie Brawl | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
 | Add and take away within 5, then 10 | | |
@@ -38,7 +38,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Skill | Game | Status |
 |---|---|---|
 | Typing with all fingers | Type Hop | built |
-| Times tables to 10x10, then dividing | | next |
+| Times tables to 10x10 | Plushie Brawl | built, 3 steps (2, 5, 10; 3, 4; 6 to 9): charge up the table to the bot's number |
+| Dividing | | next |
 | Clock and time word problems | | |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
 | Area and perimeter | | |
