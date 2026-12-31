@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, Home pieces answer again**
+- Fixed, controls only (Joe: Home isn't responding to moving pieces): when the phone missed a finger being lifted, that piece stayed held and every other piece stopped answering. When your own plushie dozed off while a friend played on, touches and the stick did nothing; now touching the screen wakes it. No game, lesson or story changed; every skill stays as it was.
+- Tested on a simulated phone, upright and sideways, not a real one.
+
 **Dec 31, 2026, certificates**
 - Done: a certificate of completion for each of the 25 lines on the grown-ups page (Joe: he wants the game to give credentials). It comes from the notebook, by playing, never from a test. A short cheer in the game; name, print and share on the grown-ups page. Protects every skill, adds no new one. Fixed: money and compass kept one record for little and big, so a little kid could have been given the big certificate.
 - Next: big path, comparing fractions. Then little path: clapping the beats in a word. Tested on a simulated phone; not printed on a real printer or shared from a real phone.
