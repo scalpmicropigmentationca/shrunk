@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, the Sound Zipper**
+- Done: the Sound Zipper in ABC Garden on Vesta (little path: blending three sounds into a word), 26 words with pictures, saved in the notebook, on the grown-ups page. Fixed: the learning games never read anything out loud, an old rule kept the voice quiet until a game ended.
+- Next: big path, comparing fractions (or adding big numbers). Then little path: clapping the beats in a word. All 33 planets opened without errors on a simulated phone, not a real one. Nobody has listened to the voice or the letter sounds yet.
+
 **Dec 31, 2026, Forest Nights, the big one**
 
 Eight campers with their own talent and power, nights counted for every plushie with ranks and a night board, a forest four times bigger with mist that lifts when Trader Tilly gets carrots and fluff, a chest with three things to choose from, a cave, better axes, bags and lanterns, a spear and two yarn blasters, food, a garden, four lost campers, four animals and three new night creatures. Skills: around and inside, how many more, skip counting. Also fixed: half of the ground in the forest, the village and Free Roam was shiny and bare. Tested on a simulated phone, not with two real phones.

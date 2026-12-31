@@ -25,8 +25,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Letter names, big and small | ABC Garden | built, letters come back after 1, 3, 7, 14, 30 days |
 | Letter sounds; first sound of a word | ABC Garden | started, comes after both rounds of letters |
 | Rhymes: hear which words end the same | ABC Garden, the Rhyme Patch | built, 3 steps |
-| Clap the beats (syllables) in a word | | |
-| Blend three-letter words | | next |
+| Clap the beats (syllables) in a word | | next |
+| Blend three-letter words | ABC Garden, the Sound Zipper | built, 3 steps: pull a zipper past three letters, each says its sound, then run to the word they make |
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
 | Writing your name | | |
 | Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
@@ -67,7 +67,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Part | Status |
 |---|---|
 | Saved skill level for each player | built: every plushie has its own notebook (`mark104`, `g104` in src104) |
-| Old skills come back | built inside ABC Garden (letters, rhymes). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
+| Old skills come back | built inside ABC Garden (letters, rhymes, blending). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
+| Reading out loud | built: `say87('...')`. The voice only speaks in the learning games listed in `voiceOn` (add a new game's name there) and once sound is on. Single letter sounds: `snd111('s_m')` |
 | Grown-ups page behind settings | built: the gear on the planet screen, Grown-ups |
 
 For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). `due104('skill')` says when an old one should come back.
