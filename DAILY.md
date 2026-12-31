@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 30, 2026, Corner Market**
+- Done: a corner store to stop at while driving (Joe: his daughter wanted to go in; make it look like the Bay Area corner stores, with chips, sodas and candy). Optional, the parcel game waits. Skill: money.
+- Next: finish the button check of the older games. Not tested on a real phone or with two phones, and the voice was not heard in the test.
+
 **Dec 30, 2026, Team Work on the ground**
 - Done: Team Work is now a round planet you run on, low camera, full screen (Joe: the floating platforms did not feel like being on a planet). Eight places, five jobs for two, a partner (Pom) when you play alone. Skill: directions with a compass. The old course is kept as Sky Trail, on Proteus.
 - Next: finish the button check of the older games. Not tested on a real phone or with two phones, and the voice was not heard in the test.

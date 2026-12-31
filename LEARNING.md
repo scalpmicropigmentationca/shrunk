@@ -34,6 +34,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | More, less, same; shapes; sorting; patterns | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away not built |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
+| Counting out dollars | Corner Market (in Driving) | built |
 | Days, weather, feelings, taking turns | | |
 
 ## Path: big
@@ -52,6 +53,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Multiply bigger numbers | | |
 | Fractions: add with the same bottom number | | |
 | Angles in degrees | Sky Mail | built |
+| Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |
 | Money word problems | | |
 | Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
 | Reading: details | | |
