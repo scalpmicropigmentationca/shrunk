@@ -33,6 +33,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away not built |
+| Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
 | Days, weather, feelings, taking turns | | |
 
 ## Path: big
@@ -55,6 +56,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
 | Reading: details | | |
 | Spelling, word parts, sentences, paragraphs | | |
+| Maps: compass directions and distance | Team Work | built. Reading a real map is not built |
 | California history and maps | | |
 | Energy, waves, animals, plants, landforms | | |
 

@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 30, 2026, Team Work on the ground**
+- Done: Team Work is now a round planet you run on, low camera, full screen (Joe: the floating platforms did not feel like being on a planet). Eight places, five jobs for two, a partner (Pom) when you play alone. Skill: directions with a compass. The old course is kept as Sky Trail, on Proteus.
+- Next: finish the button check of the older games. Not tested on a real phone or with two phones, and the voice was not heard in the test.
+
 **Dec 30, 2026, Rocket-Bike Rush**
 - Done: the second stage of Plushie Brawl, opened with "Next: bikes" after the arena. Skill: adding to a number (little) and dividing into equal packs (big), by steering over yarn packs to fill a tank. A miss is explained and the missing piece rolls in next. Helpers fill empty spots, a friend with a code rides their own bike.
 - Not built, waiting for Joe: climb stage, yarn-ball blaster, mini-game breaks. Taking away is not taught yet. Not tested on a real phone, and the voice was not heard in the test.
