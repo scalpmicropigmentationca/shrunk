@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, certificates**
+- Done: a certificate of completion for each of the 25 lines on the grown-ups page (Joe: he wants the game to give credentials). It comes from the notebook, by playing, never from a test. A short cheer in the game; name, print and share on the grown-ups page. Protects every skill, adds no new one. Fixed: money and compass kept one record for little and big, so a little kid could have been given the big certificate.
+- Next: big path, comparing fractions. Then little path: clapping the beats in a word. Tested on a simulated phone; not printed on a real printer or shared from a real phone.
+
 **Dec 31, 2026, planet screen fit**
 - Fixed, looks only: the planet dots sit clear of the bottom edge and the gold dot lines up with its row, the gear is a whole knitted button, the walking circle on the plushie screen keeps a margin, and stars shrink away before they drift behind a button or the dots. No game, lesson or story changed; every skill stays as it was.
 - Not tested on a real phone.

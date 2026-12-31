@@ -70,5 +70,6 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Old skills come back | built inside ABC Garden (letters, rhymes, blending). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
 | Reading out loud | built: `say87('...')`. The voice only speaks in the learning games listed in `voiceOn` (add a new game's name there) and once sound is on. Single letter sounds: `snd111('s_m')` |
 | Grown-ups page behind settings | built: the gear on the planet screen, Grown-ups |
+| Certificates | built: one for each of the 25 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
 
-For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). `due104('skill')` says when an old one should come back.
+For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). Add its certificate to `CT133` in src133 (key, then 0 for little or 1 for big): say only what the game really shows. `due104('skill')` says when an old one should come back.
