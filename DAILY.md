@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, planet screen fit**
+- Fixed, looks only: the planet dots sit clear of the bottom edge and the gold dot lines up with its row, the gear is a whole knitted button, the walking circle on the plushie screen keeps a margin, and stars shrink away before they drift behind a button or the dots. No game, lesson or story changed; every skill stays as it was.
+- Not tested on a real phone.
+
 **Dec 31, 2026, the Sound Zipper**
 - Done: the Sound Zipper in ABC Garden on Vesta (little path: blending three sounds into a word), 26 words with pictures, saved in the notebook, on the grown-ups page. Fixed: the learning games never read anything out loud, an old rule kept the voice quiet until a game ended.
 - Next: big path, comparing fractions (or adding big numbers). Then little path: clapping the beats in a word. All 33 planets opened without errors on a simulated phone, not a real one. Nobody has listened to the voice or the letter sounds yet.
