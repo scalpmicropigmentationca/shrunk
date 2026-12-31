@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, Forest Nights, the big one**
+
+Eight campers with their own talent and power, nights counted for every plushie with ranks and a night board, a forest four times bigger with mist that lifts when Trader Tilly gets carrots and fluff, a chest with three things to choose from, a cave, better axes, bags and lanterns, a spear and two yarn blasters, food, a garden, four lost campers, four animals and three new night creatures. Skills: around and inside, how many more, skip counting. Also fixed: half of the ground in the forest, the village and Free Roam was shiny and bare. Tested on a simulated phone, not with two real phones.
+
 **Dec 30, 2026, Corner Market**
 - Done: a corner store to stop at while driving (Joe: his daughter wanted to go in; make it look like the Bay Area corner stores, with chips, sodas and candy). Optional, the parcel game waits. Skill: money.
 - Next: finish the button check of the older games. Not tested on a real phone or with two phones, and the voice was not heard in the test.

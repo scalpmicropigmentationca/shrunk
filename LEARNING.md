@@ -29,10 +29,10 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Blend three-letter words | | next |
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
 | Writing your name | | |
-| Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops) | built to 10: the charge move counts up to the bot's number |
+| Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | More, less, same; shapes; sorting; patterns | | |
-| Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away not built |
+| Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
 | Counting out dollars | Corner Market (in Driving) | built |
 | Days, weather, feelings, taking turns | | |
@@ -45,7 +45,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Dividing | Rocket-Bike Rush (after the Plushie Brawl arena) | built: share the tank into equal packs, ride over the right one |
 | Clock and time word problems | | |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
-| Area and perimeter | | |
+| Area and perimeter | Forest Nights (the garden) | built: fence pieces go around, seeds fill the inside |
+| Skip counting, by 2 to 9 | Forest Nights (the cave) | built: step on the stones in order |
 | Fractions: same size, with measuring cups (3 scoops of 1/4 is 3/4) | Plushie Kitchen | built |
 | Fractions: compare | | |
 | Reading a number line (oven dial, by 25s) | Plushie Kitchen | built |
