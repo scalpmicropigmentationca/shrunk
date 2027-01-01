@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, hop courses, sports cars and the charged spin**
+- Done (Joe: lifting while racing is super unclear, make it a hop course): in Sky Trail the carry, push and hold steps are hop courses now, and fishing, pulling and shooting happen by themselves in the ring. Rides: steer around the walls, any button hops. Old steps are archived.
+- Done (Joe: no wack looking cars): new sports cars in Driving, Chick Crossing and the story, plus a jet and a helicopter there. Charged spin with LED lights and glowing dust in the four big lands. No lesson changed; every skill stays as it was.
+- Next: yarn creatures to befriend, the hot air balloon as a story ride. A bot finished chapters 4 to 12. Not tested on a real phone or with two phones.
+
 **Jan 1, 2027, pinch to zoom on the big map**
 - Fixed, controls only (Joe: the map glitches when he pinches): two fingers zoom smoothly and the map no longer jumps. Protects reading a map: the treasure square question stays the same, with no zoom while it asks.
 - Tested with two pretend fingers, upright and sideways, not on a real phone.
