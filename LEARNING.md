@@ -34,7 +34,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
 | Which is more, which is less, up to 10 | Flower Fruit Mountain | built, 2 steps (to 5, to 10): stand on the staff with more pieces, only that one reaches |
 | Shapes and their corners | The Costume Wall | built, 2 steps (circle, triangle, square by picture; then 3 to 6 corners by number): two plushies each bring a patch of the missing shape |
-| The same amount; sorting | | |
+| Sorting by pattern, then by pattern and kind | Dress-Up | built, 2 steps: find the clothes that fit the picture card, put them on |
+| The same amount | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
 | Reading a clock: o'clock | Boss Fights (the cave) | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |

@@ -1,5 +1,13 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Dress-Up (Joe: dresses, hair bows, hats and overalls)**
+- Done: a new room, Dress-Up, on Iapetus. Five dresses (two are tutus), five hair bows, five hats, five overalls, all knitted, all free, all open to everybody from the start. A girl mat and a boy mat only change what comes down first.
+- Two plushies: one holds the rope, the other picks. A friend with a code walks, picks and holds with their own controls. Alone, the helper holds.
+- Skills: sorting by pattern, then by pattern and kind (little, new). Three clues with a "not" (big, comes back from the Monkey King). A miss says what it is and what is needed, then the same card again.
+- The clothes stay on in the other planet games and in the Adventure.
+- Checked in a computer test: both levels, a small screen, a tall screen, one friend by code. Not on a real phone, not with three or four players, and the voice was not heard.
+- Still owed: big buildings to walk around inside. On hold until the owner says so: saving to an account.
+
 **Jan 1, 2027, the Monkey King teaches (Joe: he just comes and beats everyone up, no purpose, teaches nothing)**
 - Done: at the gold rings he does not fight any more. He comes because somebody needs help, says why, and the player does it. Share: three friends look grumpy, they are only hungry; step to a friend to give a peach until it is fair. Look twice: a shy friend hides in one of four baskets; put the clues together. A friend with a code: two lift the heavy lid.
 - Skills: sharing fairly and putting two clues together (little); dividing with some left over and working it out from three clues, with "not" and "next to" (big). A miss is explained, then the same one again.
