@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, pick your weapon, no more mallet (Joe)**
+- Done: in Adventure Village and Forest Nights you pick one of eight toy weapons, and the bag button swaps it any time. Each one flies or swings its own way. Chopping and mining work with all of them. A friend with a code swaps their own.
+- The mallet is archived. The Golden Staff, once earned, is one more choice in the bag. Controls and looks only, no lesson changed.
+- Checked in a computer test in both lands and with one friend by code. Not on a real phone.
+
 **Jan 1, 2027, fidget spinners in place of the clouds (Joe did not like the cloud)**
 - Done: in the four big lands a giant knitted fidget spinner carries everybody over the map. Jump, dive, and your own spinner comes out under your feet. Tap to flick it: a fast one floats longer. Two friends who flick together get a super spin, alone three quick flicks do it. Stick down: dive. Every landing is soft.
 - The clouds are archived. Looks and controls only, no lesson changed.
