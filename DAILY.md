@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Monkey King is hidden (Joe: "That way our zodiacs remain the stars")**
+- Done: he is out of the gold rings (Share and Look twice too), Flower Fruit Mountain, Boss Fights, the ukulele, the signs and fortune cookies, and the grown-ups page. All archived behind one switch, nothing deleted. The zodiac Monkey stays, he is one of the twelve.
+- Three skills have no game while he is away: sharing fairly, sharing with leftovers, putting two clues together. Three clues are still in Dress-Up. Protects everything else that is taught.
+- Checked in a computer test. Not on a real phone.
+
 **Jan 1, 2027, the Great Aquarium takes two**
 - Done: in the Great Aquarium (the Adventure, fourth level) the first stairs rise when two pump the bubbles, the stairs to the ship rise when two ring the bell, and the locket takes two to lift. Same story, same order.
 - New in the fishing and the crabbing: a bucket in the middle shows how many. Each plushie fills its own bucket to the same amount and steps back to the yellow mat. Skills: the same amount (little, new); times tables, every pull brings a few at once (big, comes back). A miss says what you have and what is needed, then the same one again.

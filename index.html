@@ -5033,7 +5033,7 @@ function R150(e,t,o,V,A,i,gl,see,PD1,BL,CO,P){
   if(q.k==="br")for(let k=0;k<11;k++){let x=(k-5)*2.6;if(q.st==="done"&&Math.abs(x-q.lx)<2.7)continue;put150(RP,x,y+.95-.12*Math.abs(Math.sin(t+k)),q.z+.9,2.6,1,1,0,["#ff7fa8","#ffd23d","#8fc4ff"][k%3])}}
  for(let c of V.pc)if(!c.t&&see(c,60))put76(PC,c.x,c.y-.55+Math.sin(t*2.6+c.z)*.1,c.z,.62,"#ffffff",t*1.5+c.z);
  for(let[k,m]of V.ms.entries())if(see(m,66)){let hp=m.go||m.q<0&&A.some(p=>Math.hypot(p.x-m.x,p.z-m.z)<9),b=hp?Math.abs(Math.sin(t*7+k))*.75:Math.abs(Math.sin(t*2.2+k))*.07;put76(MO,m.x,m.y+b,m.z,1,"#ffffff",(m.yaw||0)+(hp?Math.sin(t*5+k)*.4:0),hp?1:1+Math.sin(t*2.2+k)*.03)}
- {let M=V.mk,m=i("mk","mk170",king170),b=M.ch>0?Math.abs(Math.sin(t*8))*.6:Math.sin(t*1.7)*.18;m.visible=!0;m.position.set(M.x,M.y+b,M.z);m.rotation.set(0,Math.sin(t*.9)*.2+(M.ch>1.4?t*9:0),0);m.scale.setScalar(1);if(M.ch>0)m.rotation.y=0;{let y0=M.y+b;show170(o,"mk",m,t,(x,y,z,s,c)=>put76(BL,M.x+x*1.15,y0+y*1.15,M.z+z*1.15,s,c),M.ch>0?0:3.2)}gl(M.x,M.y+b-.1,M.z,5,"#fff6e6",1)}
+ {let M=V.mk,m=i("mk","mk170",king170),b=M.ch>0?Math.abs(Math.sin(t*8))*.6:Math.sin(t*1.7)*.18;m.visible=!!window.MK167;if(window.MK167){m.position.set(M.x,M.y+b,M.z);m.rotation.set(0,Math.sin(t*.9)*.2+(M.ch>1.4?t*9:0),0);m.scale.setScalar(1);if(M.ch>0)m.rotation.y=0;{let y0=M.y+b;show170(o,"mk",m,t,(x,y,z,s,c)=>put76(BL,M.x+x*1.15,y0+y*1.15,M.z+z*1.15,s,c),M.ch>0?0:3.2)}gl(M.x,M.y+b-.1,M.z,5,"#fff6e6",1)}}
  // the waterfall, and the gift on its stand
  if(see({x:0,z:-170},100)){for(let k=0;k<26;k++){let u=(t*.55+k*.137)%1,s=k%2?1:-1;put76(BL,s*(4.7+(k*7%11)*.26),34-u*17,-171.2,.34+(k%3)*.12,k%3?"#ffffff":"#d4f3ff",0,.9)}}
  if(V.ci>=6){let z=-163,w=i("gs","gs150",()=>K75.I(stf150().map(g=>g.translate(0,-1.2,0))));w.visible=!V.won;w.position.set(0,19.6+Math.sin(t*2)*.15,z);w.rotation.set(0,t*1.4,.35);w.scale.setScalar(1.25);gl(0,19.7,z,8+Math.sin(t*3),"#ffe08a",1);gl(0,17.5,z,8,"#ffe08a");if(V.won){for(let[x,z1,s]of[[0,0,1.2],[1,.1,.9],[-1,.1,.9],[.4,.5,.8]])put76(BL,x,17.7,z+z1,s,"#ffffff",0,s*.55)}}}
@@ -6425,7 +6425,7 @@ cave144=(e,t,m)=>{Pt.fr144=(Pt.fr144||0)+1;let s=e.R.s,c=Pt;if(s===0){let me=e.p
   if(z>-29){let v=m("cvH","z144h",0,0,0);v.castShadow=!1;ck144(e,t,m);hk138(e,t,m,0);for(let i=0;i<4;i++){let[x,Z]=[[-17,-14],[17,-16],[-13.5,-25],[1.5,-27]][i];torch144(m,"th"+i,x,Z,t)}}
   for(let r=0;r<6;r++){let z0=zr144(r);if(z0>z+17||z0<z-84)continue;m("rw"+r,(Hn["z144r"+r]||=()=>row144(r),"z144r"+r),0,0,0).castShadow=!1;
    for(let q of[0,1]){let j=r*2+q,S=q?1:-1,x=S*23;if(z0>z+13||z0<z-64)continue;tank144(e,t,m,j,x,z0-3.6,e.R.hj===j);for(let n=0;n<14;n++){let f=n*.449+t;k138(c.led,S*17+Math.cos(f)*1.9,.16,z0+1.6+Math.sin(f)*1.9,e.R.hj===j?"#8dff9d":"#ffd23d")}torch144(m,"ts"+j,S*11.8,z0-5.6,t);k(c.glow,S*(cx144(z0)*S+7.4),2.5,z0+4.3,3.4,1,3.4,1,0,0,COL144[j])}}
-  if(z<-150){Hn.z144e||=end144;m("cvE","z144e",0,0,0).castShadow=!1;let on=e.R.hj===12;if(window.KG138?.())for(let n=0;n<18;n++){let f=n*.349-t;k138(c.led,Math.cos(f)*2.3,.5,END144+6+Math.sin(f)*2.3,on?"#8dff9d":"#ff6f5a")}tank144(e,t,m,12,0,END144-4,on);for(let i=0;i<4;i++)torch144(m,"te"+i,[-9,9,-13,13][i],END144+[-8,-8,1,1][i],t)}
+  if(z<-150){Hn.z144e||=end144;m("cvE","z144e",0,0,0).castShadow=!1;let on=e.R.hj===12;if(window.KG138?.())for(let n=0;n<18;n++){let f=n*.349-t;k138(c.led,Math.cos(f)*2.3,.5,END144+6+Math.sin(f)*2.3,on?"#8dff9d":"#ff6f5a")}window.MK167&&tank144(e,t,m,12,0,END144-4,on);for(let i=0;i<4;i++)torch144(m,"te"+i,[-9,9,-13,13][i],END144+[-8,-8,1,1][i],t)}
   for(let i=0;i<16;i++)k(c.led,me.x+Math.sin(t*.25+i*2.1)*15,2+Math.sin(t*.7+i)*1.4,z-8+Math.cos(t*.3+i*1.7)*13,.7,.7,.7,0,0,0,CR142[i%4])}
  else if(s===1){let g=e.W.steps[1],F=e.bf,j=e.th138|0,col=COL144[j];m("lbB",(Hn["labB"+j]||=()=>lab144(col,1),"labB"+j),0,0,g.z1-.4,1.1).castShadow=!1;k(c.glow,0,3,g.z1-2,22,1,16,P/2,0,0,col);
   if(F&&F.st!=="fin"&&!F.hide){let M=(F.g?.s||3),hit=F.st==="hurt"||F.st==="open",p=1+Math.sin(t*5)*.12;
@@ -10304,13 +10304,13 @@ const TX104=2.9,TZ104=-3.9,OZ104=3,TR104=2.15,OR104=1.75,RH104={
   if(o.sd&&V.go?.o!==o&&o.tp){V.go={x:o.x,z:o.z,o};note(660,.08,.04,'triangle')}else{RH104.say(o);for(const q of H.o)q.tp=0;o.tp=1}})}
 
 // ======== THE GROWN-UPS PAGE: behind the sun on the first screen. Plain words: what they know, what they are learning, what comes next, and one small thing to do together away from the screen
-const PT104=[
+const MK167=window.MK167=0,AR167=[],PT104=[
  {k:'sam',t:0,n:'The same amount',g:'team',w:'The Great Aquarium, in the Adventure',h:'Put 4 grapes on your plate. Ask your kid to put the same on theirs, without telling the number.'},
  {k:'srt',t:0,n:'Sorting by pattern and by kind',g:'dress',w:'Dress-Up, on Iapetus',h:'Sort the clean socks together: stripes here, dots there. Then ask for a striped sock that is small.'},
  {k:'shr',t:0,n:'Sharing fairly',g:'roam',w:'The Monkey King, at the gold rings in Team Work, Wander, Adventure Village and Forest Nights',h:'Give your kid 6 crackers and 3 cups: one for you, one for me, one for you... Is it fair?'},
  {k:'clu',t:0,n:'Putting two clues together',g:'roam',w:'The Monkey King, at the gold rings in Team Work, Wander, Adventure Village and Forest Nights',h:'Play: I see something small and blue. What is it?'},
  {k:'rem',t:1,n:'Sharing with some left over',g:'roam',w:'The Monkey King, at the gold rings in Team Work, Wander, Adventure Village and Forest Nights',h:'Share 14 grapes between 3 people. How many each? How many are left?'},
- {k:'clu2',t:1,n:'Working it out from clues',g:'roam',w:'The Monkey King, at the gold rings in Team Work, Wander, Adventure Village and Forest Nights, and Dress-Up',h:'Hide a toy. Give three clues, and make one of them a not: it is not in the kitchen.'},
+ {k:'clu2',t:1,n:'Working it out from clues',g:MK167?'roam':'dress',w:MK167?'The Monkey King, at the gold rings in Team Work, Wander, Adventure Village and Forest Nights, and Dress-Up':'Dress-Up, on Iapetus',h:'Hide a toy. Give three clues, and make one of them a not: it is not in the kitchen.'},
  {k:'npt',t:0,n:'Patterns: what comes next',g:'tet',w:'The Lion Dance, on Charon (from February 6)',h:'Line up spoons and forks: spoon, fork, spoon, fork. Ask what comes next. Then try spoon, spoon, fork.'},
  {k:'ptn',t:1,n:'Number patterns: find the rule',g:'tet',w:'The Lion Dance, on Charon (from February 6)',h:'Say 4, 7, 10, 13 and ask for the next one. Then ask for the rule.'},
  {k:'shp',t:0,n:'Shapes, and counting their corners',g:'cosw',w:'The Costume Wall, on Dione',h:'Go on a shape hunt at home: a clock, a window, a slice of pizza. Count the corners together.'},
@@ -10348,6 +10348,7 @@ const PT104=[
  {k:'cm',t:1,n:'Measuring in centimeters, half and quarter inches',g:'snip',w:'Snip & Bridge, on Miranda',h:'Guess first, then measure: how long is your shoe in inches? Look for the half and quarter marks.'},
  {k:'ang',t:1,n:'Angles in degrees',g:'mail',w:'Sky Mail, on Hyperion',h:'Angle hunt: open a door a little, half way, all the way. Which one is 90 degrees? What about pizza slices?'}],
  st104=(q,c)=>{if(q.s)return q.s(c);const s=PF.l104?.[c]?.s?.[q.k],N=ST104[q.k]||1;if(!s)return{on:0,dn:0,p:0,x:''};const l=s.h.slice(-10),r=l.reduce((a,b)=>a+b,0);return{on:1,dn:!!s.dn,due:due104(q.k,c),p:s.dn?1:(s.L+s.p.length/2)/N,x:(N>1&&!s.dn?`Step ${s.L+1} of ${N}. `:'')+(l.length?`${r} of the last ${l.length} right on the first try. `:'')+(!s.dn&&s.p.length?'One good day so far, one more to go.':'')}};
+if(!MK167)for(let i=PT104.length;i--;)if(['shr','clu','rem'].includes(PT104[i].k))AR167.unshift(PT104.splice(i,1)[0]);
 let gu104=[null,null];
 function page104(){mig133();const g=$('gu'),E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},H=[...new Set([TM?.pk??HM9[0]??0,...Object.keys(PF.l104||{}).filter(c=>{const b=PF.l104[c];return Object.keys(b.s||{}).length||Object.keys(b.g||{}).length}).map(Number)])],c=H.includes(gu104[0])?gu104[0]:H[0],tr=gu104[1]??(yR()?0:1);
  const box=E('div','p104'),top=E('div','t104'),done=E('button','pri','Done');done.id='gx';done.onclick=()=>{g.hidden=true;g.replaceChildren()};top.append(E('h2','','For grown-ups'),done);box.append(top);
@@ -14622,7 +14623,7 @@ const LK138={
  fort138=(a,i)=>{const z=LK138[a],A=cap138(a),f=FD138[a],F=f.map(cap138),d=day138(),Q=yr138(),y=Q.a,D=cap138(d),Y=cap138(y),n=z.n[Math.floor(i/12)%z.n.length];
   const today=Q.n<15?`Happy New Year! The Year of the ${Y} is here!`:d===a?`Today is a ${D} day. That is your own day!`:f.includes(d)?`Today is a ${D} day. ${D}s are your friends. Lucky you!`:d===CL138(a)?`Today is a ${D} day. Go slow and be extra kind.`:`Today is a ${D} day. Learn one new thing.`,
    yr=y===a?`It is the Year of the ${Y}. It is your year! 8 lucky stars!`:f.includes(y)?`It is the Year of the ${Y}, your friend. 6 lucky stars!`:`It is the Year of the ${Y}. Try the ${Y} way: ${{horse:'keep moving',goat:'be gentle',monkey:'be curious',rooster:'be on time',dog:'be loyal',pig:'share'}[y]||'be kind'}.`;
-  return[[today],[z.q[0]],[`${A} lucky number: ${n}. Here ${n===1?'is 1 star':'are '+n+' stars'}!`,n],[z.q[1]],[`${F[0]} and ${F[1]} are your best friends. Look for them!`],[z.q[2]],[`${A} lucky colors: ${z.c}. Can you find one?`],[yr,y===a?8:f.includes(y)?6:0],[z.q[3]],[`The ${A} hours are ${z.o}. Your sign is ${z.e}.`],[Q.n<15?'Happy Lunar New Year! Chúc mừng năm mới!':`${left138()} until Lunar New Year, the Year of the ${cap138(ZY138[(ZY138.indexOf(y)+1)%12])}!`],[MK138[Math.floor(i/12)%MK138.length]]][i%12]};
+  return[[today],[z.q[0]],[`${A} lucky number: ${n}. Here ${n===1?'is 1 star':'are '+n+' stars'}!`,n],[z.q[1]],[`${F[0]} and ${F[1]} are your best friends. Look for them!`],[z.q[2]],[`${A} lucky colors: ${z.c}. Can you find one?`],[yr,y===a?8:f.includes(y)?6:0],[z.q[3]],[`The ${A} hours are ${z.o}. Your sign is ${z.e}.`],[Q.n<15?'Happy Lunar New Year! Chúc mừng năm mới!':`${left138()} until Lunar New Year, the Year of the ${cap138(ZY138[(ZY138.indexOf(y)+1)%12])}!`],[window.MK167?MK138[Math.floor(i/12)%MK138.length]:z.q[Math.floor(i/12)%z.q.length]]][i%12]};
 // decorated from two weeks before the new year until the lanterns come down on day 15
 const LN138=window.LN138=()=>yr138().n<15||dl138()<15;
 const ho138=document.createElement('div');ho138.id='ho138';ho138.setAttribute('role','status');ho138.innerHTML='<canvas width="88" height="88"></canvas><span></span>';document.body.append(ho138);
@@ -14658,7 +14659,7 @@ RT.hall={init(g,R){const S=TM;S.bf=null;S.tr138=null;R.hj=-1;R.hp=0;S.qh138=ask1
   const ok=hr138(j)===Q.n;mark104(Q.k,ok&&!Q.no);S.say=[];if(ok){S.stars+=5;fanfare();talk(0,`Yes! ${hr138(j)}!`,.1)}else{const s=Q.hid?`The long hand points at ${Q.n}. 5 minutes for every number.`:`That is ${hr138(j)}. The answer was ${Q.n}.`;vo138(s);S.tip138={s,t:3.4}}
   ir142(()=>fight138(j))}};
 // after three wins somebody floats down on a cloud in the middle of the clock
-const KG138=window.KG138=()=>Object.keys(PF.tr138||{}).length>2;
+const KG138=window.KG138=()=>!!window.MK167&&Object.keys(PF.tr138||{}).length>2;
 function fight138(j){const S=TM,W=S.W,a=ZH138[j],k=TK138[a],g=W.steps[1],z=ZT138[a];S.tr138=a;g.k=k;W.bsl[0].k=k;g.s=(BC53[k].sz||1)*(k==='teddy'||k==='gus'?4.2:2.7);g.rs=z.r.map(l=>[2,l]);g.by=[];S.th138=j;S.bf=null;goR(1,1);S.p.forEach((p,i)=>{p.x=i?2:-1;p.z=g.z0-5.5;p.y=g.y;p.sf=[p.x,g.y,p.z]});for(const p of S.c4||[])if(p){p.x=(R()-.5)*6;p.z=g.z0-5.5;p.y=g.y;p.vy=0;p.sf=[p.x,g.y,p.z]}}
 function back138(won){const S=TM,g=S.W.steps[0];if(won){(PF.tr138??={})[ZH138[S.th138]]=(PF.tr138[ZH138[S.th138]]||0)+1;keep();fanfare()}S.bf=null;S.say=[];goR(0,1);const a=S.th138===12?[0,-5]:pad138(S.th138||0,.45);all52().forEach((p,i)=>{p.x=a[0]+(i%4-1.5)*1.3;p.z=a[1]+1;p.y=g.y;p.vy=0;p.sf=[p.x,g.y,p.z];p.k53=null;p.g53=0})}
 function go138(){const S=TM;stay21();Object.assign(S,{hub:0,pn:null,cut:'',gm:'team',ph:'play',nx:0,cn:null,won:0,from:0,ch:15,ngt:0,old:0,mgs:0,pkd:0,rs9:null,hall138:1,stars:0,loc:1,np:1,ir142:null});PF.lg='hall';keep();teamStage(4,1+ri(9e5),0);goR(2,1);for(const p of S.c4||[])if(p){p.x=(Math.random()-.5)*7;p.z=89;p.y=0;p.vy=0;p.sf=[p.x,0,p.z]}teamUI()}
@@ -14754,7 +14755,7 @@ function teach139(a){if(!M139[a])return;const q=q139();(q.bt??={})[a]=1;q.has=1;
 const cv139=document.createElement('canvas');cv139.id='rn139';cv139.hidden=true;$('dash').append(cv139);let lt139=performance.now(),hm139=0;
 function tick139(){const n=performance.now(),dt=Math.min(.1,(n-lt139)/1000);lt139=n;const S=TM,w=w139(),q=PF.ml139,f=fx139;if(S)pad139();
  const sh=!!(q?.has&&w&&!(S.W?.hall&&S.R?.s===1&&S.bf?.st==='fin'));if(zb139.hidden===sh){zb139.hidden=!sh;if(sh&&!zb139.firstChild)try{const c=document.createElement('canvas');c.width=c.height=112;c.getContext('2d').drawImage(GFX.zit139(),0,0,112,112);zb139.append(c)}catch{}}if(!w&&!zp139.hidden)shut139();
- if(w==='hall'&&!q?.has&&S.R.s===0&&S.t>5){q139().has=1;keep();zb139.classList.add('new');tip139('The Monkey King gives you his magic ukulele! Win to learn melodies.');tell101('xAsta','The magic ukulele is yours!')}
+ if(w==='hall'&&!q?.has&&S.R.s===0&&S.t>5){q139().has=1;keep();zb139.classList.add('new');tip139(window.MK167?'The Monkey King gives you his magic ukulele! Win to learn melodies.':'You found a magic ukulele! Win to learn melodies.');tell101('xAsta','The magic ukulele is yours!')}
  if(S?.tc139&&w&&!S.bf?.ld&&(S.tc139.t-=dt)<=0){const a=S.tc139.a;S.tc139=null;open139('learn',a)}
  if(S&&w){if(!zp139.hidden||S.ox139>S.t)for(const p of S.st===4?all52():[])p.iv53=Math.max(p.iv53||0,S.t+.3);if(S.dn139&&(S.dn139.t-=dt)<=0)S.dn139=null;
   f.copy=Math.max(0,f.copy-dt);f.pal=Math.max(0,f.pal-dt);f.rain=Math.max(0,f.rain-dt);const F=F53();if(f.copy>0&&F&&F.ld&&!['in','hurt','again','fin'].includes(F.st)&&(f.ct=(f.ct||0)-dt)<0){f.ct=1.6;str52(F.x,F.g.y+2.4,F.z+1,'#ffe04d',6,1);note(660,.1,.05,'triangle');F.sq=.7;dmg85(F,yR()?4:3)}
@@ -14825,7 +14826,7 @@ RT.hall.tick=function(g,dt){const S=TM,R=S.R,Q=S.qh138;if(S.brk144){S.brk144.t+=
  if(S.ir142)return;for(const p of all52())if(!p.gh)walk144(p);
  // the helpers stay with you
  const me=S.p[myI()];for(const p of[...S.p,...(S.c4||[])])if(p&&p!==me&&!p.gh&&bt20(all4().indexOf(p))&&Math.hypot(p.x-me.x,p.z-me.z)>14){p.x=me.x+(Math.random()-.5)*3;p.z=me.z+1.5;p.o144=null}
- let j=-1;for(const p of all52())if(!p.gh&&p.on)for(let i=0;i<13;i++){const a=spot144(i);if(Math.hypot(p.x-a[0],p.z-a[1])<2)j=i}
+ let j=-1;for(const p of all52())if(!p.gh&&p.on)for(let i=0;i<(window.MK167?13:12);i++){const a=spot144(i);if(Math.hypot(p.x-a[0],p.z-a[1])<2)j=i}
  if(j===12&&!KG138()){if(R.hj!==12){R.hj=12;S.tip138={s:'Beat 3 bosses to wake the Monkey King!',t:4};vo138('Beat 3 bosses to wake the Monkey King!')}return}
  if(j!==R.hj){R.hj=j;R.hp=0;if(j>=0){note(660,.1,.05,'triangle');vo138(j===12?'The Monkey King!':`${hr138(j)}. ${cap138(ZH138[j])}!`)}}
  // you hear whose path it is when you walk past
@@ -15593,7 +15594,7 @@ LS164={
    if(l.at>=0&&l.w>0){const[a,b]=P(SE164[l.at],FO164-1.9,.4);ring75(x,a,b,30*u,Math.min(1,l.w),7*u)}}
   const by=V.kd==='woods'?h-62*u:h;if(l.nt)Q76.mount.tip(x,w,by,u,l.nt.s);else if(l.st==='go')Q76.mount.tip(x,w,by,u,l.k==='share'?(l.fx5?'Ask for one back!':'Step to a friend: one peach!'):'Which basket? Stand by it!')}};
 Object.assign(window,{LS164,SE164,FO164});
-{const g0=MV137.go;MV137.go=function(S,V,W,L,k,cb,boss){if(!boss&&next151())return LS164.go(S,V,W,L,k,cb);return g0.call(this,S,V,W,L,k,cb,boss)};
+{const g0=MV137.go;MV137.go=function(S,V,W,L,k,cb,boss){if(window.MK167&&!boss&&next151())return LS164.go(S,V,W,L,k,cb);return g0.call(this,S,V,W,L,k,cb,boss)};
  const t0=A137.tick;A137.tick=function(S,V,dt){if(V.ls)for(const p of V.f)if(p.bo)p.b164=1;t0.call(this,S,V,dt);if(V.ls)LS164.tick(S,V,dt)};
  const r0=RG137.tick;RG137.tick=function(S,V,W,q,...a){if(V.ls){q.rg=null;q.rv=null;return}return r0.call(this,S,V,W,q,...a)};const w0=RI137.wait;RI137.wait=function(S,V,...a){if(V.ls)return;return w0.call(this,S,V,...a)};const p0=G163.tick;G163.tick=function(S,V,...a){if(V.ls)return;return p0.call(this,S,V,...a)};
  for(const k of['globe','roam','ville','woods']){const h=Q76[k].hud;Q76[k].hud=function(x,w,z,S,V,u,A){const r=h.call(this,x,w,z,S,V,u,A);if(V.ls&&!V.mv&&!V.ri)try{LS164.hud(x,w,z,S,V,u)}catch(e){console.error(e)}return r}}}
