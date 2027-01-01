@@ -35,7 +35,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | More, less, same; shapes; sorting | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
-| Reading a clock: o'clock | Zodiac Hall | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
+| Reading a clock: o'clock | Boss Fights (the cave) | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
 | Following a map to a place | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: walk your own dot to the X |
 | Counting out dollars | Corner Market (in Driving) | built |
 | Days, weather, feelings, taking turns | | |
@@ -46,7 +46,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Typing with all fingers | Type Hop | built |
 | Times tables to 10x10 | Plushie Brawl | built, 3 steps (2, 5, 10; 3, 4; 6 to 9): charge up the table to the bot's number |
 | Dividing | Rocket-Bike Rush (after the Plushie Brawl arena) | built: share the tank into equal packs, ride over the right one |
-| Clock and time word problems | Zodiac Hall | built, 3 steps: hours later, hours ago, minutes on the long hand by 5s. Time to the minute is not built |
+| Clock and time word problems | Boss Fights (the cave) | built, 3 steps: hours later, hours ago, minutes on the long hand by 5s. Time to the minute is not built |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
 | Area and perimeter | Forest Nights (the garden) | built: fence pieces go around, seeds fill the inside |
 | Skip counting, by 2 to 9 | Forest Nights (the cave) | built: step on the stones in order |

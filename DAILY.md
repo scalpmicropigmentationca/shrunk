@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Boss Fights is a hidden cave**
+- Done (Joe: not a platform, a hidden cave you walk into, it fills the whole screen): the Zodiac Hall is called Boss Fights. You start outside, the leaves move aside, you walk into the dark and stand in a big cavern. The clock hangs on the wall. Low camera, one floor to the edge of the picture. Skill kept: telling time.
+- Done: the magic instrument is a ukulele now, same notes, tunes and saves. Forest Nights: weapons on the camper cards instead of hats.
+- Standing wish from Joe: no platforms in any game, worlds you walk around in. Next: the other games with platforms. Tested on a simulated phone, not a real one.
+
 **Jan 1, 2027, hop courses, sports cars and the charged spin**
 - Done (Joe: lifting while racing is super unclear, make it a hop course): in Sky Trail the carry, push and hold steps are hop courses now, and fishing, pulling and shooting happen by themselves in the ring. Rides: steer around the walls, any button hops. Old steps are archived.
 - Done (Joe: no wack looking cars): new sports cars in Driving, Chick Crossing and the story, plus a jet and a helicopter there. Charged spin with LED lights and glowing dust in the four big lands. No lesson changed; every skill stays as it was.

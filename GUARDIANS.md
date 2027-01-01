@@ -13,6 +13,7 @@ Feeling to aim for: the warmth, mischief and friendship of the 1986 Chinese tele
 - Chinese and Vietnamese traditions are shown as themselves, each by its own name. The Vietnamese zodiac has the Cat and the Water Buffalo.
 - No gambling, no pay to win. Not every foe is bad.
 - Nobody climbs on or fights near sacred statues. Other faiths' calm places get the same care.
+- No floating platforms. Every place is ground you walk on that fills the whole screen, seen from low behind the plushie, as if you were standing in it (Joe: one day on Apple Vision Pro).
 - One finished piece at a time, tested before the next. Say plainly what is not built.
 
 ## Kingdoms
@@ -23,12 +24,12 @@ Rat: underground, cleverness. Ox (Water Buffalo): mountain farms, patience. Tige
 |---|---|
 | 1. Look over the game, finish open work | started: zodiac bosses, friends, fortunes (src138) |
 | 2. Shared camera, movement, lock-on, saves, quests | the adventure engine of src101 has follow camera, lock-on, roll, climb, swim, quests and one profile. Missing: strafing while locked on, cutscene camera for story, controller check |
-| 3. Lunar New Year village (Chinese New Year and Tết) and opening scene | not built. Done so far: the Quiet Garden, koi, guardian lions in Adventure Village; lanterns in the Zodiac Hall around the new year |
-| 4. The Monkey King as teacher, training area, Golden Staff | training area built (Zodiac Hall, src138), he appears after three wins. Golden Staff not built |
+| 3. Lunar New Year village (Chinese New Year and Tết) and opening scene | not built. Done so far: the Quiet Garden, koi, guardian lions in Adventure Village; lanterns in the Boss Fights cave around the new year |
+| 4. The Monkey King as teacher, training area, Golden Staff | training area built (Boss Fights, a hidden cave, src138 and src142), he appears after three wins. Golden Staff not built |
 | 5. Flower Fruit Mountain, the first full kingdom and the measure for the rest | not built. NEXT, together with the Golden Staff |
 | 6. The other eleven kingdoms | not built |
 | 7. Teamwork games, seasons and progress joined in | not built |
 | 8. Testing, speed, accessibility, polish | not built |
 
 ## The Twelve Celestial Melodies
-A magic string instrument, our own, after the guzheng and the đàn bầu. Five notes. Each guardian teaches one melody and each melody does something in the world. Built: the instrument, twelve melodies with an effect each, listen and repeat, free play, song list, saving, the singing stones. Not built: playing together as two, puzzles in the kingdoms. See src139/README.md.
+A magic ukulele (Joe asked for it on Jan 1, 2027; it was a zither after the guzheng and the đàn bầu before). Five notes. Each guardian teaches one melody and each melody does something in the world. Built: the instrument, twelve melodies with an effect each, listen and repeat, free play, song list, saving, the singing stones. Not built: playing together as two, puzzles in the kingdoms. See src139/README.md.
