@@ -1,0 +1,2 @@
+# src173: small, chubby cars, helicopter and jet (Joe, 1 Jan 2027, with a picture of tiny sports cars)
+`car173`, `hel173`, `rot173`, `jet173`: the rides of src137 squeezed short (`wrp173`), big wheels close together, round hips. Own shapes, no real car. Used in the four big lands, in the smaller games (`mini138`) and in the story rides (`rc0` to `rc4`). Seats in seats173.js, camera closer. `BIG173=1` brings the long ones back.

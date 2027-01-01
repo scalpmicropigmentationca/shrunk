@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, small cars and party boats (Joe)**
+- Done: the three sports cars, the helicopter and the jet are small and chubby now, with big wheels, everywhere they are used.
+- New: party boats on the lakes of the four big lands, with LED lights under the water line and along the roof. Everybody hops on and steers.
+- Forest Nights: the camper you pick brings the weapon on the picture, you are not asked twice.
+- Looks and rides only, no lesson changed. Checked in a computer test, alone. Not on a real phone.
+
 **Jan 1, 2027, the big cannon (Joe: no more party bus)**
 - Done: in the four big lands everybody hops into a knitted cannon, turns it with the stick, and everybody taps: BOOM, high up over the land, then down on the fidget spinner. With a friend both tap. The cannon stays there, hop in again any time.
 - The ride over the map is archived. Controls and looks only, no lesson changed.
