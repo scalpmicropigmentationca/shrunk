@@ -32,7 +32,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
-| More, less, same; shapes; sorting | | |
+| Which is more, which is less, up to 10 | Flower Fruit Mountain | built, 2 steps (to 5, to 10): stand on the staff with more pieces, only that one reaches |
+| The same amount; shapes; sorting | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
 | Reading a clock: o'clock | Boss Fights (the cave) | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
@@ -51,7 +52,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Area and perimeter | Forest Nights (the garden) | built: fence pieces go around, seeds fill the inside |
 | Skip counting, by 2 to 9 | Forest Nights (the cave) | built: step on the stones in order |
 | Fractions: same size, with measuring cups (3 scoops of 1/4 is 3/4) | Plushie Kitchen | built |
-| Fractions: compare | | |
+| Fractions: compare | Flower Fruit Mountain | built, 3 steps (same bottom number; same top number; one under and one over a half): stand on the longer staff, only that one reaches |
 | Reading a number line (oven dial, by 25s) | Plushie Kitchen | built |
 | Add and subtract big numbers, up to 1,000,000 | | |
 | Multiply bigger numbers | | |
@@ -74,6 +75,6 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Old skills come back | built inside ABC Garden (letters, rhymes, blending). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
 | Reading out loud | built: `say87('...')`. The voice only speaks in the learning games listed in `voiceOn` (add a new game's name there) and once sound is on. Single letter sounds: `snd111('s_m')` |
 | Grown-ups page behind settings | built: the gear on the planet screen, Grown-ups |
-| Certificates | built: one for each of the 30 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
+| Certificates | built: one for each of the 32 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
 
 For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). Add its certificate to `CT133` in src133 (key, then 0 for little or 1 for big): say only what the game really shows. `due104('skill')` says when an old one should come back.

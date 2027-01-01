@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Flower Fruit Mountain and the Golden Staff**
+- Done: a new planet, Sedna. A walk up the Monkey King's mountain with a staff that grows: over two rivers, up two cliffs, up to two peaches for the hungry little monkeys. Skills: which is more (little), which fraction is more (big). The staff is yours after the first climb. All planets opened without errors before and after.
+- Next: little path, clapping the beats in a word. Then GUARDIANS.md, the line marked NEXT. Tested on a simulated phone and with two players on one phone, not a real phone, not with two phones, and the voice was not heard.
+
 **Jan 1, 2027, the long cave and pick your weapon**
 - Done (Joe: different paths to the bosses in the correct order, a bigger map, bosses in glass tanks like a lab, more powerful): twelve paths, twelve tanks, the Monkey King at the end. Skill kept: telling time, with a clock on the screen everywhere.
 - Done (Joe: a weapon menu at the start and a bag to swap, like the big adventure games): eight toy weapons in Sky Trail and Boss Fights.
