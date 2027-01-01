@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Monkey King teaches (Joe: he just comes and beats everyone up, no purpose, teaches nothing)**
+- Done: at the gold rings he does not fight any more. He comes because somebody needs help, says why, and the player does it. Share: three friends look grumpy, they are only hungry; step to a friend to give a peach until it is fair. Look twice: a shy friend hides in one of four baskets; put the clues together. A friend with a code: two lift the heavy lid.
+- Skills: sharing fairly and putting two clues together (little); dividing with some left over and working it out from three clues, with "not" and "next to" (big). A miss is explained, then the same one again.
+- The eight old episodes (cloud, staff, copy, bell, trick, fan, gourd, kind) are archived, still in the code, so his staff moves no longer show at the rings (they still do on the mountain). Every third ring is still the place's own scene.
+- Checked in all four worlds, both levels, a small screen, and one friend by code, in a computer test. Not on a real phone, and the voice was not heard.
+
 **Jan 1, 2027, the collection, and presents**
 - Done: 24 little knitted friends of our own, in two sets. Presents appear now and then in the four big worlds; walk up and one hops out. Alone one is enough; with a friend near, two pull the ribbon and both get it. Christmas Friends come every December. Four kinds: common, uncommon, rare, super rare.
 - Rare means seen less often. Nothing is for sale, no present holds one you already have, so a set is done after 12 presents. At most 5 new ones a day. Each plushie has its own book (planet screen, beside the lantern). To look at Christmas early: ?presents=xmas.
