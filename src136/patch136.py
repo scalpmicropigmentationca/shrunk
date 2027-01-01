@@ -1,0 +1,28 @@
+# Ride the hot air balloon in Team Work. usage: patch136.py in.html out.html (after patch135)
+import sys,os
+H=os.path.dirname(os.path.abspath(__file__));s=open(sys.argv[1]).read()
+if 'B136={' in s:sys.exit('already in')
+def r(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a[:110]);s=s.replace(a,b)
+r("function R108(e,t,o,V,A,a,BL,model,i,cam,P){",open(H+'/gfx136.js').read()+"function R108(e,t,o,V,A,a,BL,model,i,cam,P){")
+r("Q76.globe={seed:32,ic:'x9pom',",open(H+'/game136.js').read()+"Q76.globe={seed:32,get ic(){return TM?.vs?.fl?'dn136':'x9pom'},")
+# the standing balloon at the Balloon Field is now the one you ride (its old drawing is kept in pl108)
+r("W.S.forEach((n,i)=>{let q=gsf8(n,0,6);put(","W.S.forEach((n,i)=>{if(i===4)return;let q=gsf8(n,0,6);put(")
+r("V.vis=new Set;V.pop=null;for(const b of V.bs)b.off=0}","V.vis=new Set;V.pop=null;B136.reset(V);for(const b of V.bs)b.off=0}")
+r("  const T=V.tk;if(T&&(T.k==='push'||T.k==='pull')){const R=","  for(const b of V.bl)if(v108.dot(b.n,p.n)>.99){const d=v108.d(p.n,b.n);if(d<2.9&&p.h<b.h+2.4)p.n=v108.n(v108.go(b.n,d<.01?v108.N(b.n):v108.to(b.n,p.n),2.9))}\n  const T=V.tk;if(T&&(T.k==='push'||T.k==='pull')){const R=")
+r("  for(const p of all){const bot=p===V.pal||","  const was=V.fl;if(was)B136.fly(S,V,all,me,dt,F0);else for(const p of all){const bot=p===V.pal||")
+r("  // which way? The name of the direction follows you","  if(!was)B136.wait(S,V,all,me,dt);\n  // which way? The name of the direction follows you")
+r("V.wt+=dt;if(V.wt>24","V.wt+=V.fl?0:dt;if(V.wt>24")
+r("  if(go){W.S.forEach((s,i)=>","  B136.trail(S,V,all,me,dt,go,l,n);\n  if(go&&!V.fl){W.S.forEach((s,i)=>")
+r("(V.tk?1.6:0))-c.d)","(V.tk?1.6:0)+(V.fl?8.5:0))-c.d)")
+r("c.x=0;c.y=c.h;c.z=0}\n  const F=this.view(c);for(const p of all)","c.by=(c.by||0)+((V.fl?1:0)-(c.by||0))*(1-Math.exp(-dt*2));c.x=0;c.y=c.h;c.z=0}\n  const F=this.view(c);for(const p of all)")
+r("cam.lookAt(0,hh+2.05+c.up*.35,-3.2);\n o.l.position.set(-9,22+hh,8)","{let q=c.by||0;cam.position.y+=q*8.5;cam.lookAt(0,hh+2.05+c.up*.35-q*3.2,-3.2-q*1.5)}\n o.l.position.set(-9,22+hh,8)")
+# the clue says fly while you fly
+r("clue(V,me,re){const big=!yR(),","clue(V,me,re){if(V.fl&&V.fl.t<4){V.dn8=null;return}const big=!yR(),")
+r("this.say(V,last?`All the lamps are ready!","this.say(V,(q=>V.fl?q.replace(/\\bGo /,'Fly ').replace(/\\bgo /,'fly ').replace(/ About \\d+ steps\\./,''):q)(last?`All the lamps are ready!")
+r("Find the ${DN108[i][0].toUpperCase()} on your compass.`)}","Find the ${DN108[i][0].toUpperCase()} on your compass.`))}")
+r("?`Go ${DN108[V.dn8]}`+(big?","?`${V.fl?'Fly':'Go'} ${DN108[V.dn8]}`+(big&&!V.fl?")
+r("  if(V.hm.length>1)tag75(x,V,S,2.9)}};\n{const c=document.createElement('style');c.textContent='body.gl108","  for(const b of V.bl||[])if(b.c>0){const q=this.at(this.view(c),b.n,b.h+3.2),[a,d]=GFX.spot(q[0],q[1],q[2]);ring75(x,a,d,26*u,b.c,8*u)}\n  if(V.hm.length>1)tag75(x,V,S,2.9)}};\n{const c=document.createElement('style');c.textContent='body.gl108")
+r(" let T=V.tk,glo=(n,h,s,col)=>{let p=at(n,h);K75.D(o.glow,p[0],p[1],p[2],s,1,s,0,0,0,col)},"," let T=V.tk,glo=(n,h,s,col)=>{let p=at(n,h);K75.D(o.glow,p[0],p[1],p[2],s,1,s,0,0,0,col)};R136(e,t,o,V,F,at,prop,glo,see,PL,pool);let ")
+open(sys.argv[2],'w').write(s)

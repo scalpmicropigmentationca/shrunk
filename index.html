@@ -5315,14 +5315,30 @@ function B108(e,g,t){let W=e.vs.W;[gR8,gv8,gof8,gH8,gQ8,gsf8]=W.api;let R=gR8,ca
  ball(256,128,W.H,(n,lo,la)=>{let h=W.H(n),j=Math.sin(lo*23+la*31)*Math.cos(lo*17-la*19),pd=W.pd(n),dO=gv8.d(n,W.O);if(h<-.35)return h<-1.6?"#d8c69a":"#f5dfae";if(dO<12.6)return"#a99a92";if(pd<1.25)return"#dcbb86";let sn=gv8.d(n,W.S[6]),pu=gv8.d(n,W.S[3]),mu=gv8.d(n,W.S[1]);if(sn<17+j*3||h>6.2)return j>.2?"#eef4ff":"#d3e2f5";if(pu<16+j*3)return j>0?"#d9b45e":"#c9c25a";if(mu<15+j*3)return j>0?"#74c79a":"#86d2a4";return j>.3?"#74cc62":j<-.35?"#52ae52":"#62bd5a"});
  {let m=ball(72,36,()=>W.WY,()=>"#5fc4ee");U.w108=m}
  let Y=new V3(0,1,0),put=(l,n,h,yaw,s=1,vis=.45)=>{let m=new K75.Z(K75.I(l),K75.O.toy),q=q108(n,yaw,Q4,M4);m.position.set(n[0]*(R+h),n[1]*(R+h),n[2]*(R+h));m.quaternion.copy(q);m.scale.setScalar(s);m.castShadow=m.receiveShadow=!0;m.frustumCulled=!1;G.add(m);U.st108.push([m,n,vis]);return m};
- W.S.forEach((n,i)=>{let q=gsf8(n,0,6);put(pl108[i](),q,.45,bw108(q,W.O),1.12,.2)});put(sq108(),W.O,.42,0,1,.3);U.lp108=W.lp.map(n=>put(lp108(),n,.42,0,1,.3));U.sa108=put([-1,1].flatMap(q=>[0,1].map(k=>K75.w(k?"#fff6e6":"#ffd9e6",0,q*1.75,0,.8,3.1,.12,[0,0,0],.08))).slice(0,2).concat([K75.w("#fff6e6",1.75,0,0,3.1,.8,.12,[0,0,0],.08),K75.w("#ffd9e6",-1.75,0,0,3.1,.8,.12,[0,0,0],.08),so84("#ffd23d",0,0,.12,.3)]),gsf8(W.S[0],0,3.75),6.4,bw108(gsf8(W.S[0],0,3.75),W.O),1.05,.2);
+ W.S.forEach((n,i)=>{if(i===4)return;let q=gsf8(n,0,6);put(pl108[i](),q,.45,bw108(q,W.O),1.12,.2)});put(sq108(),W.O,.42,0,1,.3);U.lp108=W.lp.map(n=>put(lp108(),n,.42,0,1,.3));U.sa108=put([-1,1].flatMap(q=>[0,1].map(k=>K75.w(k?"#fff6e6":"#ffd9e6",0,q*1.75,0,.8,3.1,.12,[0,0,0],.08))).slice(0,2).concat([K75.w("#fff6e6",1.75,0,0,3.1,.8,.12,[0,0,0],.08),K75.w("#ffd9e6",-1.75,0,0,3.1,.8,.12,[0,0,0],.08),so84("#ffd23d",0,0,.12,.3)]),gsf8(W.S[0],0,3.75),6.4,bw108(gsf8(W.S[0],0,3.75),W.O),1.05,.2);
  // three skies of deep blue with a glowing ribbon of stars
  U.sk108=[["#1a4fc4","#4aa8f0","#d6f1ff"],["#3a2a9a","#a868d8","#ffd6e8"],["#0f5a86","#3fc0b8","#e0fff0"]].map(k=>{let s=new K75.Z(new K75.Te(165,40,24),new K75.Jt({map:sk108(k),fog:!1,side:1,depthWrite:!1}));s.renderOrder=-30;s.frustumCulled=!1;s.visible=!1;g.add(s);return s})}
 var P108=Math.PI,bw108=(a,b)=>{let d=gv8.to(a,b),N=gv8.N(a),E=gv8.x(N,a);return Math.atan2(gv8.dot(d,E),gv8.dot(d,N))},q108=(n,yaw,Q4,M4)=>{let N=gv8.N(n),E=gv8.x(N,n),f=[0,1,2].map(i=>N[i]*Math.cos(yaw)+E[i]*Math.sin(yaw)),r=gv8.x(n,f),m=new M4;m.set(r[0],n[0],f[0],0,r[1],n[1],f[1],0,r[2],n[2],f[2],0,0,0,0,1);return new Q4().setFromRotationMatrix(m)},
  sk108=k=>{let c=document.createElement("canvas");c.width=1024;c.height=512;let x=c.getContext("2d"),G=x.createLinearGradient(0,0,0,512);G.addColorStop(0,k[0]);G.addColorStop(.32,k[0]);G.addColorStop(.485,k[1]);G.addColorStop(.52,k[2]);G.addColorStop(1,k[2]);x.fillStyle=G;x.fillRect(0,0,1024,512);let s=77,r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<150;i++){let q=(r()+r()+r())/3,X=r()*1024,Y=20+Math.abs(Math.sin(X/1024*6.283))*150+(q-.5)*170,R=24+r()*54,g=x.createRadialGradient(X,Y,0,X,Y,R),h=i%3?"255,255,255":"255,190,240";g.addColorStop(0,`rgba(${h},.17)`);g.addColorStop(1,`rgba(${h},0)`);x.fillStyle=g;x.fillRect(X-R,Y-R,R*2,R*2)}for(let i=0;i<760;i++){let y=r()*240;x.globalAlpha=.35+r()*.65;x.fillStyle=i%5?"#ffffff":"#ffe9a0";x.beginPath();x.arc(r()*1024,y,.5+r()*r()*2.1,0,7);x.fill()}x.globalAlpha=1;let o=new K75.Bn(c);o.colorSpace=K75.nn;return o};
+/* ---- the hot air balloon: twelve wool stripes, a woven basket you can see into, little flags and a scarf of pompoms ---- */
+Object.assign(K75.Nt,{dn136:()=>K75.I([K75.w("#fff6e6",0,1.15,0,.5,.9,.3,[0,0,0],.12),K75.$("#ff8f5c",0,.5,0,.62,.8,[K75.P,0,0])]),
+ ba136:()=>{let{C,N,u,w,nt,Te,I,P}=K75,L=[],col=["#ff6f7f","#fff3d6","#ffb43d","#fff3d6","#6fcf8a","#fff3d6","#5fb4ff","#fff3d6","#b48aff","#fff3d6","#ff8fc4","#fff3d6"],RR=4.3,CY=11.2;
+  for(let i=0;i<12;i++){let g=new Te(RR,5,22,i*P/6,P/6+.004),p=g.attributes.position;for(let j=0;j<p.count;j++){let y=p.getY(j)/RR,k=1;if(y<0){k=1-.2*y*y-.28*y*y*y*y;p.setY(j,y*RR*1.24)}let a=Math.atan2(p.getZ(j),p.getX(j)),f=(a-Math.round((a-P/12)/(P/6))*P/6-P/12)/(P/12);k*=1+.035*(1-f*f);p.setX(j,p.getX(j)*k);p.setZ(j,p.getZ(j)*k)}g.computeVertexNormals();L.push(nt(g,col[i],[0,CY,0]))}
+  L.push(u("#ffb43d",0,CY+RR+.1,0,.55,.35,.55),N("#e0608f",0,CY-4.6,0,1.55,.2,[P/2,0,0]),C("#e0608f",0,CY-5.05,0,1.5,1.15,.8));
+  for(let i=0;i<24;i++){let a=i*P/12;L.push(u(i%2?"#ffd23d":"#ff8fb8",Math.cos(a)*(RR+.16),CY-.1+(i%2)*.16,Math.sin(a)*(RR+.16),.24))}
+  for(let i=0;i<4;i++){let a=i*P/2+P/4,c=Math.cos(a),s=Math.sin(a);L.push(C("#8a5a3a",c*1.5,4,s*1.5,.055,.055,4.9,[-s*.11*1.2,0,c*.11*1.2]))}
+  L.push(C("#c98a4a",0,.2,0,1.75,1.7,.34));for(let i=0;i<5;i++)L.push(N(i%2?"#e0a86a":"#c98a4a",0,.34+i*.27,0,1.72+i*.045,.19,[P/2,0,0]));L.push(N("#a8683a",0,1.68,0,1.96,.2,[P/2,0,0]));
+  for(let i=0;i<8;i++){let a=i*P/4+P/8;L.push(u("#fff3d6",Math.cos(a)*2.12,.62,Math.sin(a)*2.12,.26,.3,.26),C(["#ff6f7f","#5fb4ff"][i%2],Math.cos(a)*2.1,1.12,Math.sin(a)*2.1,.05,.05,.7))}
+  L.push(C("#8a8aa0",0,5.35,0,.3,.42,.4));return I(L)},
+ rg136:()=>K75.I([K75.N("#ffd23d",0,0,0,4.1,.17,[K75.P/2,0,0]),...Array.from({length:12},(_,i)=>K75.u("#fff6e6",Math.cos(i*.5236)*4.1,.1,Math.sin(i*.5236)*4.1,.3,.16,.3))])});
+function R136(e,t,o,V,F,at,prop,glo,see,PL,pool){{let I=pool("dt136",36,ball76);I.castShadow=!1;for(let q of V.trl||[])if(!q.off&&see(q.n,.62))PL(I,q,.42+Math.sin(t*5-q.k*.7)*.07,["#ffd23d","#ff6fa8","#ff9a3d"][q.k%3],Math.sin(t*4-q.k*.7)*.12)}
+ (V.bl||[]).forEach((b,j)=>{let on=V.fl===b;if(!on&&!see(b.n,.3))return;let m=prop("ba136",b.n,b.h,b.f,1,"ba"+j);if(on){let v=b.vt,s=.018;m.rotateOnWorldAxis(new m.position.constructor(1,0,0),Math.max(-.16,Math.min(.16,gv8.dot(v,F.b)*-s)));m.rotateOnWorldAxis(new m.position.constructor(0,0,1),Math.max(-.16,Math.min(.16,gv8.dot(v,F.r)*s)))}
+ {let p=at(b.n,b.h+6.1),k=on?b.fi>0?1+Math.sin(t*40)*.15:.34:.0;if(k>0){K75.D(o.glow,p[0],p[1],p[2]+1.2,5*k,1,7*k,K75.P/2,0,0,"#ffb040");K75.D(o.glow,p[0],p[1]-.2,p[2]+1.3,2.4*k,1,4*k,K75.P/2,0,0,"#fff0b0")}}
+ if(!on&&!V.fl&&!V.tk&&!V.pop&&!(V.pty>0)&&!b.lk){let s=1+Math.sin(t*3)*.03;prop("rg136",b.n,gH8(b.n)+.16,null,s,"rg"+j);glo(b.n,gH8(b.n)+.25,10+b.c*4,"#ffe08a")}
+ else if(on&&b.dn){let p=at(b.to,gH8(b.to)+.3);K75.D(o.glow,p[0],p[1],p[2],9+Math.sin(t*6),1,9+Math.sin(t*6),0,0,0,"#8cf0a0")}})}
 function R108(e,t,o,V,A,a,BL,model,i,cam,P){let c=V.c,W=V.W,R=gR8,U=o.g.userData,G=U.g108;if(!G)return;let F=gQ8.view(c),V3=cam.position.constructor,Q4=cam.quaternion.constructor,M4=cam.matrix.constructor,m4=U.m4||(U.m4=new M4),Qg=U.qg||(U.qg=new Q4),qa=U.qa||(U.qa=new Q4),Y=U.y1||(U.y1=new V3(0,1,0)),nv=U.nv||(U.nv=new V3);
  m4.set(F.r[0],F.r[1],F.r[2],0,F.n[0],F.n[1],F.n[2],0,F.b[0],F.b[1],F.b[2],0,0,0,0,1);Qg.setFromRotationMatrix(m4);G.quaternion.copy(Qg);G.position.set(0,-R,0);for(let[m,n,v]of U.st108)m.visible=gv8.dot(n,c.n)>v;
- if(cam.f108==null)cam.f108=cam.fov;cam.fov=a<1?70:52;cam.updateProjectionMatrix();let d=c.d,hh=c.h;cam.position.set(Math.sin(t*.16)*.08,hh+3.5+c.up+(d-8.3)*.34,d);cam.lookAt(0,hh+2.05+c.up*.35,-3.2);
+ if(cam.f108==null)cam.f108=cam.fov;cam.fov=a<1?70:52;cam.updateProjectionMatrix();let d=c.d,hh=c.h;cam.position.set(Math.sin(t*.16)*.08,hh+3.5+c.up+(d-8.3)*.34,d);{let q=c.by||0;cam.position.y+=q*8.5;cam.lookAt(0,hh+2.05+c.up*.35-q*3.2,-3.2-q*1.5)}
  o.l.position.set(-9,22+hh,8);o.l.target.position.set(0,hh,-3);o.l.target.updateMatrixWorld();let f=o.s.fog;f.near=34;f.far=120;let sk=V.rd%3;U.sk108.forEach((s,j)=>{s.visible=j===sk;s.quaternion.copy(Qg);s.quaternion.set(0,0,0,1);s.rotation.y=Math.atan2(gv8.dot(c.f,gv8.x(gv8.N(c.n),c.n)),gv8.dot(c.f,gv8.N(c.n)));s.position.set(0,hh-9,0)});let fc=["#a5dcfa","#e8b8e8","#a5ecdc"][sk];f.color.set(fc);
  if(U.w108)U.w108.scale.setScalar(1+Math.sin(t*1.2)*.0006);if(U.sa108)U.sa108.rotateZ(.018);
  let at=(n,h)=>gQ8.at(F,n,h),cn=c.n,PL=(I,q,s,col,hx=0,sy=s)=>{if(I.count>=I.mx)return;let k=q.q108||(q.q108=q108(q.n,q.r||0,Q4,M4)),D=I.d76,p=at(q.n,q.h+hx);D.position.set(p[0],p[1],p[2]);D.quaternion.copy(Qg).multiply(k);D.scale.set(s,sy,s);D.updateMatrix();I.setMatrixAt(I.count,D.matrix);I.setColorAt(I.count,I.c76.set(col));I.count++},
@@ -5337,7 +5353,7 @@ function R108(e,t,o,V,A,a,BL,model,i,cam,P){let c=V.c,W=V.W,R=gR8,U=o.g.userData
   prop=(nm,n,h,fw,s=1,key=nm,geo=K75.Nt[nm],sy=s)=>{let m=i(key,nm,geo),p=at(n,h);m.position.set(p[0],p[1],p[2]);m.rotation.set(0,fw?Math.atan2(gv8.dot(fw,F.r),gv8.dot(fw,F.b)):0,0);tilt(m,n);m.scale.set(s,sy,s);return m};
  A.forEach((p,g)=>{let hop=p.wet?Math.sin(t*3+g)*.07:0,m=model(g,p,2.05,p.x,p.y+hop,p.z,p.ch>0?{cheer:1}:V.tk?.k==="pull"&&V.tk.o?.[0]&&V.tk.o[1]&&!p.run?{hold:1,both:1}:p.on||p.wet?p.run?{walk:Math.min(1.2,.5+p.sp8*.08),rate:15}:{idle:1}:{air:1});if(p.ds>0)m.o.rotation.x=.35;tilt(m.o,p.n)});
  if(V.pal){let p=V.pal,b=p.run?Math.abs(Math.sin(t*12))*.28:Math.abs(Math.sin(t*2.4))*.05,q=Math.sin(Math.min(1,p.sq||0)*P*.5);prop("x9pom",p.n,p.h+b+(p.ch>0?Math.abs(Math.sin(t*9))*.7:0),p.fw,1.2*(1+q*.2),"pal",K75.Nt.x9pom,1.2*(1-q*.3))}
- let T=V.tk,glo=(n,h,s,col)=>{let p=at(n,h);K75.D(o.glow,p[0],p[1],p[2],s,1,s,0,0,0,col)},but=(n,h,s)=>{let m=prop("x9glb",n,h,null,s,"gb");m.rotation.y+=t*2;let p=at(n,h+.8*s);K75.D(o.glow,p[0],p[1],p[2]-.6,s*5,1,s*5,P/2,0,0,"#ffe08a")};
+ let T=V.tk,glo=(n,h,s,col)=>{let p=at(n,h);K75.D(o.glow,p[0],p[1],p[2],s,1,s,0,0,0,col)};R136(e,t,o,V,F,at,prop,glo,see,PL,pool);let but=(n,h,s)=>{let m=prop("x9glb",n,h,null,s,"gb");m.rotation.y+=t*2;let p=at(n,h+.8*s);K75.D(o.glow,p[0],p[1],p[2]-.6,s*5,1,s*5,P/2,0,0,"#ffe08a")};
  if(T){let S0=gH8(T.c);if(T.k==="pads"){T.pd.forEach((n,j)=>{let on=T.o?.[j],m=prop("pd108",n,gH8(n)-(on?.12:0),null,1,"pd"+j);K75.tint105(m,on?"#8cf0a0":["#ff8fb8","#6fc0f0"][j]);glo(n,gH8(n)+.3,on?6:4.4+Math.sin(t*4)*.4,on?"#8cf0a0":"#ffe08a")})}
   if(T.k==="push"){let m=prop("bl108",T.c,S0+1.6,null,1,"ball");m.rotateX(0);m.rotateZ(-(T.r||0));prop("bk108",gv8.go(T.b,gv8.to(T.a,T.b),2.6),gH8(T.b)-.05,null,1.1);glo(T.b,gH8(T.b)+.3,6,"#ffe08a")}
   if(T.k==="boost"){but(T.c,S0+6.2+Math.sin(t*2)*.2,1.1);glo(T.c,S0+.15,5+Math.sin(t*4)*.4,"#8cf0a0")}
@@ -9903,9 +9919,53 @@ const R0108=64,v108={dot:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],x:(a,b)=>[a[1]*b[2
   return{O,S,H,pd,WY,T,F,G,K,B,St,lp,hl,so:[...T.map(q=>[q.n,.75]),[O,3],...lp.map(q=>[q,.6]),...S.map(q=>[sf108(q,0,6),3])]}})(),
  DN108=['north','north-east','east','south-east','south','south-west','west','north-west'],
  H108=n=>W108.H(n);
-Q76.globe={seed:32,ic:'x9pom',
+// ======== THE HOT AIR BALLOON (Joe, 31 Dec 2026: his daughter wants to go in the balloon and ride it). Two of them: one by the square, one at the Balloon Field.
+// Stand in the gold ring and everybody hops in. The stick flies, the up arrow lights the burner, the down arrow lands on a good flat spot. Everybody in the basket steers together
+// The skill stays: the compass and the clue work from the sky too, and a job only starts once you are back on the ground
+const BA136=[off108([0,1,0],5.8,11.8),sf108(W108.S[4],0,6)],UP136=10.5,
+ // how high is safe here: over the lighthouse, the tree house and the hills
+ top136=n=>Math.max(UP136,H108(n)+6.5,v108.d(n,W108.S[2])<17?15:0,v108.d(n,W108.S[7])<15?13:0);
+W108.so=W108.so.filter(q=>v108.d(q[0],BA136[1])>.5&&!(q[1]===.75&&v108.d(q[0],BA136[0])<5.5));
+for(const k of['T','F','G'])W108[k]=W108[k].filter(q=>v108.d(q.n,BA136[0])>(k==='T'?5.5:3.4));
+for(let i=0;i<30;i++){const y=1-(i+.5)/15,a=i*2.39996,r=Math.sqrt(1-y*y);W108.B.push({n:[Math.cos(a)*r,y,Math.sin(a)*r],h:UP136+1.6+(i%3)*2.6,big:1,sky:1})}
+const B136={
+ reset(V){V.bl=BA136.map(n=>({n,h:H108(n),f:[1,0,0],c:0,lk:0}));V.fl=null;V.sn=null},
+ hum:(V,p)=>p!==V.pal&&!bt20(p.c)&&!NZ.on[p.c],
+ // a flat place with nothing in the way, as near as can be. A home spot is always good
+ spot(V,b){const other=n=>V.bl.every(q=>q===b||v108.d(q.n,n)>7),hm=BA136.filter(n=>v108.d(n,b.n)<9&&other(n)).sort((x,y)=>v108.d(x,b.n)-v108.d(y,b.n))[0];if(hm)return hm;
+  const ok=n=>{const h=H108(n);return h>-.15&&other(n)&&W108.S.every(q=>v108.d(q,n)>8.3)&&W108.so.every(q=>v108.dot(q[0],n)<.985||v108.d(q[0],n)>q[1]+3)&&W108.K.every(q=>v108.d(q.n,n)>4)&&[[2.4,0],[-2.4,0],[0,2.4],[0,-2.4]].every(q=>Math.abs(H108(off108(n,q[0],q[1]))-h)<1.1)};
+  for(let r=0;r<46;r+=1.5)for(let i=0;i<(r?14:1);i++){const n=off108(b.n,Math.cos(i*.4488)*r,Math.sin(i*.4488)*r);if(ok(n))return n}return BA136.find(other)||BA136[0]},
+ board(S,V,b,all){V.fl=b;Object.assign(b,{t:0,c:0,dn:0,g:UP136,vt:[0,0,0],vy:0,fi:1});V.sn=v108.d(b.n,W108.O)<17?'sq':W108.S.findIndex(q=>v108.d(q,b.n)<17);for(const p of all){p.b136=[p.n,p.h];p.ch=.6}nt75([392,523,659,784,1047],.05,95);this.burn(1);Q76.globe.say(V,'Up, up and away! The stick flies the balloon.');teamUI()},
+ burn(k){nz52(.16*k,.55,520);nz52(.07*k,.4,1900)},
+ // the trail (Joe, 31 Dec 2026: little dots to eat, a trail to the spot, not only a compass). The lesson stays: the clue still names the direction, and once a kid knows it the first dot is farther off, so you pick the way first and the dots say you were right
+ trail(S,V,all,me,dt,go,l,n){if(!go){V.trl=null;return}const far=V.trl&&!V.fl&&(V.tf=(V.tf||0)+dt)>2.5&&!V.trl.some(q=>!q.off&&v108.d(q.n,me.n)<13);if(V.trl&&V.tf>2.5)V.tf=0;if(V.fl&&V.trl&&V.fl.t<1)V.trl=null;
+  if(!V.trl||far&&l>12){V.tf=0;V.tn=0;V.trl=[];const big=!yR(),st=g104('dir108',0),a=Math.min(l*.45,big?15:st<1?3:9),d=v108.to(me.n,n),e=l-(V.q<V.rt.length?6:5);for(let q=a;q<e&&V.trl.length<34;q+=1.9){const p=v108.go(me.n,d,q);if(W108.so.every(o=>v108.dot(o[0],p)<.99||v108.d(o[0],p)>o[1]+.5))V.trl.push({n:p,h:Math.max(H108(p),W108.WY)+.75,k:V.trl.length,off:0})}}
+  if(!V.fl)for(const q of V.trl)if(!q.off)for(const p of all)if(v108.dot(p.n,q.n)>.9994&&v108.d(p.n,q.n)<1.5&&Math.abs(p.h+.7-q.h)<2.2){q.off=1;const k=V.tn++;note(NOTES[k%8]*(1+(k>>3)%2),.1,.045,'triangle');nz52(.035,.05,1500);if(k%3===2)S.stars++;p.sq=Math.max(p.sq||0,.22);Q76.globe.puff(V,q.n,q.h,7,1);break}},
+ // on the ground: is somebody standing in the gold ring?
+ wait(S,V,all,me,dt){if(V.tk||V.pop||V.pty>0){for(const b of V.bl){b.c=0;if(V.tk)b.lk=0}return}
+  for(const b of V.bl){let on=0,nr=0;for(const p of all)if(this.hum(V,p)){const d=v108.d(p.n,b.n);if(d<4.8&&Math.abs(p.h-b.h)<3){nr=1;if(d<3.5||p.sp8<5)on=1}}if(!nr)b.lk=0;
+   if(!V.hb&&v108.d(me.n,b.n)<10){V.hb=1;Q76.globe.say(V,'Stand in the gold ring to ride the balloon!')}
+   if(on&&!b.lk){const o=b.c;b.c+=dt/1.1;if((o*5|0)<(b.c*5|0))note(440+b.c*330,.08,.04,'triangle');if(b.c>=1)return this.board(S,V,b,all)}else b.c=Math.max(0,b.c-dt*2)}},
+ fly(S,V,all,me,dt,F){const b=V.fl,G=Q76.globe;b.t+=dt;b.fi=Math.max(0,(b.fi||0)-dt);let x=0,z=0,up=0,dn=0;
+  for(const p of all){if(this.hum(V,p)){x+=p.ix||0;z+=p.iz||0;up|=p.ja?1:0;dn|=p.bo?1:0}p.jb=p.ja||p.bo?1:0;p.ja=p.bo=0;p.sq=Math.max(0,(p.sq||0)-(p===V.pal?dt*2.6:0));if(p===V.pal)p.ch=Math.max(0,p.ch-dt)}
+  if(up&&b.t>.6){b.fi=.9;this.burn(.8);note(330,.2,.035,'triangle');if(b.dn){b.dn=0;b.g=UP136}else b.g=Math.min(30,Math.max(UP136,b.g)+6)}
+  if(dn&&b.t>1.5&&!b.dn){b.dn=1;b.to=this.spot(V,b);nt75([784,659,523],.045,110);G.say(V,'Down we go!')}
+  if(!b.dn&&b.fi<=0&&b.g>UP136)b.g=Math.max(UP136,b.g-dt*1.3);
+  const m=Math.min(1,Math.hypot(x,z)),w=m>.12&&!b.dn?v108.n(v108.t([0,1,2].map(i=>F.r[i]*x+F.b[i]*z),b.n)):null,l=b.dn?v108.d(b.n,b.to):0,low=clamp((b.h-3)/8,0,1);
+  let g=[0,0,0],k=1-Math.exp(-dt*1.9);if(b.dn){if(l>.02){const d=v108.to(b.n,b.to),v=Math.min(11,l*1.6+.3);g=d.map(q=>q*v);k=1-Math.exp(-dt*4)}}else if(w)g=w.map(q=>q*11*m*low);
+  for(let i=0;i<3;i++)b.vt[i]+=(g[i]-b.vt[i])*k;const sp=Math.hypot(...b.vt);if(sp>.01)b.n=v108.n(v108.go(b.n,b.vt.map(q=>q/sp),sp*dt));if(b.dn&&l<.25)b.n=b.to;b.vt=v108.t(b.vt,b.n);b.f=v108.n(v108.t(b.f,b.n));
+  if(b.t>.75){const gd=H108(b.n),T=b.dn?(l>5?Math.max(UP136-2,gd+6,top136(b.n)-1):l>.6?gd+2+l*1.6:gd):Math.max(b.g,top136(b.n))+Math.sin(b.t*1.1)*.5,v=clamp((T-b.h)*(b.dn?1.5:1),-6.5,6);b.vy+=((b.dn&&l<=.6?Math.min(v,-.9):v)-b.vy)*(1-Math.exp(-dt*3));b.h=Math.max(gd,b.h+b.vy*dt)}
+  // everybody has a place in the basket, looks where you fly, and turns around to smile when you float
+  const n=all.length,R=v108.x(b.f,b.n);all.forEach((p,i)=>{const a=i/n*6.283+.6,r=n<2?0:n<6?.92:1.15,q=v108.n(b.n.map((v,j)=>v+(b.f[j]*Math.cos(a)+R[j]*Math.sin(a))*r/R0108)),h=b.h+1.05,o=p.b136,e=o?Math.min(1,b.t/.6):1;
+   p.n=e<1?v108.n(q.map((v,j)=>o[0][j]*(1-e)+v*e)):q;p.h=e<1?o[1]*(1-e)+h*e+Math.sin(e*Math.PI)*2.2:h;p.vt=[0,0,0];p.vy=0;p.on=e<1?0:1;p.wet=p.run=0;p.ds=0;p.sp8=p===me?sp*.45:0;const t=w||(b.dn?F.b:v108.n(F.b.map((v,j)=>v+F.r[j]*(i%2?-.6:.6)))),c=1-Math.exp(-dt*(w?7:2.5));p.fw=v108.n(v108.t(p.fw.map((v,j)=>v+(t[j]-v)*c+(v108.dot(p.fw,t)<-.9?F.r[j]*.12:0)),p.n))});
+  for(const q of V.bs)if(!q.off&&q.sky&&v108.dot(q.n,b.n)>.996&&v108.d(q.n,b.n)<4.4&&Math.abs(q.h-b.h-2)<5.5){q.off=1;me.sr=(me.sr||0)+1;S.stars+=3;nt75([NOTES[me.sr%8],NOTES[me.sr%8]*1.5],.05,70);G.puff(V,q.n,q.h,24,1);for(const p of all)p.ch=.5}
+  // what is down there?
+  if(!b.dn&&b.t>3.5){const i=W108.S.findIndex(q=>v108.d(q,b.n)<11),sq=v108.d(W108.O,b.n)<11,id=sq?'sq':i<0?null:i,tg=V.q<V.rt.length?V.rt[V.q]:'sq';if(id!==null&&id!==V.sn){V.sn=id;const nm=sq?'the square':'the '+SN108[i][0];if(id===tg){nt75([659,880],.045,90);G.say(V,`There is ${nm}! Tap the down arrow to land.`)}else G.say(V,`Look down! That is ${nm}.`)}if(id===null&&V.sn!==null&&v108.d(V.sn==='sq'?W108.O:W108.S[V.sn]||W108.O,b.n)>17)V.sn=null}
+  if(b.dn&&l<.3&&b.h-H108(b.n)<.12){V.fl=null;b.n=b.to;b.h=H108(b.n);b.dn=0;b.lk=1;b.c=0;V.dn8=null;V.tt=9;this.burn(.3);G.puff(V,b.n,b.h+.2,22);nt75([523,659,784],.05,80);
+   all.forEach((p,i)=>{const s=(i-(n-1)/2)*.5,d=v108.n(F.b.map((v,j)=>v*Math.cos(s)+F.r[j]*Math.sin(s)));p.n=v108.n(v108.go(b.n,v108.n(v108.t(d,b.n)),3.7));p.h=b.h+1;p.vy=6;p.on=0;p.ch=.7;p.b136=null});teamUI()}}};
+Q76.globe={seed:32,get ic(){return TM?.vs?.fl?'dn136':'x9pom'},
  set(S){const V=S.vs;V.W=W108;W108.api=[R0108,v108,off108,H108,this,sf108];Object.assign(V,{c:{x:0,y:1,z:0,d:8.3,n:[0,1,0],f:[0,0,-1],h:.5,up:0},rd:PF.gl108||0,bs:W108.B.map(b=>({...b})),pal:null,lk:0,bi:''});this.round(S,V)},
- round(S,V){const big=!yR(),st=g104('dir108',0),s=V.rd%2?-1:1,a=big&&st>2?ri(8):2*ri(4);V.rt=Array.from({length:big?5:4},(_,i)=>(a+s*i+16)%8);V.q=0;V.tk=null;V.lit=0;V.pty=0;V.wt=0;V.mis=0;V.dn8=null;V.vis=new Set;V.pop=null;for(const b of V.bs)b.off=0},
+ round(S,V){const big=!yR(),st=g104('dir108',0),s=V.rd%2?-1:1,a=big&&st>2?ri(8):2*ri(4);V.rt=Array.from({length:big?5:4},(_,i)=>(a+s*i+16)%8);V.q=0;V.tk=null;V.lit=0;V.pty=0;V.wt=0;V.mis=0;V.dn8=null;V.vis=new Set;V.pop=null;B136.reset(V);for(const b of V.bs)b.off=0},
  seat(S,p,i){const n=off108([0,1,0],(i%4-1.2)*1.4*(i?1:0),-6.4-(i>>2)*1.3);Object.assign(p,{n,h:.5,vt:[0,0,0],vy:0,fw:[0,0,-1],on:1,yaw:Math.PI,x:0,y:0,z:0,ds:0})},
  // from the planet to the picture: the camera's own up, right and back
  view(c){const n=c.n,f=c.f,r=v108.x(f,n);return{r,n,b:[-f[0],-f[1],-f[2]]}},
@@ -9913,7 +9973,7 @@ Q76.globe={seed:32,ic:'x9pom',
  puff(V,n,h,k,c){const q=this.at(this.view(V.c),n,h);tPuff(q[0],q[1],q[2],k,c)},
  tgt(V){return V.q<V.rt.length?W108.S[V.rt[V.q]]:W108.O},
  say(V,s){V.tx=s;V.tt=0;if(!mute)say87(s)},
- clue(V,me,re){const big=!yR(),n=this.tgt(V),l=v108.d(me.n,n),i=V.dn8,last=V.q>=V.rt.length;this.say(V,last?`All the lamps are ready! Go ${DN108[i]}, back to the square.`:re?`Now go ${DN108[i]}.`:big?`Go ${DN108[i]}. About ${Math.max(5,Math.round(l/5)*5)} steps.`:`Go ${DN108[i]}! Find the ${DN108[i][0].toUpperCase()} on your compass.`)},
+ clue(V,me,re){if(V.fl&&V.fl.t<4){V.dn8=null;return}const big=!yR(),n=this.tgt(V),l=v108.d(me.n,n),i=V.dn8,last=V.q>=V.rt.length;this.say(V,(q=>V.fl?q.replace(/\bGo /,'Fly ').replace(/\bgo /,'fly ').replace(/ About \d+ steps\./,''):q)(last?`All the lamps are ready! Go ${DN108[i]}, back to the square.`:re?`Now go ${DN108[i]}.`:big?`Go ${DN108[i]}. About ${Math.max(5,Math.round(l/5)*5)} steps.`:`Go ${DN108[i]}! Find the ${DN108[i][0].toUpperCase()} on your compass.`))},
  start(S,V,i){const n=W108.S[i],k=SN108[i][1],big=!yR();this.say(V,`${SN108[i][0]}! `+{pads:'Two buttons, two friends. Stand on them together!',push:'This ball is too heavy for one. Push it together!',boost:'Stand by your friend and jump. Up you go!',herd:'The ducklings ran away! Bring them home together.',pull:'The radish is stuck! Hold on together and tap to pull.'}[k]);
   const T=V.tk={k,i,n,t:0,p:0,c:n};if(k==='pads')T.pd=[sf108(n,-3.4,-1.5),sf108(n,3.4,-1.5)];if(k==='push'){T.a=sf108(n,-5.5,-3.4);T.b=sf108(n,5.5,-3.4);T.c=T.a}if(k==='boost')T.c=sf108(n,0,-2.6);if(k==='pull'){T.c=sf108(n,0,-3);T.pd=[sf108(T.c,-1.5,-2.2),sf108(T.c,1.5,-2.2)]}
   if(k==='herd'){T.c=sf108(n,0,-1.5);T.dk=Array.from({length:big?5:3},(_,j)=>{const a=(j+.5)/(big?5:3)*6.283,q=sf108(n,Math.cos(a)*(10+j%2*3),Math.sin(a)*(10+j%2*3)-1);return{n:q,h:H108(q),st:0,f:[0,0,-1],w:j}})}},
@@ -9922,6 +9982,7 @@ Q76.globe={seed:32,ic:'x9pom',
   const W=W108,wet=H108(p.n)<W.WY-.6&&p.h<W.WY+.1,v=(wet?5:9)*(p.ds>0?1.7:1),k=1-Math.exp(-dt*(p.on||wet?11:5));for(let i=0;i<3;i++)p.vt[i]+=(wx[i]*v*m-p.vt[i])*k;p.wet=wet?1:0;
   let sp=Math.hypot(...p.vt);if(sp>.05){const d=[p.vt[0]/sp,p.vt[1]/sp,p.vt[2]/sp];p.n=v108.n(v108.go(p.n,d,sp*dt))}
   for(const[c,r]of W.so){const q=v108.dot(p.n,c);if(q<.9965)continue;const d=v108.d(p.n,c),R=r+.42;if(d<R&&p.h<H108(c)+(r>1?3:4.5)){const o=v108.to(c,p.n),t=v108.x(o,c),vn=v108.dot(p.vt,o),vs=v108.dot(p.vt,t);p.n=v108.n(v108.go(c,o,R));if(vn<-.8&&m>.1){const g=(Math.abs(vs)>.25?Math.sign(vs):1)*Math.max(0,-vn)*.8*dt;p.n=v108.n(v108.go(p.n,v108.n(v108.t(t,p.n)).map(q=>q*Math.sign(g||1)),Math.abs(g)))}}}
+  for(const b of V.bl)if(v108.dot(b.n,p.n)>.99){const d=v108.d(p.n,b.n);if(d<2.9&&p.h<b.h+2.4)p.n=v108.n(v108.go(b.n,d<.01?v108.N(b.n):v108.to(b.n,p.n),2.9))}
   const T=V.tk;if(T&&(T.k==='push'||T.k==='pull')){const R=T.k==='push'?2.25:1.5,d=v108.d(p.n,T.c);if(d<R&&p.h<H108(T.c)+2.6)p.n=v108.n(v108.go(T.c,v108.to(T.c,p.n),R))}
   p.vt=v108.t(p.vt,p.n);p.fw=v108.n(v108.t(p.fw,p.n));sp=Math.hypot(...p.vt);p.run=sp>.8?1:0;p.sp8=sp;if(sp>.8){const w=v108.n(p.vt),q=1-Math.exp(-dt*14);p.fw=v108.n(v108.t([p.fw[0]+(w[0]-p.fw[0])*q+(v108.dot(p.fw,w)<-.9?p.n[1]*.1:0),p.fw[1]+(w[1]-p.fw[1])*q,p.fw[2]+(w[2]-p.fw[2])*q+(v108.dot(p.fw,w)<-.9?p.n[0]*.1:0)],p.n))}
   const g=Math.max(H108(p.n),W.WY-.85);if(p.on){if(g<p.h-.6){p.on=0;p.vy=0}else p.h=g}if(!p.on){p.vy-=25*dt;p.h+=p.vy*dt;if(p.h<=g){if(p.vy<-9)this.puff(V,p.n,g+.2,8);p.sq=.4;p.h=g;p.vy=0;p.on=1}}
@@ -9936,17 +9997,19 @@ Q76.globe={seed:32,ic:'x9pom',
  tick(S,V,dt){const A=V.f,me=A.find(p=>V.lc?.[0]===p.c)||A[0],W=W108,c=V.c;if(!me)return;const big=!yR(),st=g104('dir108',0);if(V.ph==='in'&&V.T>.35){V.ph='go';V.T=0}V.tt=(V.tt||0)+dt;
   if(A.length<2){if(!V.pal){V.pal={};this.seat(S,V.pal,1);V.pal.ch=0}}else V.pal=null;for(const k of W.K)k.w=Math.max(0,k.w-dt*1.8);
   const F0=this.view(c),all=V.pal?[...A,V.pal]:A;let j=0;
-  for(const p of all){const bot=p===V.pal||bt20(p.c)||NZ.on[p.c];p.ds=Math.max(-.3,(p.ds||0)-dt);if(p===V.pal){p.ch=Math.max(0,p.ch-dt);p.sq=Math.max(0,(p.sq||0)-dt*2.6)}
+  const was=V.fl;if(was)B136.fly(S,V,all,me,dt,F0);else for(const p of all){const bot=p===V.pal||bt20(p.c)||NZ.on[p.c];p.ds=Math.max(-.3,(p.ds||0)-dt);if(p===V.pal){p.ch=Math.max(0,p.ch-dt);p.sq=Math.max(0,(p.sq||0)-dt*2.6)}
    if(bot&&p!==me){const[g,r]=this.goal(V,p,++j,me),d=v108.d(p.n,g),t=V.tk;if(d>30){p.n=v108.go(me.n,me.fw,-2);p.h=me.h+2;p.on=0;p.vt=[0,0,0];this.puff(V,p.n,p.h,16,1)}this.move(S,V,p,d>.05?v108.to(p.n,g):[0,0,0],d<r?0:Math.min(1.12,.35+d*.16),dt);p.s8=d>r+1.4&&p.sp8<1.4?(p.s8||0)+dt:0;if(p.on&&(p.s8>.6||me.h>p.h+1.6&&!me.on&&!t&&R()<dt*2)){p.vy=10;p.on=0}if(p.s8>2.6){p.s8=0;p.n=v108.go(g,v108.to(g,me.n),.4);p.h=H108(p.n)+2;p.on=0}if(d<r+.6&&t){const q=v108.to(p.n,t.k==='boost'?me.n:t.c);p.fw=v108.n(v108.t([p.fw[0]+q[0]*dt*8,p.fw[1]+q[1]*dt*8,p.fw[2]+q[2]*dt*8],p.n))}}
    else{const m=Math.min(1,Math.hypot(p.ix||0,p.iz||0)),w=m>.12?v108.n(v108.t([0,1,2].map(i=>F0.r[i]*p.ix+F0.b[i]*p.iz),p.n)):p.fw;if(p.bo&&p.ds<=0&&V.tk?.k!=='pull'){p.ds=.45;p.sq=.4;nt75([330,523],.045,50);this.puff(V,p.n,p.h+.3,7)}this.move(S,V,p,w,m>.12?Math.min(1,m*1.15):p.ds>0?1:0,dt);
     if(p.ja&&(p.on||p.wet)){const T=V.tk,bs=T?.k==='boost'&&v108.d(p.n,T.c)<2.7&&all.some(q=>q!==p&&v108.d(q.n,T.c)<1.9);p.vy=bs?19.5:10;p.on=0;p.sq=.45;squeak9(p.c,.05);this.puff(V,p.n,p.h+.1,bs?24:5,bs?1:0);if(bs){nt75([330,494,659,988],.05,60);T.by=p}}}
    p.jb=p.ja||p.bo?1:0;p.ja=p.bo=0;
    if(p!==V.pal&&!bt20(p.c))for(const b of V.bs)if(!b.off&&v108.dot(b.n,p.n)>.9994&&v108.d(b.n,p.n)<(b.big?1.8:1.4)&&Math.abs(b.h-p.h-.7)<1.9){b.off=1;p.sr=(p.sr||0)+1;S.stars+=b.big?3:1;note(NOTES[p.sr%8]*(b.big?2:1),.12,.045);this.puff(V,b.n,b.h,b.big?22:8,1)}
    if(p!==me&&!bot&&v108.d(p.n,me.n)>26){p.n=v108.go(me.n,me.fw,-1.8);p.h=me.h+2;p.on=0;p.vt=[0,0,0]}}
+  if(!was)B136.wait(S,V,all,me,dt);
   // which way? The name of the direction follows you, so the clue is always true
   const n=this.tgt(V),N=v108.N(me.n),E=v108.x(N,me.n),D=v108.to(me.n,n),be=Math.atan2(v108.dot(D,E),v108.dot(D,N)),l=v108.d(me.n,n),go=!V.tk&&!V.pop&&!V.pty;V.be=be;V.ds8=l;S.y108=!big&&st<1?1:0;const q8=big&&st>2?1:2,near=i=>Math.abs(((be-i*Math.PI/4+Math.PI*5)%(Math.PI*2))-Math.PI);
-  if(go&&l>9){let b=0;for(let i=0;i<8;i+=q8)if(near(i)<near(b))b=i;if(V.dn8===null||b!==V.dn8&&near(b)+.2<near(V.dn8)){const f=V.dn8===null;V.dn8=b;this.clue(V,me,!f)}V.wt+=dt;if(V.wt>24&&!V.h8){V.h8=1;this.say(V,'See the light? That is the way.')}}
-  if(go){W.S.forEach((s,i)=>{if(s!==n&&!V.vis.has(i)&&!V.rt.slice(0,V.q).includes(i)&&v108.d(me.n,s)<9.5){V.vis.add(i);V.mis=1;V.h8=big?V.h8:1;this.say(V,`This is the ${SN108[i][0]}. We need to go ${DN108[V.dn8??0]} from here.`)}});
+  if(go&&l>9){let b=0;for(let i=0;i<8;i+=q8)if(near(i)<near(b))b=i;if(V.dn8===null||b!==V.dn8&&near(b)+.2<near(V.dn8)){const f=V.dn8===null;V.dn8=b;this.clue(V,me,!f)}V.wt+=V.fl?0:dt;if(V.wt>24&&!V.h8){V.h8=1;this.say(V,'See the light? That is the way.')}}
+  B136.trail(S,V,all,me,dt,go,l,n);
+  if(go&&!V.fl){W.S.forEach((s,i)=>{if(s!==n&&!V.vis.has(i)&&!V.rt.slice(0,V.q).includes(i)&&v108.d(me.n,s)<9.5){V.vis.add(i);V.mis=1;V.h8=big?V.h8:1;this.say(V,`This is the ${SN108[i][0]}. We need to go ${DN108[V.dn8??0]} from here.`)}});
    if(l<(V.q<V.rt.length?9:7)){if(V.q<V.rt.length){const ok=!V.mis&&!(big&&V.h8);mark104('dir',ok);if(ok)p104('dir108',st+1);this.start(S,V,V.rt[V.q])}else{V.pty=13;this.say(V,'All the lamps are on. What a team!');fanfare();S.stars+=10;for(const p of all)p.ch=3;setTimeout(()=>TM===S&&fw14(6),300)}}}
   if(V.tk)this.job(S,V,V.tk,all,me,dt);
   if(V.pop&&(V.pop.t+=dt)>2.4){V.pop=null;V.q++;V.lit=V.q;V.dn8=null;V.wt=0;V.mis=0;V.h8=0;V.vis=new Set}
@@ -9954,7 +10017,7 @@ Q76.globe={seed:32,ic:'x9pom',
   // the camera: low, right behind you. It swings around as you turn, and you can turn it yourself
   {const L=A.filter(p=>p===me||!bt20(p.c)&&!NZ.on[p.c]),k=c.go?1-Math.exp(-dt*9):1;c.go=1;let q=[0,0,0],sp=0;for(const p of L){q=q.map((v,i)=>v+p.n[i]);sp=Math.max(sp,v108.d(p.n,me.n))}q=v108.n(q);const f=v108.go(q,c.f,0),nn=v108.n(c.n.map((v,i)=>v+(q[i]-v)*k));c.n=nn;c.f=v108.n(v108.t(c.f,nn));
    const ix=me.ix||0,iz=me.iz||0,tn=(ix*(iz>.55?.5:1)*1.45)*Math.min(1,me.sp8/4)+(V.lk||0);V.lk=(V.lk||0)*Math.exp(-dt*9);const a=-tn*dt,r=v108.x(c.f,c.n);c.f=v108.n([0,1,2].map(i=>c.f[i]*Math.cos(a)-r[i]*Math.sin(a)));
-   c.h+=(me.h-c.h)*(1-Math.exp(-dt*(me.on?7:3.5)));c.d+=(Math.min(20,8.3+sp*.8+(V.pty>0?4:0)+(V.tk?1.6:0))-c.d)*(1-Math.exp(-dt*3));const bk=v108.go(c.n,c.f,-c.d),hb=Math.max(H108(bk),H108(v108.go(c.n,c.f,-c.d*.55)))-c.h;c.up+=(Math.max(0,hb-.2)-c.up)*(1-Math.exp(-dt*5));c.x=0;c.y=c.h;c.z=0}
+   c.h+=(me.h-c.h)*(1-Math.exp(-dt*(me.on?7:3.5)));c.d+=(Math.min(20,8.3+sp*.8+(V.pty>0?4:0)+(V.tk?1.6:0)+(V.fl?8.5:0))-c.d)*(1-Math.exp(-dt*3));const bk=v108.go(c.n,c.f,-c.d),hb=Math.max(H108(bk),H108(v108.go(c.n,c.f,-c.d*.55)))-c.h;c.up+=(Math.max(0,hb-.2)-c.up)*(1-Math.exp(-dt*5));c.by=(c.by||0)+((V.fl?1:0)-(c.by||0))*(1-Math.exp(-dt*2));c.x=0;c.y=c.h;c.z=0}
   const F=this.view(c);for(const p of all){const q=this.at(F,p.n,p.h);p.x=q[0];p.y=q[1];p.z=q[2];p.yaw=Math.atan2(v108.dot(p.fw,F.r),v108.dot(p.fw,F.b))}},
  job(S,V,T,all,me,dt){T.t+=dt;const on=(p,n,r)=>v108.d(p.n,n)<r;
   if(T.k==='pads'){T.o=T.pd.map(q=>all.some(p=>p.on&&on(p,q,1.7)));if(T.o[0]&&T.o[1]&&all.filter(p=>on(p,T.pd[0],1.7)||on(p,T.pd[1],1.7)).length>1){if(!T.p)nt75([523,784],.05,90);T.p+=dt;if(T.p>.9)this.done(S,V)}else T.p=0}
@@ -9964,12 +10027,13 @@ Q76.globe={seed:32,ic:'x9pom',
   if(T.k==='herd'){for(const d of T.dk){d.w+=dt;if(d.st===0){for(const p of all)if(on(p,d.n,1.9)&&p.h<d.h+2){d.st=1;d.by=p;nt75([880,1175],.045,70,'sine');this.puff(V,d.n,d.h+.8,14,1);break}}else if(d.st===1){const p=all.includes(d.by)?d.by:me,j=T.dk.filter(q=>q.st===1&&q.by===d.by).indexOf(d),q=v108.go(p.n,p.fw,-1.5-j*1.1),l=v108.d(d.n,q);if(l>.2){d.f=v108.to(d.n,q);d.n=v108.go(d.n,d.f,Math.min(l,(4+l*3)*dt))}d.h=H108(d.n)+(l>.3?Math.abs(Math.sin(d.w*11))*.3:0);if(on(d,T.c,4)){d.st=2;S.stars++;note(784,.15,.05,'sine')}}else{const q=off108(T.c,Math.cos(T.dk.indexOf(d)*2.4)*1.1,Math.sin(T.dk.indexOf(d)*2.4)*1.1),l=v108.d(d.n,q);if(l>.1){d.f=v108.to(d.n,q);d.n=v108.go(d.n,d.f,Math.min(l,4*dt))}d.h=H108(d.n)+Math.abs(Math.sin(d.w*4))*.12}}if(T.dk.every(d=>d.st===2))this.done(S,V)}},
  hud(x,w,h,S,V,u,A){const big=!yR(),go=!V.tk&&!V.pop&&!V.pty,W=u=>u;
   // what to do now
-  if(V.tx){let z=19*u,s=V.tt>7&&go&&V.dn8!=null?`Go ${DN108[V.dn8]}`+(big?` · ${Math.round(V.ds8)} steps`:''):V.tx;const mx=w-250*u;font87(x,z,700);while(x.measureText(s).width>mx&&z>11){z-=1;font87(x,z,700)}const m=x.measureText(s).width;pill75(x,w/2-m/2-18*u,9*u,m+36*u,36*u,'#5a2f58e0');word87(x,s,w/2,28*u,z,'#fff6e6',null)}
+  if(V.tx){let z=19*u,s=V.tt>7&&go&&V.dn8!=null?`${V.fl?'Fly':'Go'} ${DN108[V.dn8]}`+(big&&!V.fl?` · ${Math.round(V.ds8)} steps`:''):V.tx;const mx=w-250*u;font87(x,z,700);while(x.measureText(s).width>mx&&z>11){z-=1;font87(x,z,700)}const m=x.measureText(s).width;pill75(x,w/2-m/2-18*u,9*u,m+36*u,36*u,'#5a2f58e0');word87(x,s,w/2,28*u,z,'#fff6e6',null)}
   {const n=V.rt.length,f=21*u;for(let i=0;i<n;i++){x.globalAlpha=i<V.lit?1:.38;dr7(x,src7('x9glb'),w/2+(i-n/2)*f*1.15,48*u,f)}x.globalAlpha=1}
   // the compass turns with you: the way you look is always up
   const R=40*u,X=w-R-14*u,Y=R+12*u,c=V.c,N=v108.N(c.n),E=v108.x(N,c.n),hd=Math.atan2(v108.dot(c.f,E),v108.dot(c.f,N));x.fillStyle='#2a104a55';x.beginPath();x.arc(X,Y+4*u,R,0,7);x.fill();x.fillStyle='#e0608f';x.beginPath();x.arc(X,Y,R,0,7);x.fill();x.fillStyle='#fff8ea';x.beginPath();x.arc(X,Y,R*.86,0,7);x.fill();x.strokeStyle='#fff6e6c0';x.lineWidth=2*u;x.setLineDash([5*u,4*u]);x.beginPath();x.arc(X,Y,R*.93,0,7);x.stroke();x.setLineDash([]);
   for(let i=0;i<8;i++){const a=i*Math.PI/4-hd,px=X+Math.sin(a)*R*.6,py=Y-Math.cos(a)*R*.6,hot=go&&V.dn8===i&&(!big||V.h8);if(i%2){x.fillStyle=hot?'#ff9a2e':'#c9b3c4';x.beginPath();x.arc(px,py,(hot?6:2.6)*u,0,7);x.fill();continue}if(hot){x.fillStyle='#ffd23d';x.beginPath();x.arc(px,py,13*u*(1+Math.sin(S.t*6)*.08),0,7);x.fill()}word87(x,'NESW'[i/2],px,py+1*u,17*u,i===0?'#e0453f':'#5a2f58',null)}
   x.fillStyle='#46909a';x.beginPath();x.moveTo(X,Y-R*.26);x.lineTo(X-R*.17,Y+R*.2);x.lineTo(X,Y+R*.09);x.lineTo(X+R*.17,Y+R*.2);x.fill();
+  for(const b of V.bl||[])if(b.c>0){const q=this.at(this.view(c),b.n,b.h+3.2),[a,d]=GFX.spot(q[0],q[1],q[2]);ring75(x,a,d,26*u,b.c,8*u)}
   if(V.hm.length>1)tag75(x,V,S,2.9)}};
 {const c=document.createElement('style');c.textContent='body.gl108 #sw79{top:112px!important}';document.head.append(c);setInterval(()=>{const on=KD75()==='globe'&&TM.ph==='play';if(document.body.classList.contains('gl108')!==on)document.body.classList.toggle('gl108',on)},150)}
 // stick on the left half, jump and dash on the right, and a drag anywhere else turns your head

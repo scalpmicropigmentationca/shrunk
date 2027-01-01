@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, ride the hot air balloon**
+- Done (Joe: his daughter wants to go in the balloon): two balloons in Team Work on Earth, by the square and at the Balloon Field. Stand in the gold ring, everybody hops in, the stick flies, the down arrow lands. Also a trail of yarn dots to eat on the way to each place (Joe: not just a compass).
+- Protects compass directions: the mission, the clue and the compass are the same. Once a kid knows the directions the first dot is farther away, so they pick the way first. Jobs only start on the ground.
+- Next: a horse to ride, with a long tongue that eats snacks. Tested on a simulated phone, not a real one, and not with two phones.
+
 **Dec 31, 2026, bow and arrows**
 - Done (Joe: all characters start with bow and arrows instead of swords): in Sky Trail and its boss fights every plushie has a bow from the first step. A tap shoots and helps you aim. The chest now gives the shield. The star wand drawing is shelved, and the wand that floats in surprise bubbles in Run stays a pickup. No lesson changed; every skill stays as it was.
 - Tested on a simulated phone, not a real one, and not with two phones.
