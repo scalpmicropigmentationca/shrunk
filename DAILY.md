@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Sky Trail on real ground**
+- Done (Joe: no platforms): every slab in all eleven walking levels of Sky Trail is land now, with hills, a path, hedges, trees and streams in the gaps. Nobody falls off a side. Lower camera. The courses are the same, hop for hop, and counting, colors and first letters stay.
+- Next: one button trail and one arrow in Team Work, gold rings in Night Shift, new scenes in Snip & Bridge, music and sounds, fortune cookies. Not tested on a real phone.
+
 **Jan 1, 2027, bosses instead of robots, and Monkey King episodes**
 - Done (Joe: change the robots for the bosses we have): Plushie Brawl, Rocket-Bike Rush and the gold-ring scenes use the zodiac bosses. The robots are kept behind a switch.
 - Done (Joe: different versions, not the same explosion for everything, play out like the old Monkey King stories): eight short episodes of our own, and 18 different effects, one per place. Looks only; protects counting, times tables, adding, dividing, compass and maps.
