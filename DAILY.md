@@ -1,5 +1,8 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, new music, new places in Snip and Bridge, fortune cookies**
+17 new original songs and punchier sounds. Snip & Bridge is a new place every level (meadow, snow, candy, moon, volcano, sea) with a zodiac friend waiting across; skill: measuring. Fortune cookies in Sky Trail, the cave and the big lands give the player's own zodiac fortune and a small gift; skill: reading a short line. Not yet heard on a real phone.
+
 **Jan 1, 2027, One way to know where to go**
 - Done (Joe): gold rings under the arrows in Night Shift and Sky Trail, standing in one does the job in Night Shift; in Team Work one line of buttons and one arrow, no loose buttons. The arrow shows the compass letter; for a kid who knows the directions it waits 4 seconds. Protects: compass directions.
 - Next: new scenes in Snip & Bridge, music and sounds, fortune cookies. Not tested on a real phone.

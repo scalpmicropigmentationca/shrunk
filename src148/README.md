@@ -1,0 +1,4 @@
+# src148: new places in Snip & Bridge, fortune cookies, new music and sounds (1 Jan 2027)
+- Snip & Bridge: six places in turn (meadow, snow, candy, moon, volcano, sea), `SC148`/`set148`, the yarn has the color of the place, a zodiac friend waits on the far side. Never the same gap twice in a row, and the gaps grow sooner for the youngest. Skill unchanged: measure the gap on the ruler.
+- Fortune cookies: `lay148` puts three in every Sky Trail level and the cave, one beside each place of the big lands. `open148` shows the true fortune of the player's sign (`fort138`) and one lucky gift in a fixed order (`GF148`), never bought and never random. Skill: reading one short line (also read aloud).
+- Music: 17 new original songs, `make/pop.py` -> `music/p-*.mp3`. Sounds: `make/fx2.py` -> `kidmade-fx2.mp3`. The old files stay as the archive.
