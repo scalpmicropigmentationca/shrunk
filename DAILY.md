@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Dec 31, 2026, bow and arrows**
+- Done (Joe: all characters start with bow and arrows instead of swords): in Sky Trail and its boss fights every plushie has a bow from the first step. A tap shoots and helps you aim. The chest now gives the shield. The star wand drawing is shelved, and the wand that floats in surprise bubbles in Run stays a pickup. No lesson changed; every skill stays as it was.
+- Tested on a simulated phone, not a real one, and not with two phones.
+
 **Dec 31, 2026, Home pieces answer again**
 - Fixed, controls only (Joe: Home isn't responding to moving pieces): when the phone missed a finger being lifted, that piece stayed held and every other piece stopped answering. When your own plushie dozed off while a friend played on, touches and the stick did nothing; now touching the screen wakes it. No game, lesson or story changed; every skill stays as it was.
 - Tested on a simulated phone, upright and sideways, not a real one.
