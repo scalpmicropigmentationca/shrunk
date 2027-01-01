@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Survival, the first level**
+- Done: Pillow Woods on a new planet, Tethys (the Moon is Star Catchers, which stays). Sleepwalking plushies want a hug, the crew finds gear at three sewing baskets or just runs, and the door opens when every player is there. Helpers fill empty places. A joined friend has their own controls and their own picture, so whoever is behind keeps playing. Skills: counting out how many (little), how many bags of 3 make 12 (big). Running past the baskets is fine, nothing is locked.
+- Only one level: the door ends it. Not built: more levels. Not tested on a real phone, with a real friend over the internet, or with two players on one phone. Nobody has listened to the voice.
+
 **Jan 1, 2027, fixes Joe found, and a robot that looks for the next ones**
 - Fixed: story time in the Bedroom with one plushie, the copycat and the ukulele without sound, Shadows hopping at the end (LED lights now), going back to the Adventure straight into a boss, the first tap after loading.
 - New: one line that says what to do in every game of the house, tap to hear it. The ukulele says the numbers in order and closes after the tune (protects patterns). Sky Trail is called Adventure. The intro movie is off.

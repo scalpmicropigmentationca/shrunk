@@ -29,7 +29,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Blend three-letter words | ABC Garden, the Sound Zipper | built, 3 steps: pull a zipper past three letters, each says its sound, then run to the word they make |
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
 | Writing your name | | |
-| Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
+| Count to 10, 20, 100; how many | Plushie Brawl, Survival (bring the basket exactly as many buttons as it asks for), Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
 | Which is more, which is less, up to 10 | Flower Fruit Mountain | built, 2 steps (to 5, to 10): stand on the staff with more pieces, only that one reaches |
@@ -45,7 +45,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Skill | Game | Status |
 |---|---|---|
 | Typing with all fingers | Type Hop | built |
-| Times tables to 10x10 | Plushie Brawl | built, 3 steps (2, 5, 10; 3, 4; 6 to 9): charge up the table to the bot's number |
+| Times tables to 10x10 | Plushie Brawl, Survival (how many bags of 3 make 12) | built, 3 steps (2, 5, 10; 3, 4; 6 to 9): charge up the table to the bot's number |
 | Dividing | Rocket-Bike Rush (after the Plushie Brawl arena) | built: share the tank into equal packs, ride over the right one |
 | Clock and time word problems | Boss Fights (the cave) | built, 3 steps: hours later, hours ago, minutes on the long hand by 5s. Time to the minute is not built |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
