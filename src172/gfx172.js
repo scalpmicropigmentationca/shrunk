@@ -1,0 +1,6 @@
+// the big cannon: a fat barrel in teal wool with gold rings, on two wheels. The nose points forward and up
+var can172=()=>{let{u,N,C,w,P,at}=K75,g="#e0a63f",cr="#fff6dc",B=[C("#2f8a94",0,3.4,0,2.75,3.35,9),u("#2b7a84",0,-1.1,0,3.35,2.3,3.35),...[[-.9,3.42,"#b4532c"],[2.2,3.1,g],[5,2.92,"#d9607c"],[7.7,2.85,g]].map(([y,R,c])=>N(c,0,y,0,R,.38,[P/2,0,0])),C("#16263f",0,7.96,0,2.42,2.42,.1),
+  ...Array.from({length:14},(_,i)=>{let a=i/14*P*2;return u(cr,Math.sin(a)*3.02,3.6,Math.cos(a)*3.02,.2,.34,.2)}),...[0,1,2,3].map(i=>{let a=i*P/2+P/4;return at("#ffd23d",0,0,0,.85).scale(1,1,.3).rotateY(a).translate(Math.sin(a)*3.25,.9,Math.cos(a)*3.25)}),
+  C(cr,0,-3.5,-.6,.16,.16,1.3,[.5,0,0]),u("#e8584a",0,-4.1,-1,.42),N(g,0,-3,0,.7,.2,[P/2,0,0])].map(q=>q.rotateX(.62).translate(0,3.9,-1));
+ return[...B,w("#b4532c",0,1.7,-.6,5.2,1.1,5.4,[0,0,0],.3),w("#8e3a2a",0,1,-3.6,2.2,.8,3.4,[.18,0,0],.25),...[-1,1].flatMap(s=>[N("#8a5fa8",s*3.9,2.3,.2,1.95,.48,[0,P/2,0]),C(g,s*3.9,2.3,.2,.62,.62,.7,[0,0,P/2]),...[0,1,2].map(i=>w(cr,s*3.9,2.3,.2,.3,3.5,.34,[i*P/3,0,0],.1)),...Array.from({length:12},(_,k)=>u("#fff6e6",s*4.3,2.3+Math.sin(k*.5236)*1.95,.2+Math.cos(k*.5236)*1.95,.12,.16,.16))])]},
+ ridev172=()=>window.BUS172?ride169():can172();

@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the big cannon (Joe: no more party bus)**
+- Done: in the four big lands everybody hops into a knitted cannon, turns it with the stick, and everybody taps: BOOM, high up over the land, then down on the fidget spinner. With a friend both tap. The cannon stays there, hop in again any time.
+- The ride over the map is archived. Controls and looks only, no lesson changed.
+- Checked in a computer test in two lands alone, and with one friend by code. Not on a real phone.
+
 **Jan 1, 2027, pick your weapon, no more mallet (Joe)**
 - Done: in Adventure Village and Forest Nights you pick one of eight toy weapons, and the bag button swaps it any time. Each one flies or swings its own way. Chopping and mining work with all of them. A friend with a code swaps their own.
 - The mallet is archived. The Golden Staff, once earned, is one more choice in the bag. Controls and looks only, no lesson changed.
