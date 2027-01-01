@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Bike Aisle takes two**
+- Done: in the Bike Aisle (the Adventure, seventh level) there is a real bike for two again. The front steers, the back rings the bell. The bike waits at every gate: pick one, ring, it opens, then swap seats. Same story, same order, Big Bass is as he was.
+- Skills: the days of the week (little, new), word problems about money (big, new). A miss says why, and a new one of the same kind comes. No timer.
+- Checked in a computer test: both rides alone at both levels, on a small screen too, and with one friend by code, also when the friend falls asleep. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, the Sports Aisle takes two**
 - Done: in the Sports Aisle (the Adventure, sixth level) the stones come up when two pump, the giant ball rolls only when two kick it, the dunk takes two trampolines, and the football flies when two stand on the same color. Same story, same order, Big Mascot Mel stays.
 - Skills: the beats in a word (little, new), multiplying bigger numbers in two parts (big, new). A miss says why, and the same one comes again. No timer.

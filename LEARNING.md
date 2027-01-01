@@ -42,7 +42,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Reading a clock: o'clock | Boss Fights (the cave) | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
 | Following a map to a place | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: walk your own dot to the X |
 | Counting out dollars | Corner Market (in Driving) | built |
-| Days, weather, feelings, taking turns | | |
+| Days of the week | The Bike Aisle | built, 2 steps (what comes next; then tomorrow and yesterday): stand the bike before the right gate |
+| Weather, feelings, taking turns | | |
 
 ## Path: big
 | Skill | Game | Status |
@@ -62,7 +63,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Fractions: add with the same bottom number | The Costume Wall | built, 3 steps (fourths and sixths; eighths; tenths and twelfths, and making 1 whole): two ribbons, one from each plushie, make the length it needs |
 | Angles in degrees | Sky Mail | built |
 | Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |
-| Money word problems | | |
+| Money word problems | The Bike Aisle | built, 3 steps (one step; two steps and change; dollars and cents): stand the bike before the right gate |
 | Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
 | Reading: details | | |
 | Spelling, word parts, sentences, paragraphs | | |
