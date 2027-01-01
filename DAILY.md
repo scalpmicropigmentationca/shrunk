@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the New Year event: the Lion Dance (opens by itself Feb 6)**
+- Done: a village street at New Year on a new planet, Charon. A lion is two plushies, head and tail. The head stands under the house whose sign comes next, the tail lifts, the lion picks the greens. Five houses, then the star. Prize: a lion hat. Alone, a helper is the tail; a friend with a code is the other half, and they take turns as the head.
+- Skills: patterns, what comes next (little); number patterns, find the rule (big).
+- Until Feb 6 a tap says how many sleeps. To look early: add ?newyear to the address. It stays open afterwards.
+- Checked alone at both levels (easy and hard), on a small screen, with one friend by code, and on three pretend dates, in a computer test. Not tested on a real phone, not with three or four players, and the voice was not heard. No story is told in it: that is the owner's.
+
 **Jan 1, 2027, the drop, done over (Joe: too busy, make it bus, dive, glide)**
 - Done: in the four big worlds the big cloud now flies over the land by itself. The whole land shows, towns stand there as giants with the name at their feet. Jump, dive, and a small cloud of your own comes out to glide; the one button puts it away to dive again. Low over the ground it always comes out. Everything else is off the screen until you land. The picture bubbles are out (kept in src159). Protects map reading and compass directions.
 - The big cloud waits at home for another trip, it no longer follows you.
