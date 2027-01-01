@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, One way to know where to go**
+- Done (Joe): gold rings under the arrows in Night Shift and Sky Trail, standing in one does the job in Night Shift; in Team Work one line of buttons and one arrow, no loose buttons. The arrow shows the compass letter; for a kid who knows the directions it waits 4 seconds. Protects: compass directions.
+- Next: new scenes in Snip & Bridge, music and sounds, fortune cookies. Not tested on a real phone.
+
 **Jan 1, 2027, Sky Trail on real ground**
 - Done (Joe: no platforms): every slab in all eleven walking levels of Sky Trail is land now, with hills, a path, hedges, trees and streams in the gaps. Nobody falls off a side. Lower camera. The courses are the same, hop for hop, and counting, colors and first letters stay.
 - Next: one button trail and one arrow in Team Work, gold rings in Night Shift, new scenes in Snip & Bridge, music and sounds, fortune cookies. Not tested on a real phone.
