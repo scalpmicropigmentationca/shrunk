@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, holiday fireworks**
+- Done: woolly fireworks go up now and then over every game on New Year (from 6 pm the evening before), Lunar New Year (the same, dates checked to 2060) and July 4, every year, in the phone's own time. Behind the puzzle cards and buttons, so nothing that teaches is covered. Looks only.
+- To look on another day: ?fireworks=ny, ?fireworks=lunar or ?fireworks=july after the address. Checked on 15 pretend dates and in three games, in a computer test. Not on a real phone, and the soft pops were not heard.
+
 **Jan 1, 2027, the New Year event: the Lion Dance (opens by itself Feb 6)**
 - Done: a village street at New Year on a new planet, Charon. A lion is two plushies, head and tail. The head stands under the house whose sign comes next, the tail lifts, the lion picks the greens. Five houses, then the star. Prize: a lion hat. Alone, a helper is the tail; a friend with a code is the other half, and they take turns as the head.
 - Skills: patterns, what comes next (little); number patterns, find the rule (big).
