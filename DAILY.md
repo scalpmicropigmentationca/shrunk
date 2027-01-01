@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Costume Wall**
+- Done: a dressing room on a new planet, Dione. Every costume piece the crew has earned hangs on the wall, and what you put on is what you wear in the Adventure. One holds the rope so the wall comes down, another picks. Each visit, two plushies sew one of six new pieces (mushroom hat, butterfly wings, big bow, bee feelers, snail shell, flower crown). Skills: shapes and their corners (little), adding fractions with the same bottom number (big).
+- Pieces won in the story hang there as dark shapes until they are won. Nothing is for sale. The story did not change.
+- Not built: the houseboat, the Costume Aisle changes, outfits from every culture. Checked alone at every step and with one friend by code, in a computer test. Not tested on a real phone, and the voice was not heard.
+
 **Jan 1, 2027, Night Shift takes two**
 - Done: in the Night Shift (the fort on Eris) every job now needs two: lifting a light, winding the lantern, waking the sun, the King. Playing alone, the helper does the other half and is always in sight. Protects telling time on the clock; adds counting lights out loud, 1 to 4. Same story, same three nights.
 - From WISHES, crossed off: no batteries in the Night Shift. It is lights for the lantern now, and each one flies there. Pieces of a guardian's gift are not in yet.

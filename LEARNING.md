@@ -33,7 +33,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
 | Which is more, which is less, up to 10 | Flower Fruit Mountain | built, 2 steps (to 5, to 10): stand on the staff with more pieces, only that one reaches |
-| The same amount; shapes; sorting | | |
+| Shapes and their corners | The Costume Wall | built, 2 steps (circle, triangle, square by picture; then 3 to 6 corners by number): two plushies each bring a patch of the missing shape |
+| The same amount; sorting | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
 | Reading a clock: o'clock | Boss Fights (the cave) | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
@@ -56,7 +57,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Reading a number line (oven dial, by 25s) | Plushie Kitchen | built |
 | Add and subtract big numbers, up to 1,000,000 | | |
 | Multiply bigger numbers | | |
-| Fractions: add with the same bottom number | | |
+| Fractions: add with the same bottom number | The Costume Wall | built, 3 steps (fourths and sixths; eighths; tenths and twelfths, and making 1 whole): two ribbons, one from each plushie, make the length it needs |
 | Angles in degrees | Sky Mail | built |
 | Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |
 | Money word problems | | |
