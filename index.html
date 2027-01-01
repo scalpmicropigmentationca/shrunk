@@ -16081,7 +16081,7 @@ const DY177=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sund
    if(!L){const h=(12+ri(28))*B,b=(3+ri(7))*B;if(ri(2)){a=h+b;t=`A helmet is ${$177(h)}. A bell is ${$177(b)}. How much for both?`;why=`${$177(h)} + ${$177(b)} = ${$177(a)}`;o=[h-b,a+10*B,a-B]}else{const m=(h/B<20?30:50)*B;a=m-h;t=`You have ${$177(m)}. A helmet is ${$177(h)}. How much is left?`;why=`${$177(m)} − ${$177(h)} = ${$177(a)}`;o=[m+h,a+10*B,a+B]}}
    else if(L===1){const n=3+ri(4),b=(3+ri(6))*B,h=(11+ri(20))*B;if(ri(2)){a=n*b+h;t=`${n} bells for ${$177(b)} each, and a helmet for ${$177(h)}. How much?`;why=`${n} × ${$177(b)} = ${$177(n*b)}, and ${$177(h)} more is ${$177(a)}`;o=[b+h,n*b,n*(b+h)]}else{const m=(n*b<40*B?50:100)*B;a=m-n*b;t=`${n} bells for ${$177(b)} each. You pay with ${$177(m)}. How much comes back?`;why=`${n} × ${$177(b)} = ${$177(n*b)}. ${$177(m)} − ${$177(n*b)} = ${$177(a)}`;o=[m-b,n*b,a+10*B]}}
    else{const b=100*(1+ri(3))+25*(1+ri(3)),h=100*(3+ri(5))+25*(1+ri(3));if(ri(2)){a=b+h;t=`A sticker is ${$177(b)}. A bell is ${$177(h)}. How much for both?`;why=`${$177(b)} + ${$177(h)} = ${$177(a)}`;o=[a+100,a-100,h-b]}else{a=2*b+h;t=`2 stickers for ${$177(b)} each, and a bell for ${$177(h)}. How much?`;why=`2 × ${$177(b)} = ${$177(2*b)}, and ${$177(h)} more is ${$177(a)}`;o=[b+h,a+100,2*b]}}
-   say=t.replace(/\$([\d.]+)/g,(m,v)=>sy177(Math.round(v*100)));return{t,say,why,a,o:o.filter(v=>v>0&&v!==a),m:1}},
+   say=t.replace(/\$(\d+(?:\.\d\d)?)/g,(m,v)=>sy177(Math.round(v*100)));return{t,say,why,a,o:o.filter(v=>v>0&&v!==a),m:1}},
   ask(again){const e=grade()<3,k=e?'dys':'mwp',q=(bk104(id4(soloR()?TM.me:0)).s||{})[k],L=q?.dn?ST104[k]-1:Math.min(ST104[k]-1,q?.L||0),Q=e?this.days(L):this.money(L),w=shuf([...new Set(Q.o)]).slice(0,2),l=shuf([Q.a,...w]);return{...Q,e,k,l,c:l.indexOf(Q.a),tr:again?1:0,T:0,tch:0,hd:0,at:0}},
   nm:(Q,v)=>Q.m?$177(v):v,
   init(g,R){g.rival=0;g.d1='I steer!';g.d2='I ring the bell!';g.gt=g.bk.map(f=>({z:g.z0-(g.z0-g.z1)*f,st:0,t:0}));g.q177=null;g.sb=null;g.n177=0;g.ln=1;g.bl=0;g.pr={};R.dr=soloR()?TM.me:g.dr||0},
@@ -16096,7 +16096,7 @@ const DY177=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sund
     // both awake: the other one is in front now
     if(this.two())setTimeout(()=>{if(TM===S&&S.R===R&&R.b===1&&gR()===g){R.dr=1-R.dr;g.sw=2.6;S.p.forEach(p=>{p.jg=(p.jg||0)+1});tPuff(R.x,g.y+2,R.z,30,1);note(784,.14,.05,'triangle');say87('Switch!')}},1500)}
    else{G.st=2;G.l=l;G.t=0;for(const p of S.p)p.tb=.4;note(392,.14,.05,'triangle');note(440,.18,.05,'triangle');g.sb={s:Q.why,t:Q.e?3.4:5};g.q177=null;g.ag=1}
-   setTimeout(()=>{if(TM===S)say87(Q.why.replace(/\$([\d.]+)/g,(m,v)=>sy177(Math.round(v*100))).replace(/×/g,'times').replace(/−/g,'minus').replace(/=/g,'is'))},420)},
+   setTimeout(()=>{if(TM===S)say87(Q.why.replace(/\$(\d+(?:\.\d\d)?)/g,(m,v)=>sy177(Math.round(v*100))).replace(/×/g,'times').replace(/−/g,'minus').replace(/=/g,'is'))},420)},
   tick(g,R,dt){const S=TM;if(R.b!==1)return;S.say=[];for(const k of['hp','sw','bl'])g[k]=Math.max(0,(g[k]||0)-dt*(k==='bl'?2.5:1));for(const o of g.gt)if(o.st)o.t+=dt;if(g.sb&&(g.sb.t-=dt)<=0){g.sb=null;for(const o of g.gt)if(o.st===2)o.st=0}
    g.T=(g.T||0)+dt;const G=this.gate(g);S.ob=S.ob.filter(e=>!g.gt.some(q=>e.z<q.z+20&&e.z>q.z-8));if(!G)return;const d=R.z-G.z;
    // roll out and wait. The bike never goes through a closed gate and never rolls back
