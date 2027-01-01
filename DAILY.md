@@ -1,5 +1,8 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Munch Maze is a hedge garden**
+No more board floating in space: knitted hedges, trees and real ground, and the camera walks with you. Looks only, same rules. Checked every planet game for platforms. Not yet tried on a real phone.
+
 **Jan 1, 2027, new music, new places in Snip and Bridge, fortune cookies**
 17 new original songs and punchier sounds. Snip & Bridge is a new place every level (meadow, snow, candy, moon, volcano, sea) with a zodiac friend waiting across; skill: measuring. Fortune cookies in Sky Trail, the cave and the big lands give the player's own zodiac fortune and a small gift; skill: reading a short line. Not yet heard on a real phone.
 
