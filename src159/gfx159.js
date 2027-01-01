@@ -1,0 +1,4 @@
+// our golden cloud: fat wool puffs with a flat belly, and the curled swirls of old Chinese painted clouds
+var clo159=()=>{let{u,N,C,P}=K75,c="#ffe7ae",d="#ffd27a",l="#fff6dc",o="#e8a23c",sw=(x,y,z,r,s,ry)=>{let n=11;return Array.from({length:n},(_,i)=>{let a=i/(n-1)*4.6+(s>0?0:P),q=r*(1-i/(n-1)*.72);return u(i%2?o:"#f2b552",x+Math.cos(a)*q*s*Math.cos(ry),y+Math.sin(a)*q,z+Math.cos(a)*q*s*Math.sin(ry),.17-.006*i,.17-.006*i,.15)})};
+ return[u(c,0,.62,0,1.75,.62,2.35),u(l,-1.35,.66,.55,1.15,.6,1.35),u(l,1.35,.66,.55,1.15,.6,1.35),u(c,-1.5,.58,-1.25,1.1,.55,1.2),u(c,1.5,.58,-1.25,1.1,.55,1.2),u(l,0,.7,1.75,1.1,.58,1.05),u(d,0,.36,-.1,2.35,.34,2.7),u(d,-.55,.5,-2.5,.8,.42,.9),u(c,.35,.45,-3.15,.55,.32,.75),u(d,0,.42,-3.95,.34,.22,.5),
+ ...sw(-2.05,.98,1.05,.62,-1,.5),...sw(2.05,.98,1.05,.62,1,-.5),...sw(0,.95,2.72,.5,1,0),...[-1,1].flatMap(s=>sw(s*2.3,.8,-1.3,.45,s,s*-.9))]};

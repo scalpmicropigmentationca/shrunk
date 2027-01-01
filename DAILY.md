@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Golden Cloud: drop into any town**
+- Done: Team Work, Wander, Adventure Village and Forest Nights now start up high on a golden cloud (our own, the magic cloud of the old Monkey King novel). The nearest places show as pictures, the one below lights up and its name is said, the down arrow drops everybody in. On the ground the cloud waits beside you and comes along. Protects map reading and compass directions: the clue in Team Work works from the sky.
+- Fixed on the way: in every car, helicopter and jet the round button now shows the down arrow it always was.
+- Checked in all four worlds alone, in the village with one friend by code who steered and dropped, and on a small screen, in a computer test. Not tested on a real phone, and the voice was not heard. Not built: the same for the small worlds and the Adventure, which have no big land.
+
 **Jan 1, 2027, Seasons**
 - Done: Season 1, the Lantern Season, on the planet screen. Five weeks up to Lunar New Year (Feb 6), a new one every Friday. Two games and five right answers light three lanterns and win a costume. Protects every skill: each week needs right answers from any learning game.
 - Free, nothing for sale, nothing by chance, a missed week stays open. Checked on three pretend dates in a computer test, not on a real phone.
