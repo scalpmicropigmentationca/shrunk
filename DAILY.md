@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the RC Racetrack takes two**
+- Done: on the RC Racetrack (the Adventure, fifth level) the cars turn only when two lean the same way. Before, one plushie drove and the other just sat there. Alone, your partner sits beside you and leans along. In the last ride the boss races beside you again. Same story, same cars.
+- New: gates with three numbers across the track. Skills: what comes next, to 20 and to 100 (little, new); adding and taking away big numbers, to 1,000,000 (big, new). A miss is a soft curtain, says why, and the same one comes again. No timer, and the race is never lost.
+- Checked in a computer test: the whole level alone at both levels, the steering with one friend by code. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, the Monkey King is hidden (Joe: "That way our zodiacs remain the stars")**
 - Done: he is out of the gold rings (Share and Look twice too), Flower Fruit Mountain, Boss Fights, the ukulele, the signs and fortune cookies, and the grown-ups page. All archived behind one switch, nothing deleted. The zodiac Monkey stays, he is one of the twelve.
 - Three skills have no game while he is away: sharing fairly, sharing with leftovers, putting two clues together. Three clues are still in Dress-Up. Protects everything else that is taught.

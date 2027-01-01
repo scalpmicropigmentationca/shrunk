@@ -30,6 +30,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
 | Writing your name | | |
 | Count to 10, 20, 100; how many | Plushie Brawl, Survival (bring the basket exactly as many buttons as it asks for), Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
+| Counting on: what comes next, to 20, then to 100 | The RC Racetrack | built, 2 steps: lean together and drive through the gate with the next number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
 | Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
 | Which is more, which is less, up to 10 | Flower Fruit Mountain | built, 2 steps (to 5, to 10): stand on the staff with more pieces, only that one reaches |
@@ -56,7 +57,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Fractions: same size, with measuring cups (3 scoops of 1/4 is 3/4) | Plushie Kitchen | built |
 | Fractions: compare | Flower Fruit Mountain | built, 3 steps (same bottom number; same top number; one under and one over a half): stand on the longer staff, only that one reaches |
 | Reading a number line (oven dial, by 25s) | Plushie Kitchen | built |
-| Add and subtract big numbers, up to 1,000,000 | | |
+| Add and subtract big numbers, up to 1,000,000 | The RC Racetrack | built, 3 steps (within 1,000; 10,000; 1,000,000): drive through the gate with the answer |
 | Multiply bigger numbers | | |
 | Fractions: add with the same bottom number | The Costume Wall | built, 3 steps (fourths and sixths; eighths; tenths and twelfths, and making 1 whole): two ribbons, one from each plushie, make the length it needs |
 | Angles in degrees | Sky Mail | built |
