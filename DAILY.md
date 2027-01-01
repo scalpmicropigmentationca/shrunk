@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Dollhouse takes two**
+- Done: in the Dollhouse (Sky Trail, third level) the stairs, the stepping stones and the rug stay out of sight until two plushies do the job before them: ring the bell, or catch up with the rabbit. Still hop courses, nothing to lift or hold. Same story; one new bell before the stones.
+- Fixed in every story level: the word card shows the animal that is really there (it said MOUSE under a rabbit). Protects reading the word. A friend with the same plushie as you now gets a weapon, before it gave errors.
+- The other story levels have the same one-plushie hop courses. Not changed yet. Checked alone at both levels and with one friend by code, in a computer test. Not tested on a real phone, and the voice was not heard.
+
 **Jan 1, 2027, the Costume Wall**
 - Done: a dressing room on a new planet, Dione. Every costume piece the crew has earned hangs on the wall, and what you put on is what you wear in the Adventure. One holds the rope so the wall comes down, another picks. Each visit, two plushies sew one of six new pieces (mushroom hat, butterfly wings, big bow, bee feelers, snail shell, flower crown). Skills: shapes and their corners (little), adding fractions with the same bottom number (big).
 - Pieces won in the story hang there as dark shapes until they are won. Nothing is for sale. The story did not change.
