@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the long cave and pick your weapon**
+- Done (Joe: different paths to the bosses in the correct order, a bigger map, bosses in glass tanks like a lab, more powerful): twelve paths, twelve tanks, the Monkey King at the end. Skill kept: telling time, with a clock on the screen everywhere.
+- Done (Joe: a weapon menu at the start and a bag to swap, like the big adventure games): eight toy weapons in Sky Trail and Boss Fights.
+- Fixed: booms stayed floating after a movie scene in the big lands.
+- Next: the second plushie walks along and fights by himself, tap him to swap; Sky Trail on real ground; Snip & Bridge with different scenes; livelier music. Tested on a simulated phone, not a real one.
+
 **Jan 1, 2027, Boss Fights is a hidden cave**
 - Done (Joe: not a platform, a hidden cave you walk into, it fills the whole screen): the Zodiac Hall is called Boss Fights. You start outside, the leaves move aside, you walk into the dark and stand in a big cavern. The clock hangs on the wall. Low camera, one floor to the edge of the picture. Skill kept: telling time.
 - Done: the magic instrument is a ukulele now, same notes, tunes and saves. Forest Nights: weapons on the camper cards instead of hats.
