@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Night Shift takes two**
+- Done: in the Night Shift (the fort on Eris) every job now needs two: lifting a light, winding the lantern, waking the sun, the King. Playing alone, the helper does the other half and is always in sight. Protects telling time on the clock; adds counting lights out loud, 1 to 4. Same story, same three nights.
+- From WISHES, crossed off: no batteries in the Night Shift. It is lights for the lantern now, and each one flies there. Pieces of a guardian's gift are not in yet.
+- Checked alone at both levels and with one friend by code, in a computer test. Not tested on a real phone, and the voice was not heard.
+
 **Jan 1, 2027, Survival, the first level**
 - Done: Pillow Woods on a new planet, Tethys (the Moon is Star Catchers, which stays). Sleepwalking plushies want a hug, the crew finds gear at three sewing baskets or just runs, and the door opens when every player is there. Helpers fill empty places. A joined friend has their own controls and their own picture, so whoever is behind keeps playing. Skills: counting out how many (little), how many bags of 3 make 12 (big). Running past the baskets is fine, nothing is locked.
 - Only one level: the door ends it. Not built: more levels. Not tested on a real phone, with a real friend over the internet, or with two players on one phone. Nobody has listened to the voice.
