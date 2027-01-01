@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, fixes Joe found, and a robot that looks for the next ones**
+- Fixed: story time in the Bedroom with one plushie, the copycat and the ukulele without sound, Shadows hopping at the end (LED lights now), going back to the Adventure straight into a boss, the first tap after loading.
+- New: one line that says what to do in every game of the house, tap to hear it. The ukulele says the numbers in order and closes after the tune (protects patterns). Sky Trail is called Adventure. The intro movie is off.
+- New: tools/sweep/sweep.py opens every game and looks for crashes and frozen screens. WISHES.md keeps Joe's list.
+- Tested on a simulated phone, sideways and upright, with a pretend microphone, not on a real one.
+
 **Jan 1, 2027, Munch Maze is a hedge garden**
 No more board floating in space: knitted hedges, trees and real ground, and the camera walks with you. Looks only, same rules. Checked every planet game for platforms. Not yet tried on a real phone.
 
