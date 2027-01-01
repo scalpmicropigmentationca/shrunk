@@ -1,0 +1,9 @@
+// five pieces for the Lantern Season, in wool, made to fit every plushie. Lanterns, a fan and a lucky knot are shown as themselves, and 2027 is the Year of the Goat
+function se158g(){let u=K75.u,w=K75.w,C=K75.C,N=K75.N,P=K75.P,L={
+ ylan:()=>[u("#d9402e",0,.42,0,.3,.25,.3),...[0,1,2].map(i=>N("#ffc93d",0,.42,0,.29,.018,[0,i*P/3,0])),C("#ffc93d",0,.66,0,.13,.13,.06),C("#ffc93d",0,.19,0,.15,.15,.06),...[-1,0,1].map(i=>C("#ffc93d",.27+i*.03,.22,0,.014,.014,.2)),u("#ffe9a8",0,.74,0,.045)],
+ yfan:()=>[...Array.from({length:7},(_,i)=>{let a=(i-3)*.33;return w(i&1?"#ffd98a":"#d9402e",Math.sin(a)*.3,.2+Math.cos(a)*.3,-.25,.13,.44,.03,[0,0,-a],.02)}),u("#ffc93d",0,.16,-.27,.07)],
+ yknt:()=>[N("#d9402e",0,.35,.03,.17,.028,[1.15,0,0]),w("#d9402e",0,.17,.24,.15,.15,.05,[0,0,P/4],.03),...[[-1,0],[1,0],[0,1]].map(([a,b])=>N("#e8604a",a*.1,.17+b*.1,.24,.045,.016)),u("#ffc93d",0,.17,.275,.034),...[-1,0,1].map(i=>C("#ffc93d",i*.025,.0,.24,.011,.011,.15))],
+ ygot:()=>[N("#f6ead8",0,.1,0,.3,.035,[0,0,0],P),...[-1,1].flatMap(q=>[0,1,2,3].map(i=>u(i&1?"#d9b98a":"#c9a06a",q*(.17+i*.045-(i>2?.02:0)),.38+[0,.1,.16,.16][i],-.02-[0,.03,.1,.18][i],.085-i*.013))),...[-1,1].map(q=>u("#f6ead8",q*.3,.22,0,.12,.05,.07,[0,0,-q*.5])),...[0,1,2,3,4].map(i=>u("#fffaf0",(i-2)*.07,.35+(i%2)*.03,.1,.065))],
+ ycap:()=>[w("#c4302a",0,.15,-.2,.46,.52,.04,[.18,0,0],.03),w("#ffc93d",0,-.09,-.255,.47,.06,.045,[.18,0,0],.02),N("#ffc93d",0,.2,-.235,.09,.02,[.18,0,0]),u("#ffe9a8",0,.2,-.24,.045),...[-1,1].map(q=>u("#ffc93d",q*.13,.4,.02,.045))]};
+ for(let k in L)K75.Nt["x9"+k]=()=>{let g=K75.I(L[k]());g.computeBoundingBox();let b=g.boundingBox,s=2.1/Math.max(b.max.x-b.min.x,b.max.y-b.min.y);g.translate(-(b.max.x+b.min.x)/2,-b.min.y,-(b.max.z+b.min.z)/2);g.scale(s,s,s);if(k==="ycap"||k==="yfan")g.rotateY(P);return g};
+ K75.Nt.x9ystr=()=>K75.I([K75.at("#ffd23d",0,1.05,0,1),K75.at("#ffe9a8",0,1.05,.16,.55)]);return L}

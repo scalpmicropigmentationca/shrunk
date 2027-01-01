@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Seasons**
+- Done: Season 1, the Lantern Season, on the planet screen. Five weeks up to Lunar New Year (Feb 6), a new one every Friday. Two games and five right answers light three lanterns and win a costume. Protects every skill: each week needs right answers from any learning game.
+- Free, nothing for sale, nothing by chance, a missed week stays open. Checked on three pretend dates in a computer test, not on a real phone.
+- Not built: the New Year event itself (wanted by Feb 6), places that change week by week, Season 2.
+
 **Jan 1, 2027, the Dollhouse takes two**
 - Done: in the Dollhouse (Sky Trail, third level) the stairs, the stepping stones and the rug stay out of sight until two plushies do the job before them: ring the bell, or catch up with the rabbit. Still hop courses, nothing to lift or hold. Same story; one new bell before the stones.
 - Fixed in every story level: the word card shows the animal that is really there (it said MOUSE under a rabbit). Protects reading the word. A friend with the same plushie as you now gets a weapon, before it gave errors.
