@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, fidget spinners in place of the clouds (Joe did not like the cloud)**
+- Done: in the four big lands a giant knitted fidget spinner carries everybody over the map. Jump, dive, and your own spinner comes out under your feet. Tap to flick it: a fast one floats longer. Two friends who flick together get a super spin, alone three quick flicks do it. Stick down: dive. Every landing is soft.
+- The clouds are archived. Looks and controls only, no lesson changed.
+- Checked in a computer test in two lands and with one friend by code. Not on a real phone.
+
 **Jan 1, 2027, the RC Racetrack takes two**
 - Done: on the RC Racetrack (the Adventure, fifth level) the cars turn only when two lean the same way. Before, one plushie drove and the other just sat there. Alone, your partner sits beside you and leans along. In the last ride the boss races beside you again. Same story, same cars.
 - New: gates with three numbers across the track. Skills: what comes next, to 20 and to 100 (little, new); adding and taking away big numbers, to 1,000,000 (big, new). A miss is a soft curtain, says why, and the same one comes again. No timer, and the race is never lost.

@@ -1,0 +1,6 @@
+// the giant fidget spinner: a round middle to stand on, three arms with a ring at the end, all in wool. Lies flat, turns around its middle
+var spi169=()=>{let{u,N,C,P}=K75,cr="#fff6dc",g="#e0a63f",L=[C(cr,0,.62,0,2.55,2.7,.8),N(g,0,.98,0,2.5,.2,[P/2,0,0]),N("#b4532c",0,.45,0,2.72,.2,[P/2,0,0]),C("#eeddce",0,1.04,0,1.5,1.5,.1),N("#c9902f",0,1.09,0,1.5,.09,[P/2,0,0]),K75.at("#ffd23d",0,0,0,1).scale(1,1,.1).rotateX(-P/2).translate(0,1.12,0)];
+ ["#d9607c","#2b8a94","#8a5fa8"].forEach((c,i)=>{let a=i*P*2/3,X=Math.sin(a),Z=Math.cos(a);L.push(...[2.4,2.95].map((r,j)=>u(c,X*r,.55,Z*r,1.05-j*.1,.36,1.05-j*.1)),N(c,X*4.1,.58,Z*4.1,1.1,.46,[P/2,0,0]),N(cr,X*4.1,.66,Z*4.1,.68,.16,[P/2,0,0]),C(g,X*4.1,.55,Z*4.1,.5,.5,.4),u(cr,X*4.1,.76,Z*4.1,.2,.1,.2),...Array.from({length:8},(_,k)=>{let b=a+k*.7854+.2;return u("#fff6e6",X*4.1+Math.sin(b)*1.12,1,Z*4.1+Math.cos(b)*1.12,.12,.06,.12)}))});return L},
+ // what a fast one leaves behind: three tails of wool balls
+ spt169=()=>["#ff9fc0","#7fe0e6","#d0a8ff"].flatMap((c,i)=>Array.from({length:8},(_,k)=>{let a=i*K75.P*2/3-.42-k*.17;return K75.u(k%2?"#fff6e6":c,Math.sin(a)*4.3,.6,Math.cos(a)*4.3,.36-k*.036)})),
+ ride169=()=>window.CLD169?clo159():spi169();
