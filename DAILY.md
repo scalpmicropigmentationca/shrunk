@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, bosses instead of robots, and Monkey King episodes**
+- Done (Joe: change the robots for the bosses we have): Plushie Brawl, Rocket-Bike Rush and the gold-ring scenes use the zodiac bosses. The robots are kept behind a switch.
+- Done (Joe: different versions, not the same explosion for everything, play out like the old Monkey King stories): eight short episodes of our own, and 18 different effects, one per place. Looks only; protects counting, times tables, adding, dividing, compass and maps.
+- Next: the planets in their real order with their real moons. Tested on a simulated phone, sideways, not on a real one.
+
 **Jan 1, 2027, nobody walks alone, your own camera**
 - Done (Joe: the other players should be near and help by themselves, swap by tapping, friends we find come along in every level): src145. Done (Joe: swipe up and down for the angle, pinch to zoom): story levels, the cave, the big lands.
 - Fixed: the ox boss was tiny, the weapon menu did not open in Sky Trail. No lesson changed.
