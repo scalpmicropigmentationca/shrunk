@@ -1,5 +1,12 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the big land, the map, rides and movie rings**
+- Done (Joe: 100 times bigger, and a map like the big exploring games have): Team Work, Wander, Adventure Village and Forest Nights have 100 times the land, twelve lands and 49 to 123 places to find each. A round map in the corner with the compass on its rim, a big map on a tap, and flying to any place you found.
+- Done (Joe: just stand in the ring and it does the task, like a movie, with explosions): a gold ring at every place plays a scene by itself. In Team Work it takes the place of the five jobs for two, which are archived. Captain Snag at the square is the finale.
+- Done (Joe: helicopters, a jet, convertible sports cars): three open sports cars, a helicopter and a jet of our own design. No real car brands.
+- New skills: following a map (little), reading a map grid like D3 (big), in a treasure hunt. Protects compass directions: the map never marks the place the clue is about.
+- Next: new cars in the older games, simpler Sky Trail stations (a hop course instead of carrying while racing), yarn creatures to befriend. Tested on a simulated phone, not a real one, and not with two phones.
+
 **Dec 31, 2026, ride the hot air balloon**
 - Done (Joe: his daughter wants to go in the balloon): two balloons in Team Work on Earth, by the square and at the Balloon Field. Stand in the gold ring, everybody hops in, the stick flies, the down arrow lands. Also a trail of yarn dots to eat on the way to each place (Joe: not just a compass).
 - Protects compass directions: the mission, the clue and the compass are the same. Once a kid knows the directions the first dot is farther away, so they pick the way first. Jobs only start on the ground.

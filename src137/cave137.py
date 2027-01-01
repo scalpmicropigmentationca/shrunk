@@ -1,0 +1,3 @@
+# the cave under the forest used to sit 300 steps east, where there is land now
+for a,b,n in [('"cf110",300,','"cf110",3000,',1),('x=300+Math.cos(a)*21.5','x=3000+Math.cos(a)*21.5',1),('Math.abs(x-300)<4','Math.abs(x-3000)<4',1),('(x-300)*(cam.position.x-300)','(x-3000)*(cam.position.x-3000)',1),('"co":"cc",300,','"co":"cc",3000,',1),('gl(300,2.4','gl(3000,2.4',1),('gl(300,2.6','gl(3000,2.6',1),('gl(300+Math.cos','gl(3000+Math.cos',1),
+ ('x:300+Math.sin(a)*q','x:3000+Math.sin(a)*q',1),('x:300+Math.sin(o[i]','x:3000+Math.sin(o[i]',1),('p.x=300+(i%5-2)','p.x=3000+(i%5-2)',1),("'crab',300+","'crab',3000+",1),('tPuff(300,2,','tPuff(3000,2,',1),("{x:300,z:16,ic:'xAdor'}","{x:3000,z:16,ic:'xAdor'}",1),("id:'ex',x:300,","id:'ex',x:3000,",1)]:r(a,b,n)
