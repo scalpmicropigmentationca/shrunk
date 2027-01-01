@@ -1,14 +1,11 @@
 # Daily log (newest first, last 30 days)
 
-<<<<<<< Updated upstream
 **Jan 1, 2027, pinch to zoom on the big map**
 - Fixed, controls only (Joe: the map glitches when he pinches): two fingers zoom smoothly and the map no longer jumps. Protects reading a map: the treasure square question stays the same, with no zoom while it asks.
 - Tested with two pretend fingers, upright and sideways, not on a real phone.
-=======
 **Jan 1, 2027, the Twelve Celestial Melodies**
 - Done: a five-string magic zither from the Monkey King, twelve melodies taught by the zodiac bosses, each does something (rain, night, home, heal, copies of you, a friend, treasure and more), free play, song list, saved. A singing stone beside home in the four big lands. Skill: patterns. Fixed: the night boss in Forest Nights showed a different animal than its name.
 - Next: GUARDIANS.md, the line marked NEXT. Not tested on a real phone, with a controller or with two phones. The notes were measured (right pitch), nobody has listened to them yet.
->>>>>>> Stashed changes
 
 **Jan 1, 2027, the zodiac bosses, friends, fortunes and the Zodiac Hall**
 - Done: all old bosses are out (Joe: his son doesn't like them), archived in the code. Twelve zodiac animals in their place, matched to who you play. A zodiac friend hides in each Sky Trail level and helps in the fight. Fortunes: small tags, signs to walk up to, lines from bosses and friends, all from the real calendar. Every lunar year the order changes. The Zodiac Hall on Gonggong: see all twelve, practice with any. Skill: telling time. Koi, guardian lions and the Quiet Garden in Adventure Village.
