@@ -5032,7 +5032,7 @@ function R150(e,t,o,V,A,i,gl,see,PD1,BL,CO,P){
   if(q.k==="br")for(let k=0;k<11;k++){let x=(k-5)*2.6;if(q.st==="done"&&Math.abs(x-q.lx)<2.7)continue;put150(RP,x,y+.95-.12*Math.abs(Math.sin(t+k)),q.z+.9,2.6,1,1,0,["#ff7fa8","#ffd23d","#8fc4ff"][k%3])}}
  for(let c of V.pc)if(!c.t&&see(c,60))put76(PC,c.x,c.y-.55+Math.sin(t*2.6+c.z)*.1,c.z,.62,"#ffffff",t*1.5+c.z);
  for(let[k,m]of V.ms.entries())if(see(m,66)){let hp=m.go||m.q<0&&A.some(p=>Math.hypot(p.x-m.x,p.z-m.z)<9),b=hp?Math.abs(Math.sin(t*7+k))*.75:Math.abs(Math.sin(t*2.2+k))*.07;put76(MO,m.x,m.y+b,m.z,1,"#ffffff",(m.yaw||0)+(hp?Math.sin(t*5+k)*.4:0),hp?1:1+Math.sin(t*2.2+k)*.03)}
- {let M=V.mk,m=i("mk","mk150",()=>K75.I(zh138("mking",3.1))),b=M.ch>0?Math.abs(Math.sin(t*8))*.6:Math.sin(t*1.7)*.18;m.visible=!0;m.position.set(M.x,M.y+b,M.z);m.rotation.set(0,Math.sin(t*.9)*.2+(M.ch>1.4?t*9:0),0);m.scale.setScalar(1);gl(M.x,M.y+b-.1,M.z,5,"#fff6e6",1)}
+ {let M=V.mk,m=i("mk","mk170",king170),b=M.ch>0?Math.abs(Math.sin(t*8))*.6:Math.sin(t*1.7)*.18;m.visible=!0;m.position.set(M.x,M.y+b,M.z);m.rotation.set(0,Math.sin(t*.9)*.2+(M.ch>1.4?t*9:0),0);m.scale.setScalar(1);if(M.ch>0)m.rotation.y=0;{let y0=M.y+b;show170(o,"mk",m,t,(x,y,z,s,c)=>put76(BL,M.x+x*1.15,y0+y*1.15,M.z+z*1.15,s,c),M.ch>0?0:3.2)}gl(M.x,M.y+b-.1,M.z,5,"#fff6e6",1)}
  // the waterfall, and the gift on its stand
  if(see({x:0,z:-170},100)){for(let k=0;k<26;k++){let u=(t*.55+k*.137)%1,s=k%2?1:-1;put76(BL,s*(4.7+(k*7%11)*.26),34-u*17,-171.2,.34+(k%3)*.12,k%3?"#ffffff":"#d4f3ff",0,.9)}}
  if(V.ci>=6){let z=-163,w=i("gs","gs150",()=>K75.I(stf150().map(g=>g.translate(0,-1.2,0))));w.visible=!V.won;w.position.set(0,19.6+Math.sin(t*2)*.15,z);w.rotation.set(0,t*1.4,.35);w.scale.setScalar(1.25);gl(0,19.7,z,8+Math.sin(t*3),"#ffe08a",1);gl(0,17.5,z,8,"#ffe08a");if(V.won){for(let[x,z1,s]of[[0,0,1.2],[1,.1,.9],[-1,.1,.9],[.4,.5,.8]])put76(BL,x,17.7,z+z1,s,"#ffffff",0,s*.55)}}}
@@ -5202,7 +5202,60 @@ function Rcosw(e,t,o,V,A,a,BL,model,i,cam,P){let wd=.6115*a,D=Math.max(21,13/wd*
  if(V.md&&V.mt>3&&!en){let[x,z]=CW156.rug;gl(x,.2,z,5.5+Math.sin(t*3)*.7,"#ffd23d")}
  [...V.f,...V.hp].forEach((p,g)=>{let M=2.1,hold=V.hr.includes(p)&&!p.run,arms=p.pc!=null,m=model(g,p,M,p.x,p.y,p.z,p.ch>0&&!p.run?{cheer:1}:!p.on?{air:1}:p.run?{walk:1.15,rate:17}:hold||arms?{hold:1,both:1}:{idle:1});dress156(m,p.wr||{});if(hold&&p.ch<=0){m.al.rotation.set(-2.7+Math.sin(t*5)*.12,0,-.1);m.ar.rotation.set(-2.7-Math.sin(t*5)*.12,0,.1)}if(p.spin>0)m.o.rotation.y=m.yaw+(1-p.spin/.4)*P*2;gl(p.x,p.y+.1,p.z,p.help?2.6:3.4,p.col||"#e07a4e")})}
 var Q156=(V,p)=>Q76W.above(V,p);
-function R101(e,t,o,V,A,a,BL,model,i,cam,P){let c=V.c,W=V.W,cp=Math.cos(c.pt),X=c.x+Math.sin(c.yw)*cp*c.d,Z=c.z+Math.cos(c.yw)*cp*c.d,Y=c.y+Math.sin(c.pt)*c.d,sh=V.sh98>0?V.sh98:0,dk=V.dk||0;cam.position.set(X+Math.sin(t*61)*sh*.6,Y+Math.sin(t*53)*sh*.6,Z);cam.lookAt(c.x,c.y+.4,c.z);cam137(V,(p,h)=>[p[0],h,p[1]],cam);
+/* ---- the moves of the Golden Staff, in wool and light (Joe, 1 Jan 2027: "make his staff do cool effects"). Our own moves, for the Monkey King and for whoever carries his staff ----
+ A move says where the middle of the staff is, which way it points, how long and how thick it is at time s. +x is the left hand, +z is the front.
+ Because a move is only a sum, the same sum a moment earlier gives the trail: four strands of glowing yarn behind each end. */
+var PI170=Math.PI,sm170=(a,b,v)=>{let u=Math.max(0,Math.min(1,(v-a)/(b-a)));return u*u*(3-2*u)},
+ n170=([x,y,z])=>{let l=Math.hypot(x,y,z)||1;return[x/l,y/l,z/l]},
+ MV170={
+ // a wheel of gold in front of you
+ wheel:{d:.62,c:["#ff8a1e","#ffd21f","#fff6c0","#ff5a2e"],f(s){let u=s/.62,a=PI170*5*(1-(1-u)**1.6);return{c:[0,1.5,1.3],d:[Math.sin(a),Math.cos(a),.12*Math.sin(a*2)],l:1+.25*Math.sin(u*PI170),w:1}}},
+ // left, right, left: a figure eight that crosses in front
+ eight:{d:.78,c:["#1f9bff","#5fe6ff","#7a4dff","#ff5fc8"],f(s){let u=s/.78,a=u*PI170*6,q=u*PI170*4;return{c:[1.15*Math.sin(q),1.5+.3*Math.sin(q*2),.75],d:n170([.55*Math.cos(q),Math.cos(a),Math.sin(a)]),l:1.1,w:1}}},
+ // around above the head, so fast that petals fly
+ whirl:{d:.8,c:["#ff4fa0","#ffffff","#12b886","#ffb02e"],f(s){let u=s/.8,a=u*PI170*7;return{c:[0,3.35+.25*Math.sin(u*PI170),0],d:n170([Math.cos(a),.14*Math.sin(a*.5),Math.sin(a)]),l:1+.75*Math.sin(u*PI170),w:1+.2*Math.sin(u*PI170)}}},
+ // it grows up into the sky and comes down in front of you: stars
+ slam:{d:1,hit:.5,c:["#ff3d2e","#ffd21f","#ff7a1e","#fff6c0"],f(s){let g=sm170(0,.3,s),k=sm170(.3,.5,s),b=-.35*g*(1-k)+1.74*k,e=sm170(.72,1,s),l=1+1.9*g*(1-e),h=1.25*l*.86;return{c:[0,1.35+Math.cos(b)*h+(1-g)*.1,.5+Math.sin(b)*h],d:[0,Math.cos(b),Math.sin(b)],l,w:1+.75*g*(1-e)}}},
+ // at rest: on the back, slantwise
+ back:{d:9,f:()=>({c:[0,1.28,-.72],d:n170([.72,1,0]),l:.8,w:.85})}},
+ // one tap after the other: each time the next one
+ OR170=["wheel","eight","whirl","slam"],LED170=["#ff3f7f","#ff9a2e","#ffe04d","#5cff8f","#3fd8ff","#8a6bff","#ff5fe0"];
+function z170(o){let U=o.g.userData.s170;if(U)for(let k in U)U[k].visible=!1}
+// the staff itself, and its trail. F: where the one who holds it is {p:position,q:turn}. f(s): the move
+function staff170(o,key,F,f,s,k=1,col,T=.2){let g=o.g,U=g.userData.s170||={},m=U[key];if(!m){m=U[key]=new K75.Z(K75.I(stf150().map(q=>q.translate(0,-1.25,0))),K75.O.toy);m.castShadow=!0;g.add(m)}
+ let V3=m.position.constructor,a=m.v170||=[0,1,2,3].map(()=>new V3()),put=(v,c)=>v.set(c[0]*k,c[1]*k,c[2]*k).applyQuaternion(F.q).add(F.p),P=f(s);m.visible=!0;put(m.position,P.c);a[0].set(P.d[0],P.d[1],P.d[2]).normalize();m.quaternion.setFromUnitVectors(a[1].set(0,1,0),a[0]).premultiply(F.q);m.scale.set(k*P.w,k*P.l,k*P.w);
+ if(!col)return m;
+ // the trail: a strip of two rows for every strand, newest first, fading into nothing
+ const N=26,W=8;let r=U[key+"~"];if(!r){let G=new(K75.I([so84("#fff",0,0,0,1)]).constructor)(),A=m.geometry.attributes.position.constructor,ix=[];for(let w=0;w<W;w++)for(let i=0;i<N-1;i++){let j=(w*N+i)*2;ix.push(j,j+1,j+2,j+1,j+3,j+2)}let at=(n,z)=>{let q=new A(new Float32Array(n*z),z);q.usage=35048;return q};G.setAttribute("position",at(W*N*2,3));G.setAttribute("color",at(W*N*2,4));G.setIndex(ix);r=U[key+"~"]=new K75.Z(G,new K75.Jt({vertexColors:!0,transparent:!0,depthWrite:!1,side:2,fog:!1,toneMapped:!1}));r.frustumCulled=!1;r.renderOrder=4;r.c170=col.map(()=>0);g.add(r)}
+ r.visible=!0;let C=K75.O.toy.color.constructor,cs=col.map(q=>(C.q170||=new Map).get(q)||(C.q170.set(q,new C(q)),C.q170.get(q))),pa=r.geometry.attributes.position,ca=r.geometry.attributes.color,X=pa.array,Y=ca.array;
+ for(let i=0;i<N;i++){let u=i/(N-1),q=f(Math.max(0,s-u*T)),h=1.25*q.l;for(let e=0;e<2;e++)for(let w=0;w<4;w++)for(let b=0;b<2;b++){let t=(e?-1:1)*h*(1.04-w*.17-(b?.145:0)),j=((e*4+w)*N+i)*2+b,c=cs[w%cs.length];put(a[2],[q.c[0]+q.d[0]*t,q.c[1]+q.d[1]*t,q.c[2]+q.d[2]*t]);X[j*3]=a[2].x;X[j*3+1]=a[2].y;X[j*3+2]=a[2].z;Y[j*4]=c.r;Y[j*4+1]=c.g;Y[j*4+2]=c.b;Y[j*4+3]=(1-u)**.85*(.98-w*.1)*(s-u*T<0?0:1)}}
+ pa.needsUpdate=ca.needsUpdate=!0;return m}
+// what flies off: gold sparks, two colors of ribbon ends, petals, and stars with a ring on the ground. ball(x,up,z,size,color) is around the one who holds the staff
+function fly170(kind,s,ball){let S=Math.sin,C=Math.cos,M=MV170[kind],u=s/M.d;if(u<0||u>1.5)return;
+ if(kind==="wheel")for(let i=0;i<12;i++){let q=(u*1.3-i*.06);if(q<0||q>1)continue;let a=i*2.4;ball(C(a)*(1.5+q*1.7),1.5+S(a)*(1.5+q*1.7),1.3+q*1.1,.15*(1-q),M.c[i%3])}
+ if(kind==="eight")for(let i=0;i<14;i++){let q=u*1.25-i*.05;if(q<0||q>1)continue;let p=(u-q*.5)*12.57;ball(1.9*S(p)+(i%2?1:-1)*q*.9,1.4+S(i*2.1)*1.1+q*.8,1+C(i)*.5,.16*(1-q),M.c[i%4])}
+ if(kind==="whirl")for(let i=0;i<22;i++){let q=Math.min(1,u*1.1),a=i*2.4+u*9,r=1.3+q*(1.6+i%4*.5);ball(C(a)*r,.3+((i*.37+u*1.3)%1)*4,S(a)*r,.21*Math.min(1,u*6)*Math.max(0,1.3-u)*(.7+i%3*.25),["#ffb3d6","#ffffff","#8dff9d","#ff8fbf"][i%4])}
+ if(kind==="slam"){let q=(s-M.hit)/.75;if(q<0||q>1)return;let e=1-(1-q)**3,f=1-q;for(let i=0;i<20;i++){let a=i*PI170/10;ball(S(a)*e*4.2,.18,4.6+C(a)*e*4.2,.4*f,i%2?"#ffe04d":"#ff7a3d")}for(let i=0;i<5;i++)for(let j=0;j<3;j++){let a=i*1.257+.3,r=e*(1.4+i%2*1);ball(S(a)*r+(j-1)*.17,.3+7*q*f*(1+i%3*.25)+(j===1?.16:0),4.6+C(a)*r,.24*Math.min(1,f*2),["#fff6c0","#ffd23d","#ff8fb0"][i%3])}}}
+// everybody who carries the staff in the lands you walk in
+function hold170(o,t,V,p,g,m,BL,gl){let B=p.b170||={k:"",t0:-9,n:-1,a:0,ta:t},dt=Math.min(.05,Math.max(0,t-B.ta)),at=p.at||0;B.ta=t;if(!B.F){let q=m.o.quaternion.constructor;B.F={p:m.o.position.clone(),q:new q()}}
+ /* another tool is swinging just now (a camper's axe, bow, pan): hands off */if(p.wt>0&&at>0){B.at=at;B.t0=-9;return 0}
+ let yw=m.o.rotation.y,F=B.F;F.p.set(p.x,p.y,p.z);F.q.set(0,Math.sin(yw/2),0,Math.cos(yw/2));
+ // a new swing: the next move. Wait a while and it starts again with the first
+ if(at>(B.at||0)+.05&&!(p.sn8>0)){B.n=t-B.t0>1.7?0:(B.n+1)%4;B.k=OR170[B.n];B.t0=t;B.h=0;window.sd170?.(B.k,p)}B.at=at;
+ let s=t-B.t0,M=MV170[B.k],ar=(l,r=l)=>{m.al&&m.al.rotation.set(...l);m.ar&&m.ar.rotation.set(...r)},ball=(x,y,z,z1,c)=>{let S=Math.sin(yw),C=Math.cos(yw);put76(BL,p.x+x*C+z*S,p.y+y,p.z-x*S+z*C,z1,c)};
+ // let go after holding: a giant staff goes all the way around, and its three little copies go around with it
+ if(p.sn8>0){if(!B.sp){B.sp=1;B.s0=t}let R=p.r8||5,s=t-B.s0,l=sm170(0,.14,s)*Math.min(1,p.sn8*5),f=q=>({c:[0,1.35,0],d:[Math.cos(q*19),.05*Math.sin(q*7),Math.sin(q*19)],l:.8+(R/1.25-.8)*l,w:1+.9*l});F.q.set(0,0,0,1);staff170(o,"p"+g,F,f,s,1,["#ff3f7f","#ffe04d","#3fd8ff","#8a6bff"],.11);
+  for(let i=0;i<3;i++){let b=i*2.094,h=q=>{let a=q*6+b,w=q*24+i;return{c:[Math.cos(a)*R*.7,2.7+.5*Math.sin(q*9+i),Math.sin(a)*R*.7],d:[Math.sin(w)*-Math.sin(a),Math.cos(w),Math.sin(w)*Math.cos(a)],l:.62*l+.01,w:.8*l+.01}};staff170(o,"p"+g+"c"+i,F,h,s,1,[LED170[i*2],"#fff6c0"],.1)}
+  ar([-1.5,0,-.5],[-1.5,0,.5]);gl(p.x,p.y+.15,p.z,R*2.1*l,"#ffe08a");return 1}B.sp=0;
+ // holding the button: it turns above you, faster, longer and brighter
+ if(p.cg8>.02){let c=p.cg8,w=7+c*17;B.a+=dt*w;let a0=B.a,s0=t-(B.c0||=t),f=q=>{let a=a0-(s0-q)*w;return{c:[0,3.35+c*.2,0],d:[Math.cos(a),0,Math.sin(a)],l:1+c*.9,w:1+c*.35}};staff170(o,"p"+g,F,f,s0,1,c>=1?["#ff3f7f","#ffe04d","#2ee07a","#1fb8ff"]:["#ff8a1e","#ffd21f","#fff6c0","#ff5a2e"],.1+c*.07);ar([0,0,-2.8],[0,0,2.8]);gl(p.x,p.y+.15,p.z,2+c*4,"#ffe08a");return 1}B.c0=0;
+ if(M&&s<M.d+.45)fly170(B.k,s,ball);
+ if(M&&s<M.d&&!(p.rl>0)){staff170(o,"p"+g,F,M.f,s,B.k==="slam"?1:1.22,M.c);if(B.k==="slam"){let q=sm170(.3,.5,s);ar([-2.9+q*1.7,0,.25],[-2.9+q*1.7,0,-.25]);if(s>M.hit&&!B.h){B.h=1;window.sd170?.("hit",p)}if(s>M.hit)gl(p.x+Math.sin(yw)*4.6,p.y+.2,p.z+Math.cos(yw)*4.6,9*Math.max(0,1-(s-M.hit)*1.9),"#ffe04d")}else if(B.k==="whirl")ar([0,0,-2.8],[0,0,2.8]);else ar([-1.5+Math.sin(s*16)*.35,0,.3],[-1.5-Math.sin(s*16)*.35,0,-.3]);return 1}
+ if(!(p.rl>0||p.tw1>0||p.cb||p.gl||p.swm||p.sp1>0||p.wt>0))staff170(o,"p"+g,F,MV170.back.f,0);return 1}
+// the Monkey King shows what he can do: one move after the other, and a little rest with the staff planted beside him
+var king170=()=>{let q=zh138("mking",3.1),tall=g=>{g.computeBoundingBox();let b=g.boundingBox;return b.max.y-b.min.y},k=q.findIndex(g=>{let b=(tall(g),g.boundingBox);return tall(g)>1.6&&b.max.x-b.min.x<.6});/* his own staff: a long stick and the two gold ends right after it */if(k>=0)q.splice(k,3);return K75.I(q)},REST170=s=>({c:[1.35,1.5,.55],d:n170([.1,1,0]),l:1.05,w:1}),
+ show170=(o,key,ob,s,ball,rest=0)=>{let D=0;for(let n of OR170)D+=MV170[n].d+.12;let q=s%(D+rest);ob.updateMatrix();let F={p:ob.position,q:ob.quaternion};for(let n of OR170){let M=MV170[n];if(q<M.d+.12){staff170(o,key,F,M.f,Math.min(q,M.d),1.15,M.c);ball&&fly170(n,q,ball);return n}q-=M.d+.12}staff170(o,key,F,REST170,0,1.15);return""};
+function R101(e,t,o,V,A,a,BL,model,i,cam,P){z170(o);let c=V.c,W=V.W,cp=Math.cos(c.pt),X=c.x+Math.sin(c.yw)*cp*c.d,Z=c.z+Math.cos(c.yw)*cp*c.d,Y=c.y+Math.sin(c.pt)*c.d,sh=V.sh98>0?V.sh98:0,dk=V.dk||0;cam.position.set(X+Math.sin(t*61)*sh*.6,Y+Math.sin(t*53)*sh*.6,Z);cam.lookAt(c.x,c.y+.4,c.z);cam137(V,(p,h)=>[p[0],h,p[1]],cam);
  if(!o.lt1)o.lt1=o.s.children.filter(l=>l.isLight).map(l=>[l,l.intensity,"#"+l.color.getHexString()]);let q1=new o.lt1[0][0].color.constructor(),q2=new q1.constructor();for(let[l,v,c0]of o.lt1){l.intensity=v*(1-dk*(l===o.l?.72:.42));l.color.copy(q1.set(c0)).lerp(q2.set("#8f9cff"),dk*.75)}
  o.s.userData.ei??=o.s.environmentIntensity;o.s.environmentIntensity=o.s.userData.ei*(1-dk*.62);o.l.position.set(c.x-9,c.y+20,c.z+9);o.l.target.position.set(c.x,c.y,c.z-2);o.l.target.updateMatrixWorld();let bg=V.kd==="ville"||V.kd==="mount"?["#b4e0f8","#c4e8fa"]:["#b4e0ea","#bfe4e2"];if(o.g.userData.sk1){let[a,b]=o.g.userData.sk1;for(let q of[a,b])q.position.set(X,Y*.6-4,Z);a.rotation.y=t*.004;a.material.opacity=1-dk;a.visible=dk<.98;b.material.opacity=dk;b.visible=dk>.05}o.s.background.copy(q1.set(bg[0])).lerp(q2.set("#1c1a4c"),dk);o.s.fog.color.copy(q1.set(bg[1])).lerp(q2.set("#25245c"),dk);let f=o.s.fog;f.near=34-dk*12;f.far=100-dk*32;
  if(o.g.userData.w1)o.g.userData.w1.position.y=W.wy+Math.sin(t*1.2)*.07;
@@ -5238,7 +5291,7 @@ function R101(e,t,o,V,A,a,BL,model,i,cam,P){let c=V.c,W=V.W,cp=Math.cos(c.pt),X=
   let bt=p.iv>0&&V.kd!=="ville"&&V.kd!=="mount"&&!(p.rl>0)&&Math.sin(t*30)>.3,m=model(g,p,2.05,p.x,p.y+(p.swm?Math.sin(t*3+g)*.07:0),p.z,p.cb?{walk:.9,rate:12}:p.ch>0&&!p.run?{cheer:1}:p.on||p.swm?p.run?{walk:Math.min(1.2,.5+(p.v84||0)*.085),rate:15}:{idle:1}:{air:1});if(bt)m.o.scale.multiplyScalar(.94);
   if(p.rl>0){m.o.rotation.order="YXZ";m.o.rotation.x=(1-p.rl/.42)*P*2;m.o.position.y+=.9-Math.cos(m.o.rotation.x)*.9}else if(p.tw1>0){m.o.rotation.order="YXZ";m.o.rotation.x=(1-p.tw1/.4)*P*2;m.o.position.y+=.9-Math.cos(m.o.rotation.x)*.9}else m.o.rotation.x=0;if(p.sp1>0)m.o.rotation.y+=(1-p.sp1/.4)*P*2;
   if(p.cb&&m.al){m.al.rotation.set(-2.6+Math.sin(t*12)*.4,0,0);m.ar.rotation.set(-2.6-Math.sin(t*12)*.4,0,0)}
-  if(p.at>0&&!(p.wt>0)){let u=1-p.at/.34,sw=u<.35?-u*2.2:-.77+(u-.35)*4.2,yw=m.o.rotation.y;m.ar&&m.ar.rotation.set(-2.2+u*2.4,0,0);put76(window.gs150?.(V)?GSP:MA,p.x+Math.sin(yw)*.75+Math.cos(yw)*-.55,p.y+1.05,p.z+Math.cos(yw)*.75-Math.sin(yw)*-.55,1.15,"#ffffff",yw,1.15,clamp101(sw,-.8,1.7))}
+  if(window.gs150?.(V)&&!(V.x9?.cave)&&hold170(o,t,V,p,g,m,BL,gl));else if(p.at>0&&!(p.wt>0)){let u=1-p.at/.34,sw=u<.35?-u*2.2:-.77+(u-.35)*4.2,yw=m.o.rotation.y;m.ar&&m.ar.rotation.set(-2.2+u*2.4,0,0);put76(window.gs150?.(V)?GSP:MA,p.x+Math.sin(yw)*.75+Math.cos(yw)*-.55,p.y+1.05,p.z+Math.cos(yw)*.75-Math.sin(yw)*-.55,1.15,"#ffffff",yw,1.15,clamp101(sw,-.8,1.7))}
   if(p.gl){put76(LE,p.x,p.y+3.15,p.z,1.35,"#ffffff",p.yaw,1.35,0,Math.sin(t*4)*.1);m.al&&(m.al.rotation.set(0,0,-2.7),m.ar.rotation.set(0,0,2.7))}if(p.swm)gl(p.x,W.wy+.12,p.z,3+(t*1.4+g)%1*3,"#ffffff")});if(V.kd==="woods")R110(e,t,o,V,A,i,gl,see,dk,BL,cam,P)}
 pi84.g101=()=>[[-.45,.8,.4],[.5,.82,.3],[.1,.98,-.1],[-.1,.7,.75]].flatMap(([x,y,z])=>[K75.C('#8a5f48',x,y+.1,z,.04,.05,.2),K75.$('#3f9a78',x,y+.38,z,.2,.36),K75.$('#5fb48a',x,y+.6,z,.14,.28)]);var tr101=()=>[so84('#ff9a3d',.35,.78,.8,.12,.16,.12),so84('#ffd23d',.35,.76,.88,.07,.09,.07)],clamp101=(v,a,b)=>Math.max(a,Math.min(b,v));
 
@@ -5561,7 +5614,7 @@ function T137(G,W){let L=W.big;if(!L)return null;let U=G.userData.t137||(G.userD
  for(let[k,l]of U.m)if(!on.has(k)){for(let m of l){G.remove(m);m.geometry.dispose()}U.m.delete(k)}
  return L}
 // everything that stands on the new land. X: how this world puts a thing on the ground
-function R137(o,V,t,X){let L=V.W.big;if(!L)return;let mv=V.mv,set=q=>mv&&L.dist(q.P,mv.R0)<19,pool=(k,n,g)=>{let I=pool76(o,k,n,g);I.count=0;return I},S=X.sp||1,
+function R137(o,V,t,X){let L=V.W.big;if(!L)return;if(V.kd!=="ville"&&V.kd!=="woods")z170(o);let mv=V.mv,set=q=>mv&&L.dist(q.P,mv.R0)<19,pool=(k,n,g)=>{let I=pool76(o,k,n,g);I.count=0;return I},S=X.sp||1,
   TR=pool("tr7",150,tr84),FL=pool("fl7",150,fl84),PI=pool("pi7",110,pi84),PA=pool("pa7",60,pa137),CA=pool("ca7",60,ca137),RE=pool("re7",110,re137),MU=pool("mu7",60,mu84),LO=pool("lo7",70,lo137),GR=pool("gr7",260,gr84),FW=pool("fw7",300,fw84),CO=pool("co7",50,but76),RK=pool("rk7",50,ball76),K=[0,PI,PA,CA,RE,MU,LO],Z=[0,1.25,1.15,1,1,.95,1.05];GR.castShadow=FW.castShadow=!1;
  for(let a of L.act){if(!X.tile(a.c))continue;
   for(let q of a.o.T){if(q.g||!X.see(q,X.far))continue;let w=q.wb>0?Math.sin(q.wb*40)*q.wb*.35:Math.sin(t*1.1+q.r)*.02,h=set(q)?0:X.hide?.(q)??1;if(h<=0)continue;if(q.k)X.put(K[q.k],q,q.s*Z[q.k],q.c,w,h);else{X.put(TR,q,q.s,"#ffffff",w,h);X.put(FL,q,q.s*1.08,q.c,w,h)}}
@@ -5614,9 +5667,21 @@ var FB151=(k,i,n,u,b)=>{let S=Math.sin,C=Math.cos,P=Math.PI,e=1-Math.pow(1-Math.
  grd151=()=>{let{u,C,N,P}=K75;return[u("#b06ad8",0,1,0,1.15,1.05,1.15),u("#c487e6",0,2.3,0,.74,.72,.74),C("#ffc93a",0,3.05,0,.26,.34,.4),N("#d8433c",0,1.78,0,.62,.16,[P/2,0,0]),u("#d8433c",.62,1.72,.2,.2),u("#ffe48a",0,1.05,1.05,.34,.34,.14)]},
  bsk151=()=>{let{C,N,P}=K75;return[C("#c98f55",0,.5,0,1,.78,1),N("#e8b878",0,1,0,1,.13,[P/2,0,0]),...[[0,0,0],[.5,-.1,.2],[-.5,-.1,.1],[.1,-.1,-.5],[-.1,-.05,.55]].flatMap(([x,y,z])=>pch150().map(g=>g.scale(.55,.55,.55).translate(x,1+y,z)))]};
 // draws the episode. X is the same for the flat lands and for the round one
+// a big wheel at his side: the picture looks at him from there
+var side170=s=>{let a=s*17;return{c:[0,1.75,.5],d:n170([.16,Math.cos(a),Math.sin(a)]),l:1.55,w:1.15}},
+ o151=z=>({g:z.parent}),
+ // the sweep: the staff reaches across the whole field, low, twice. Everybody has to hop
+ swp170=s=>{let q=s<.95?sm170(.12,.62,s):1-sm170(.95,1.5,s),a=-1.25+2.5*q,l=1+3.6*sm170(0,.2,s)*(1-sm170(1.5,1.8,s)),h=1.25*l*.9;return{c:[Math.sin(a)*h,.55,.4+Math.cos(a)*h],d:[Math.sin(a),0,Math.cos(a)],l,w:1+.9*sm170(0,.2,s)*(1-sm170(1.5,1.8,s))}};
+function king51(o,z,k,T,g){z.updateMatrix();let F={p:z.position,q:z.quaternion},go=(n,s)=>staff170(o,"k51",F,MV170[n].f,Math.min(s,MV170[n].d),1.15,MV170[n].c);
+ if(T<3.1)staff170(o,"k51",F,side170,T-1.8,1.15,MV170.whirl.c);
+ else if(k==="staff"&&T<5.1)T<3.3?staff170(o,"k51",F,REST170,0,1.15):staff170(o,"k51",F,swp170,T-3.3,1.15,MV170.slam.c,.2);
+ else if(k==="staff"&&T<5.9)staff170(o,"k51",F,side170,T-5.13,1.15,MV170.wheel.c);
+ else if(k==="staff"&&T<6.9)go("eight",Math.min(.78,(T-5.9)*.8));
+ else if(T>6.9)staff170(o,"k51",F,side170,T-6.9,1.15,MV170.whirl.c);
+ else staff170(o,"k51",F,REST170,0,1.15)}
 function E151(V,t,X,BM){let m=V.mv,K=m.kg,k=K.k,s=m.s,g=m.k1,T=m.t,P=Math.PI,put=(n,key,f,e,o,y,z)=>{let q=X.item(n,key,f,m.L(e,o),0,z);X.lift(q,m.L(e,o),m.h+y);return q},face=(z,a=0)=>z.rotateY((s>0?-P*.5:P*.5)*-1+a);
- if(g?.v){let z=put("mk51","king",()=>K75.I(zh138("mking",3.1)),g.e,g.o,g.y,1);face(z,g.r+g.sp);for(let i=0;i<9;i++){let a=i*.7;X.ball(BM,m.L(g.e,g.o),Math.cos(a)*1.25,m.h+g.y-.18+(i%2)*.1,Math.sin(a)*1.05,.62+(i%3)*.12,i%3?"#ffffff":"#ffe6f0")}X.glow(m.L(g.e,g.o),g.y+.6,6,"#fff0b0")}
- if(k==="staff"&&T>3.1&&T<5.6){let u=Math.min(1,(T-3.1)/.5)*Math.min(1,(5.6-T)/.4),z=put("kst","st",()=>K75.I(stf150().map(q=>q.translate(0,.1,0))),s*3.4,-8.5,1+Math.sin(T*9)*.25,1);z.rotateZ(-s*(P/2));z.scale.set(1.7,.1+u*4.2,1.7)}
+ if(g?.v){let z=put("mk51","king7",king170,g.e,g.o,g.y,1);face(z,g.r+(k==="staff"?0:g.sp));king51(o151(z),z,k,T,g);for(let i=0;i<9;i++){let a=i*.7;X.ball(BM,m.L(g.e,g.o),Math.cos(a)*1.25,m.h+g.y-.18+(i%2)*.1,Math.sin(a)*1.05,.62+(i%3)*.12,i%3?"#ffffff":"#ffe6f0")}X.glow(m.L(g.e,g.o),g.y+.6,6,"#fff0b0")}
+ /* the staff grows in his own hands now: king51 */
  if(k==="copy"&&T>3.35&&T<5.9)for(let i=0;i<12;i++){let u=Math.min(1,(T-3.35-i*.05)/.7);if(u<0)continue;let b=m.b[i%3],a=i*2.1+T*3,e=s*4.5+(b.e+Math.cos(a)*1.9-s*4.5)*u,o=-8.4+(b.o+Math.sin(a)*1.5+8.4)*u,z=put("km"+i,"mi",()=>K75.I(zh138("monkey",1.25)),e,o,Math.sin(u*P)*2.4+Math.abs(Math.sin(T*13+i))*.55,1);face(z,i%2?0:P)}
  if(k==="bell"&&T>3.45&&T<5.4){let u=Math.min(1,(T-3.45)/.38),z=put("kbl","bl",()=>K75.I(bel151()),s*9.2,-8.6,11*(1-u*u),1.12);z.rotateZ(u>=1?Math.sin((T-3.83)*16)*.13*Math.max(0,1-(T-3.83)*.6):0)}
  if(k==="fan"&&T>3){let w=T<5.2?Math.sin(T*9)*.6:0,z=put("kfn","fn",()=>K75.I(fan151()),s*4.3,-9,1.1+Math.min(0,(T-3.3)*2),T>6.9?.01:1.25);face(z,w);if(T>3.4&&T<5.2)for(let i=0;i<26;i++){let u=(i*.137+T*1.3)%1;X.ball(BM,m.L(s*(5+u*15),-8.6),0,m.h+1+(i%5)*.8+Math.sin(u*9+i)*.4,(i%4-1.5)*.9,.2*Math.sin(u*P)+.05,i%3?"#ffffff":"#b6ef8f")}}
@@ -8808,7 +8873,7 @@ function hud75(x,w,h){const S=TM,V=S.vs,u=clamp(h/340,.9,1.35),A=V.f;drawBurst(x
   if(V.pk){const W=212*u,H=52*u,X=w/2-W/2,Y=h-H-16*u,k=1+Math.sin(S.t*5)*.02;V.pb9=[X,Y,W,H];RR('#2a104a66',X,Y+5*u,W,H,H/2);RR('#46b06a',X-W*(k-1)/2,Y,W*k,H,H/2);sewn13(x,X,Y,W,H,H/2,'#fff6e6b0');dr7(x,src7('m9chr'),X+10*u,Y+6*u,40*u);word87(x,'Go in the store',X+W/2+20*u,Y+H/2+1*u,20*u,'#fff6e6',null)}
   tag75(x,V,S,3.2)}
  x.restore()}
-const ic75=()=>Q76[KD75()]?.ic||({moon:'x7loo',sport:'x7kik',drive:'x7bst'})[KD75()];
+const ic75=()=>(Q76[KD75()]?.ic==='xAmal'&&window.gs150?.(TM.vs)&&!TM.vs.x9?.cave?'xAgst':Q76[KD75()]?.ic)||({moon:'x7loo',sport:'x7kik',drive:'x7bst'})[KD75()];
 
 // ======== THREE MORE PLANETS (Joe, 29 Dec 2026). Ceres is Munch Maze, Europa is Wiggle Worms, Titan is Noodle Birds.
 // All original: our own mazes, puzzles, critters and rules. Same seat, code and button wiring as the other new planets ========
@@ -15319,5 +15384,17 @@ Object.assign(window,{day162,F162});
    f.p.forEach((p,i)=>{const a=X+(p[0]*C-p[1]*N)*r,b=Y+(p[0]*N+p[1]*C)*r+u*u*H*.045;x.globalAlpha=al*.95;x.fillStyle=i%3?f.c:f.c2;x.beginPath();x.arc(a,b,sz,0,7);x.fill();x.globalAlpha=al*.4;x.strokeStyle='#3a2443';x.lineWidth=Math.max(.6,sz*.16);x.beginPath();x.arc(a,b,sz*.55,.4+i,2.7+i);x.stroke()})}
   x.globalAlpha=1;V9.l=V9.l.filter(f=>f.t<3.5)};
  requestAnimationFrame(draw)}
+// ======== THE STAFF COMES ALIVE (Joe, 1 Jan 2027: "make his staff do cool effects"). The moves are ours, drawn in gfx170.js. Here: the sounds, and what a long staff can reach on the mountain ========
+window.sd170=(k,p)=>{const V=TM?.vs,me=V?.lc?.includes(p?.c),v=me?1:.35;
+ if(k==='wheel')fx100('swish',.45*v,1.25);else if(k==='eight'){fx100('swish',.4*v,1);setTimeout(()=>fx100('swish',.4*v,1.35),230)}else if(k==='whirl'){fx100('swish',.5*v,.75);fx100('whistle',.16*v,1.3)}else if(k==='slam')fx100('zap',.25*v,.7);
+ else if(k==='hit'){fx100('boom',.4*v,1.25);fx100('twinkle',.45*v);if(me&&V&&!calm)V.sh98=.16}};
+{// the charged spin works on Flower Fruit Mountain too: hold, let go, and every peach tree around you drops one
+ const t0=Q76.mount.tick,peach=(S,V,p,r)=>{for(const t of V.W.T)if(Math.hypot(t.x-p.x,t.z-p.z)<r){t.wb=.5;if(!(t.cd>0)){t.cd=14;fx100('whack',.3);const a=Math.atan2(p.x-t.x,p.z-t.z)+(R()-.5);V.pc.push({x:t.x+Math.sin(a)*1.9,z:t.z+Math.cos(a)*1.9,y:t.y+3.4,gy:1,t:0,once:1})}}};let h=0;
+ Q76.mount.tick=function(S,V,dt){t0.call(this,S,V,dt);if(V.ph!=='go')return;
+  (V.lc||[]).slice(0,2).forEach((c,j)=>{const p=V.f.find(q=>q.c===c),I=IN4[j];if(!p)return;if(p.rd150||p.fl150||p.dn>0){p.cg8=p.sn8=0;p.w8=0;return}
+   if(p.sn8>0){p.sn8-=dt;p.a8=(p.a8||0)+dt*19;p.yaw=-p.a8;if((p.h8-=dt)<0){p.h8=.14;peach(S,V,p,p.r8)}return}
+   if(I.ch){p.w8=(p.w8||0)+dt;if(p.w8>.22){const o=p.cg8||0;p.cg8=Math.min(1,o+dt/.75);if((o*6|0)<(p.cg8*6|0))note(330*Math.pow(2,(p.cg8*6|0)/6),.09,.045,'triangle');if(o<1&&p.cg8>=1){fx100('ready',.5);p.sq=.4}}}
+   else{if(p.cg8>.3){p.sn8=.55+p.cg8*.5;p.p8=p.cg8;p.r8=3+p.cg8*3;p.h8=0;p.a8=-(p.yaw||0);fx100('swish',.7,.7);fx100('zap',.4,1.3);if(!PF.sp8){PF.sp8=1;keep()}}p.cg8=0;p.w8=0}});
+  if(!PF.sp8&&(h+=dt)>26){h=-90;tell101('xAgst','Hold the round button, let go: super spin!');if(!mute)say87('Hold the round button, then let go. Super spin!')}}}
 }
 </script></body></html>

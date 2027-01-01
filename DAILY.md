@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Golden Staff comes alive**
+- Done (Joe: cool effects for the Monkey King's staff): four moves of our own with trails of glowing yarn: a wheel, a figure eight, a whirl overhead, and a giant staff that comes down in stars. Each tap is the next move. Hold and let go: a huge spin with three little copies, now on Flower Fruit Mountain too. The Monkey King does them on the mountain and in his ring scenes, where his staff sweeps the whole field.
+- Looks only. Protects which is more and comparing fractions on the mountain (checked: a wrong pick is still explained, the right one still opens the way).
+- Not built: these moves in his own fight in the Boss Fights cave. Checked in a computer test. Not tested on a real phone or with a friend by code, and the sounds were not heard.
+
 **Jan 1, 2027, holiday fireworks**
 - Done: woolly fireworks go up now and then over every game on New Year (from 6 pm the evening before), Lunar New Year (the same, dates checked to 2060) and July 4, every year, in the phone's own time. Behind the puzzle cards and buttons, so nothing that teaches is covered. Looks only.
 - To look on another day: ?fireworks=ny, ?fireworks=lunar or ?fireworks=july after the address. Checked on 15 pretend dates and in three games, in a computer test. Not on a real phone, and the soft pops were not heard.
