@@ -1,5 +1,12 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Great Aquarium takes two**
+- Done: in the Great Aquarium (the Adventure, fourth level) the first stairs rise when two pump the bubbles, the stairs to the ship rise when two ring the bell, and the locket takes two to lift. Same story, same order.
+- New in the fishing and the crabbing: a bucket in the middle shows how many. Each plushie fills its own bucket to the same amount and steps back to the yellow mat. Skills: the same amount (little, new); times tables, every pull brings a few at once (big, comes back). A miss says what you have and what is needed, then the same one again.
+- Fixed in the story levels: the hint "Tap to use your Star Bow!" stayed on the screen and hid the others.
+- Checked in a computer test: the whole level alone at both levels, the new parts with one friend by code. Not on a real phone, not with three or four players, and the voice was not heard.
+- Still owed: big buildings to walk around inside (on hold).
+
 **Jan 1, 2027, Dress-Up (Joe: dresses, hair bows, hats and overalls)**
 - Done: a new room, Dress-Up, on Iapetus. Five dresses (two are tutus), five hair bows, five hats, five overalls, all knitted, all free, all open to everybody from the start. A girl mat and a boy mat only change what comes down first.
 - Two plushies: one holds the rope, the other picks. A friend with a code walks, picks and holds with their own controls. Alone, the helper holds.
