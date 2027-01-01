@@ -28,7 +28,7 @@ Rat: underground, cleverness. Ox (Water Buffalo): mountain farms, patience. Tige
 | 4. The Monkey King as teacher, training area, Golden Staff | training area built (Boss Fights, a hidden cave, src138 and src142), he appears after three wins. Golden Staff built (src150): it grows over rivers, up cliffs and up to peaches on Flower Fruit Mountain, then it is yours to swing in the village and the forest |
 | 5. Flower Fruit Mountain, the first full kingdom and the measure for the rest | started (src150, on Sedna): the valley, one climb with six staff places, hungry little monkeys, the cave behind the waterfall. NEXT: inside the cave, a trial about humility with the Monkey King, and something to find off the path |
 | 6. The other eleven kingdoms | not built |
-| 7. Teamwork games, seasons and progress joined in | seasons started (src158): the Lantern Season counts down to Lunar New Year, Feb 6, 2027. No story told yet. The Monkey King's golden cloud (src159) drops everybody into any place of the four big lands |
+| 7. Teamwork games, seasons and progress joined in | seasons started (src158): the Lantern Season counts down to Lunar New Year, Feb 6, 2027. No story told yet. The Monkey King's golden cloud (src159, src160) flies over and drops everybody into any place of the four big lands |
 | 8. Testing, speed, accessibility, polish | not built |
 
 ## The Twelve Celestial Melodies

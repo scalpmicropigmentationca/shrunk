@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the drop, done over (Joe: too busy, make it bus, dive, glide)**
+- Done: in the four big worlds the big cloud now flies over the land by itself. The whole land shows, towns stand there as giants with the name at their feet. Jump, dive, and a small cloud of your own comes out to glide; the one button puts it away to dive again. Low over the ground it always comes out. Everything else is off the screen until you land. The picture bubbles are out (kept in src159). Protects map reading and compass directions.
+- The big cloud waits at home for another trip, it no longer follows you.
+- Checked in all four worlds alone, on a small screen, and with one friend by code who jumped, dove, glided, steered and walked on, in a computer test. Not tested on a real phone: how smooth the wide view runs there is not known. The voice was not heard.
+
 **Jan 1, 2027, the Golden Cloud: drop into any town**
 - Done: Team Work, Wander, Adventure Village and Forest Nights now start up high on a golden cloud (our own, the magic cloud of the old Monkey King novel). The nearest places show as pictures, the one below lights up and its name is said, the down arrow drops everybody in. On the ground the cloud waits beside you and comes along. Protects map reading and compass directions: the clue in Team Work works from the sky.
 - Fixed on the way: in every car, helicopter and jet the round button now shows the down arrow it always was.
