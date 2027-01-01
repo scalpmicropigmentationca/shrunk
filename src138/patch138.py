@@ -53,7 +53,7 @@ r("L=S.W=S.lv>19?say138(lvlR(S.lv-20))","L=S.W=S.hall138?wl138():S.lv>19?say138(
 r("function nxt(q){const S=TM,","function nxt(q){if(TM.W?.hall)return back138(1);const S=TM,")
 r("function chapter(n){const S=TM;","function chapter(n){const S=TM;S.hall138=0;")
 r("function go14(k){const S=TM;","function go14(k){const S=TM;S.hall138=0;if(k==='hall')return go138();")
-r("if(g.ty==='dawn')return{yw:-.12","if(g.ty==='hall')return{yw:0,pit:.6,d:36,x:0,y:g.y+1,z:g.zc+2.6,f:.8};if(g.ty==='dawn')return{yw:-.12")
+r("if(g.ty==='dawn')return{yw:-.12","if(g.ty==='hall')return{yw:0,pit:.6,d:DV.w<DV.h?45:36,x:0,y:g.y+1,z:g.zc+2.6,f:.8};if(g.ty==='dawn')return{yw:-.12")
 r("['wood','Quaoar','Forest Nights','woods'],","['wood','Quaoar','Forest Nights','woods'],['zhall','Gonggong','Zodiac Hall','hall'],")
 r('wood:{c:"#4f8a5c"','zhall:{c:"#3b3f86",s:.82,l:()=>[K75.C("#cfc6e8",0,.84,.2,.8,.9,.22),K75.C("#fff6e6",0,.98,.2,.56,.56,.08),...[-.62,0,.62].flatMap((x,i)=>zh138(["tiger","snake","rooster"][i],.62).map(g=>g.translate(x,.9+(i===1?.12:0),i===1?-.05:.45)))]},wood:{c:"#4f8a5c"')
 r("ST104={map:1","ST104={clk:2,clk2:3,map:1")

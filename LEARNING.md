@@ -31,7 +31,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Writing your name | | |
 | Count to 10, 20, 100; how many | Plushie Brawl, Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
-| More, less, same; shapes; sorting; patterns | | |
+| Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
+| More, less, same; shapes; sorting | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
 | Reading a clock: o'clock | Zodiac Hall | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
@@ -73,6 +74,6 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Old skills come back | built inside ABC Garden (letters, rhymes, blending). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
 | Reading out loud | built: `say87('...')`. The voice only speaks in the learning games listed in `voiceOn` (add a new game's name there) and once sound is on. Single letter sounds: `snd111('s_m')` |
 | Grown-ups page behind settings | built: the gear on the planet screen, Grown-ups |
-| Certificates | built: one for each of the 29 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
+| Certificates | built: one for each of the 30 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
 
 For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). Add its certificate to `CT133` in src133 (key, then 0 for little or 1 for big): say only what the game really shows. `due104('skill')` says when an old one should come back.

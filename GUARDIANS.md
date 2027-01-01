@@ -31,4 +31,4 @@ Rat: underground, cleverness. Ox (Water Buffalo): mountain farms, patience. Tige
 | 8. Testing, speed, accessibility, polish | not built |
 
 ## The Twelve Celestial Melodies
-A magic string instrument, our own, after the guzheng and the đàn bầu. Five notes. Each guardian teaches one melody and each melody does something in the world. Status in src139/README.md.
+A magic string instrument, our own, after the guzheng and the đàn bầu. Five notes. Each guardian teaches one melody and each melody does something in the world. Built: the instrument, twelve melodies with an effect each, listen and repeat, free play, song list, saving, the singing stones. Not built: playing together as two, puzzles in the kingdoms. See src139/README.md.

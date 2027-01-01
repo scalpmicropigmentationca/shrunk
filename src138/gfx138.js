@@ -34,7 +34,7 @@ zbx138=l=>{let a=[1e9,1e9,1e9],b=[-1e9,-1e9,-1e9];for(let g of l){g.computeBound
 zh138=(a,h=4,cy)=>{let l=ZM138[a](),[p,q]=zbx138(l),s=h/(q[1]-p[1]);for(let g of l){g.scale(s,s,s);g.translate(0,-p[1]*s+(cy==null?0:cy-h/2),0)}return l},
 // who stands in for this boss today? Same size on the floor as the one before
 zk138=k=>{let o=zo138(k),a=o&&window.Z138?.(o);if(!a)return k;let n="zd"+a+"_"+o;Hn[n]||=()=>{let[p,q]=zbx138(Hn[o]()),h=q[1]-p[1],w=q[0]-p[0],l=ZM138[a](),[c,e]=zbx138(l),s=(h/(e[1]-c[1])+Math.min(w,h*1.5)/(e[0]-c[0]))/2;for(let g of l){g.scale(s,s,s);g.translate(0,p[1]-c[1]*s,0)}return l};return n},
-za138=()=>window.Z138?.("general")||"snake",
+za138=()=>window.Z138?.("king")||"snake",
 // the friend in the yarn basket, drawn by the story course
 // a wooden fortune sign: a board on a post, a scroll and a gold star
 sg138=()=>[R("#a8714a",0,.9,0,.12,.15,1.8),T("#c98f55",0,2,0,1.9,1.15,.2,[0,0,0],.08),T("#fff1d0",0,2,0,1.55,.82,.28,[0,0,0],.05),...[-1,1].flatMap(q=>[at("#ffc93a",0,2.1,q*.17,.27),T("#c9a27a",0,1.74,q*.15,.9,.07,.03,[0,0,0],.01)]),...[-1,1].map(q=>d("#ff7fb0",q*.93,2.58,0,.15)),d("#8fd66a",.3,.12,.2,.26,.14,.2),d("#8fd66a",-.28,.1,.1,.24,.12,.2)],
