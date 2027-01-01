@@ -1,0 +1,2 @@
+// the friends you found, walking along
+var pl145=(e,t,m)=>{(e.pl145||[]).forEach((q,j)=>{if(q.hide||q.x<-800)return;let k="zq"+q.a,r=q.mv145>.9;Hn[k]||=()=>zh138(q.a,1.7);let v=m("pl"+j,k,q.x,q.y+(r?Math.abs(Math.sin(t*9+j))*.28:Math.abs(Math.sin(t*2+j))*.05)+Math.sin(Math.min(1,(q.jm||0)*2)*P)*.8,q.z,1,q.yaw);v.castShadow=!1;if(r)v.rotation.z=Math.sin(t*9+j)*.08;if(q.p>=0&&q.bx!==void 0){let u=q.p;m("ply"+j,"zyb138",q.x+(q.bx-q.x)*u,q.y+1.4+u*1.2+Math.sin(u*P)*2.4,q.z+(q.bz-q.z)*u,.8,t*9)}})};

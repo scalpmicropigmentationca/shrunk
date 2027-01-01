@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, nobody walks alone, your own camera**
+- Done (Joe: the other players should be near and help by themselves, swap by tapping, friends we find come along in every level): src145. Done (Joe: swipe up and down for the angle, pinch to zoom): story levels, the cave, the big lands.
+- Fixed: the ox boss was tiny, the weapon menu did not open in Sky Trail. No lesson changed.
+- Next, all asked for by Joe today: Sky Trail on real ground instead of platforms; one trail of buttons and one arrow in Team Work; gold rings in Night Shift; different scenes in Snip & Bridge; livelier music and sounds; fortune cookies. Tested on a simulated phone, not a real one.
+
 **Jan 1, 2027, Flower Fruit Mountain and the Golden Staff**
 - Done: a new planet, Sedna. A walk up the Monkey King's mountain with a staff that grows: over two rivers, up two cliffs, up to two peaches for the hungry little monkeys. Skills: which is more (little), which fraction is more (big). The staff is yours after the first climb. All planets opened without errors before and after.
 - Next: little path, clapping the beats in a word. Then GUARDIANS.md, the line marked NEXT. Tested on a simulated phone and with two players on one phone, not a real phone, not with two phones, and the voice was not heard.
