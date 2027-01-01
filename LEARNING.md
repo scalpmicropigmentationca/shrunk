@@ -25,7 +25,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Letter names, big and small | ABC Garden | built, letters come back after 1, 3, 7, 14, 30 days |
 | Letter sounds; first sound of a word | ABC Garden | started, comes after both rounds of letters |
 | Rhymes: hear which words end the same | ABC Garden, the Rhyme Patch | built, 3 steps |
-| Clap the beats (syllables) in a word | | next |
+| Clap the beats (syllables) in a word | The Sports Aisle | built, 2 steps (1 to 3 beats with a drum and dots; then 2 to 4 without): jump once for every beat, then throw through the word with that many |
 | Blend three-letter words | ABC Garden, the Sound Zipper | built, 3 steps: pull a zipper past three letters, each says its sound, then run to the word they make |
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
 | Writing your name | | |
@@ -58,7 +58,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Fractions: compare | Flower Fruit Mountain | built, 3 steps (same bottom number; same top number; one under and one over a half): stand on the longer staff, only that one reaches |
 | Reading a number line (oven dial, by 25s) | Plushie Kitchen | built |
 | Add and subtract big numbers, up to 1,000,000 | The RC Racetrack | built, 3 steps (within 1,000; 10,000; 1,000,000): drive through the gate with the answer |
-| Multiply bigger numbers | | |
+| Multiply bigger numbers | The Sports Aisle | built, 3 steps (teens; to 49; hundreds and tens, always by one digit): one plushie jumps the tens, the other the ones, then throw through the answer |
 | Fractions: add with the same bottom number | The Costume Wall | built, 3 steps (fourths and sixths; eighths; tenths and twelfths, and making 1 whole): two ribbons, one from each plushie, make the length it needs |
 | Angles in degrees | Sky Mail | built |
 | Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |

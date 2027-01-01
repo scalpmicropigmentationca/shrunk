@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Sports Aisle takes two**
+- Done: in the Sports Aisle (the Adventure, sixth level) the stones come up when two pump, the giant ball rolls only when two kick it, the dunk takes two trampolines, and the football flies when two stand on the same color. Same story, same order, Big Mascot Mel stays.
+- Skills: the beats in a word (little, new), multiplying bigger numbers in two parts (big, new). A miss says why, and the same one comes again. No timer.
+- Checked in a computer test: the whole level alone at both levels, on a small screen too, and the new parts with one friend by code. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, small cars and party boats (Joe)**
 - Done: the three sports cars, the helicopter and the jet are small and chubby now, with big wheels, everywhere they are used.
 - New: party boats on the lakes of the four big lands, with LED lights under the water line and along the roof. Everybody hops on and steers.
