@@ -1,0 +1,34 @@
+# The Legend of the Twelve Guardians: build order and log
+
+The owner's brief of Jan 1, 2027, in our own short words. LEARNING.md still comes first: its locked rules win over anything here.
+
+## What it is
+An adventure inside this game, not a new one. Our own telling of the old novel Journey to the West (public domain) with the twelve zodiac animals. The Monkey King is the teacher. Something upsets the twelve guardians on Lunar New Year; the player travels through twelve kingdoms and sets things right, often by understanding, not by fighting.
+Companions, from the novel: Sun Wukong, Tang Sanzang, Zhu Bajie, Sha Wujing, the White Dragon Horse, the Jade Emperor. The pilgrimage and its 81 troubles run through all twelve kingdoms.
+Feeling to aim for: the warmth, mischief and friendship of the 1986 Chinese television series the family grew up with.
+
+## Rules
+- Never copy the series: no costumes, faces, songs, lines or scenes from it. The same for other Monkey King games and for Zelda.
+- Keep every game, level, control and save that works. Archive, never delete.
+- Chinese and Vietnamese traditions are shown as themselves, each by its own name. The Vietnamese zodiac has the Cat and the Water Buffalo.
+- No gambling, no pay to win. Not every foe is bad.
+- Nobody climbs on or fights near sacred statues. Other faiths' calm places get the same care.
+- One finished piece at a time, tested before the next. Say plainly what is not built.
+
+## Kingdoms
+Rat: underground, cleverness. Ox (Water Buffalo): mountain farms, patience. Tiger: bamboo, calming anger. Rabbit (Cat): moon forest, kindness. Dragon: sky palace, leading. Snake: hidden temple, seeing through tricks. Horse: grasslands, freedom. Goat: sacred mountain, sharing. Monkey: Flower Fruit Mountain, humility. Rooster: rising sun, honesty. Dog: fortress, loyalty. Pig: abundance, gratitude.
+
+## Phases
+| Phase | Status |
+|---|---|
+| 1. Look over the game, finish open work | started: zodiac bosses, friends, fortunes (src138) |
+| 2. Shared camera, movement, lock-on, saves, quests | the adventure engine of src101 has follow camera, lock-on, roll, climb, swim, quests and one profile. Missing: strafing while locked on, cutscene camera for story, controller check |
+| 3. Lunar New Year village (Chinese New Year and Tết) and opening scene | not built. Done so far: the Quiet Garden, koi, guardian lions in Adventure Village; lanterns in the Zodiac Hall around the new year |
+| 4. The Monkey King as teacher, training area, Golden Staff | training area built (Zodiac Hall, src138), he appears after three wins. Golden Staff not built |
+| 5. Flower Fruit Mountain, the first full kingdom and the measure for the rest | not built. NEXT, together with the Golden Staff |
+| 6. The other eleven kingdoms | not built |
+| 7. Teamwork games, seasons and progress joined in | not built |
+| 8. Testing, speed, accessibility, polish | not built |
+
+## The Twelve Celestial Melodies
+A magic string instrument, our own, after the guzheng and the đàn bầu. Five notes. Each guardian teaches one melody and each melody does something in the world. Status in src139/README.md.

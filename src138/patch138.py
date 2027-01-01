@@ -1,0 +1,65 @@
+# The zodiac bosses and the friends you find. usage: patch138.py in.html out.html (after patch137)
+import sys,os,re
+H=os.path.dirname(os.path.abspath(__file__));s=open(sys.argv[1]).read()
+if 'ZM138=' in s:sys.exit('already in')
+def r(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a[:130]);s=s.replace(a,b)
+# ---- drawing
+r("var Gd=(e,t,n,i,s)=>{",open(H+'/gfx138.js').read()+"var Gd=(e,t,n,i,s)=>{{let z=zk138(t);if(z!==t)return z}")
+r("A=[[],[]],C=[];for(let[g,x,y,b]of q)","A=[[],[]],C=[];if(l.some(g=>g.z138!==void 0))for(let g of l)(g.z138===void 0?C:A[g.z138]).push(g);else for(let[g,x,y,b]of q)")
+r('"m8general",()=>I(Hn.general())','"m8"+zk138("general"),()=>I(Hn[zk138("general")]())')
+r('h=i("fan"+l,"m8"+l,()=>I(Hn[l]()))','Z=zk138(l),h=i("fan"+l,"m8"+Z,()=>I(Hn[Z]()))')
+r('y=n("ph"+a,"m8"+a,()=>I(Hn[a]()))','Z=zk138(a),y=n("ph"+a,"m8"+Z,()=>I(Hn[Z]()))')
+r('rt=i("sb"+Q,"m8"+K.boss,()=>I(Hn[K.boss]()))','Z=zk138(K.boss),rt=i("sb"+Q,"m8"+Z,()=>I(Hn[Z]()))')
+r('m=(p,g,M,b,x,_=1,w=0)=>{let v=i("8"+p+g','m=(p,g,M,b,x,_=1,w=0)=>{g=zk138(g);let v=i("8"+p+g')
+r('Kb=e=>Vn("bp"+e,','Kb=e=>(e=zk138(e),Vn("bp"+e,')
+i=s.index('Kb=e=>(e=zk138(e)');j=s.index(',[.46,.56])',i);assert j-i<600;s=s[:j]+',[.46,.56]))'+s[j+len(',[.46,.56])'):]
+r('prep:e=>{if(Hn[e]','prep:e=>{e=zk138(e);if(Hn[e]')
+r("(a.bsl||[]).forEach((p,g)=>Wb(e,t,n,i,f,r,m,p,g))","(a.bsl||[]).forEach((p,g)=>Wb(e,t,n,i,f,r,m,p,g)),fr138(e,t,m)")
+# the other games: the night boss, the forest grump, the blimp, the sky boss, and the one who took the light
+r('()=>K75.I(moth101(1)));m.position','()=>K75.I(zh138(za138(),2)));m.position');r('i("king","mk"+','i("king","mk"+za138()+')
+r('put("grm","gm110",','put("grm",(k=>(K75.Nt[k]||=()=>I(zh138(window.Z138?.("die8")||"snake",4.1)),k))("gz"+(window.Z138?.("die8")||"snake")),')
+r('MB=pl("mbl99",2,mbl99)','MB=pl("mbl99"+za138(),2,zbl138)')
+r('mbl99=()=>K75.I([','zbl138=()=>K75.I([...zh138(za138(),4.6,.1),bk98(DK,0,-2.3,0,2.6,.5,2.2),bk98("#ff8a1f",0,-2.05,0,2.7,.14,2.3),...[-1,1].flatMap(q=>[bar98(IR,q*1.15,-2.2,1.1,.26,1.3),K75.N(GD,q*1.15,-2.15,1.7,.26,.08),K75.C(IR,q*1.9,-1.2,-.2,.5,.5,1).rotateX(0),...msl98(q*1.9,-.5,-.2,"#ff8a1f",1)])]),\n mbl99=()=>K75.I([')
+r('x9uboss:()=>{let g=mbl99();','x9uboss:()=>{let g=K75.I(zh138("snake",4.6,.1));')
+r('let g=l("e"+p,"fo"+y.k,c0[y.k]);','let Z=y.k==="boss"?za138():"",g=l("e"+p,"fo"+y.k+Z,Z?()=>I(zh138(Z,3.4,.2)):c0[y.k]);')
+r('let h=i("boss","foboss",c0.boss);','let Z=za138(),h=i("boss","foboss"+Z,()=>I(zh138(Z,3.4,.2)));')
+r('let g=m.boss?"ast":"bot"+i','let g=m.boss?"ast"+za138():"bot"+i');r('m.boss?ast137():bot137(','m.boss?zh138(za138(),3.6):bot137(')
+r(' if(!m)return;let BM=pool76(o,"bm7"',' if(!m&&!V.ri)(V.sg138||[]).forEach((g,j)=>{X.item("sg8"+j,"sg138",()=>K75.I(sg138()),g.P,0,1.3).visible=!0});\n if(!m)return;let BM=pool76(o,"bm7"')
+# ---- the Quiet Garden by the village pond, and koi in the water
+r("  let gc=W.st.find(q=>q.k===\"gift\");","  gar138(n,H);\n  let gc=W.st.find(q=>q.k===\"gift\");")
+r("PD1])q.count=0;GR.castShadow=FW.castShadow=PD1.castShadow=!1;","PD1])q.count=0;GR.castShadow=FW.castShadow=PD1.castShadow=!1;\n if(V.kd===\"ville\")for(let j=0;j<7;j++){let I=pool76(o,\"koi\"+j%3,4,()=>K75.I(koi138(...[[\"#fff6f0\",\"#ff7a3d\"],[\"#ffb02e\",\"#fff6f0\"],[\"#ff6a4a\",\"#3a3050\"]][j%3])));if(j<3)I.count=0;let d0=j%2?1:-1,a=t*(.24+j*.03)*d0+j*.9,r=1.4+j*.52;put76(I,W.po[0]+Math.cos(a)*r,W.wy+.1+Math.sin(t*1.7+j)*.05,W.po[1]+Math.sin(a)*r,1,\"#ffffff\",d0>0?-a:P-a)}")
+r(" for(const s of so)s[3]+=.8;\n return{H,wy:-.5,R:462,T,"," // room for the Quiet Garden: no trees in it, and the statues are never climbed\n {const[gx,gz]=[30.4,-24.2];for(let i=T.length;i--;)if(Math.hypot(T[i].x-gx,T[i].z-gz)<9){const k=so.findIndex(s=>s[0]===T[i].x&&s[1]===T[i].z);if(k>=0)so.splice(k,1);T.splice(i,1)}const a=Math.atan2(-gx,-gz),c=Math.cos(a),n=Math.sin(a);for(const[u,v,r]of[[0,-1.2,3],[-5.4,.6,2.1],[4.6,4.4,1.2],[-4.6,5,1.2],[3.3,-.2,.3],[-3.3,-.2,.3],[0,2.4,.6]])so.push([gx+u*c+v*n,gz-u*n+v*c,r,30])}\n for(const s of so)s[3]+=.8;\n return{H,wy:-.5,R:462,T,")
+# ---- the game
+assert s.endswith('}\n</script></body></html>\n') or s.endswith('}\n</script></body></html>');i=s.rindex('}\n</script></body></html>');s=s[:i]+open(H+'/game138.js').read()+open(H+'/luck138.js').read()+open(H+'/hall138.js').read()+s[i:]
+r("function worldStart(){S_LV();const S=TM,","function worldStart(){S_LV();const S=TM;S.z138=null;who138.k=0;S.z138=who138();const ")
+r("L=S.W=S.lv>19?lvlR(S.lv-20)","L=S.W=S.lv>19?say138(lvlR(S.lv-20))")
+# an ordinary boss in the workshop too: no space suit to take apart any more
+r("w:'spring',as:1,","w:'return',")
+r("b.prepend(pic('bp'+k,()=>GFX.bossPic(k)))};pics['bp'+k]?","b.prepend(pic(z,()=>GFX.bossPic(k)))},z='bp'+k+Z138(k);pics[z]?")
+r("say85(k?'My other arm! Come back!':'Hey! My arm fell off!')","say85(Z138(F.g.k)==='snake'?k?'My tail! Come back!':'Hey! My crown fell off!':k?'My other paw! Come back!':'Hey! My paw fell off!')")
+r("a:[[0,'A wind-up robot!'],[1,'He ran out! Wind his key!']],z:'I can dance again! Thank you!'","a:[[0,'Look! Somebody is asleep!'],[1,'Wake up! Tickle!']],z:'Good morning! Thank you!'")
+r("a:[[1,'The rolling die!'],[0,'Foam blasters! Tickle him!']]","a:[[1,'Look! A big friend!'],[0,'Foam blasters! Tickle time!']]")
+for a,b in[("'. The Moth King is coming!'","'. '+nm138(Z138('king'))+' is coming!'"),("'The Moth King flew home!'","nm138(Z138('king'))+' went home to bed!'"),("'The Moth King!'","nm138(Z138('king'))+'!'"),("'The Moth King got sleepy.'","nm138(Z138('king'))+' got sleepy.'"),("'Old Grumble ran from the light!'","nm138(Z138('die8'))+' ran from the light!'"),("'Beat the Moth King','xAkin'","'Beat the night boss','xAcup'")]:r(a,b)
+r("'Captain Snag! He took all the light!','Everybody together! Now!','Captain Snag is all unraveled!'","'Who took all the light?','Everybody together! Now!','We got the light back!'")
+# ---- the Zodiac Hall
+r("return!!(D?.team&&S&&S.ph==='play'&&S.loc!==2&&","return!!(D?.team&&S&&S.ph==='play'&&!S.W?.hall&&S.loc!==2&&")
+r("const bx=w/2-105,W=210","const bx=S.W?.hall?-9999:w/2-105,W=210")
+r("if(S.t>3.2&&S.t<8)say('Everybody to the yarn door!',74)","if(S.W?.hall);else if(S.t>3.2&&S.t<8)say('Everybody to the yarn door!',74)")
+r("function lay72(){const S=TM,W=S.W,K=[],k=(x,z,a=1.9,b=a)=>K.push([x,z,a,b]);S.bt=[];S.bk=[];S.cr=[];S.sg=[];S.eg=[];S.stl=[];S.ty=[];S.l52=W;S.tw52=null;","function lay72(){const S=TM,W=S.W,K=[],k=(x,z,a=1.9,b=a)=>K.push([x,z,a,b]);S.bt=[];S.bk=[];S.cr=[];S.sg=[];S.eg=[];S.stl=[];S.ty=[];S.l52=W;S.tw52=null;if(W.hall)return;")
+r("if(g.ty==='night')hudN(x,w,h,g);","if(g.ty==='night')hudN(x,w,h,g);if(g.ty==='hall')hud138(x,w,h);")
+r("L=S.W=S.lv>19?say138(lvlR(S.lv-20))","L=S.W=S.hall138?wl138():S.lv>19?say138(lvlR(S.lv-20))")
+r("function nxt(q){const S=TM,","function nxt(q){if(TM.W?.hall)return back138(1);const S=TM,")
+r("function chapter(n){const S=TM;","function chapter(n){const S=TM;S.hall138=0;")
+r("function go14(k){const S=TM;","function go14(k){const S=TM;S.hall138=0;if(k==='hall')return go138();")
+r("if(g.ty==='dawn')return{yw:-.12","if(g.ty==='hall')return{yw:0,pit:.6,d:36,x:0,y:g.y+1,z:g.zc+2.6,f:.8};if(g.ty==='dawn')return{yw:-.12")
+r("['wood','Quaoar','Forest Nights','woods'],","['wood','Quaoar','Forest Nights','woods'],['zhall','Gonggong','Zodiac Hall','hall'],")
+r('wood:{c:"#4f8a5c"','zhall:{c:"#3b3f86",s:.82,l:()=>[K75.C("#cfc6e8",0,.84,.2,.8,.9,.22),K75.C("#fff6e6",0,.98,.2,.56,.56,.08),...[-.62,0,.62].flatMap((x,i)=>zh138(["tiger","snake","rooster"][i],.62).map(g=>g.translate(x,.9+(i===1?.12:0),i===1?-.05:.45)))]},wood:{c:"#4f8a5c"')
+r("ST104={map:1","ST104={clk:2,clk2:3,map:1")
+r("PT104=[","PT104=[\n {k:'clk',t:0,n:'Reading the clock: o\u2019clock',g:'hall',w:'The Zodiac Hall, on Gonggong',h:'At dinner time, look at a clock with hands together. Ask: where is the short hand?'},\n {k:'clk2',t:1,n:'Clock: hours later, hours ago, and the long hand',g:'hall',w:'The Zodiac Hall, on Gonggong',h:'Plan the day together: It is 3 o\u2019clock. Practice is in 2 hours. What time is that?'},")
+r("map0:['Following a Map',","clk0:['Reading the Clock','can read the hour on a clock with hands'],clk1:['Clock Problems','can work out hours later and hours ago on a clock, and read the long hand in steps of 5 minutes'],map0:['Following a Map',")
+# the ride after the aquarium boss was the old boss itself: a paper boat now
+r('crab:()=>Hn.dungie()','crab:()=>Hn.paper()');r('Ding! Go, Dungie!','Ding ding! Go!')
+r('if(TM?.st===4){tick52(dt);','if(TM?.st===4){friend138(dt);tick52(dt);')
+open(sys.argv[2],'w').write(s)

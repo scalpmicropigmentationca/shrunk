@@ -1,5 +1,9 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the zodiac bosses, friends, fortunes and the Zodiac Hall**
+- Done: all old bosses are out (Joe: his son doesn't like them), archived in the code. Twelve zodiac animals in their place, matched to who you play. A zodiac friend hides in each Sky Trail level and helps in the fight. Fortunes: small tags, signs to walk up to, lines from bosses and friends, all from the real calendar. Every lunar year the order changes. The Zodiac Hall on Gonggong: see all twelve, practice with any. Skill: telling time. Koi, guardian lions and the Quiet Garden in Adventure Village.
+- Next: GUARDIANS.md. Not tested on a real phone or with two phones, and the voice was not heard in the test.
+
 **Jan 1, 2027, the big land, the map, rides and movie rings**
 - Done (Joe: 100 times bigger, and a map like the big exploring games have): Team Work, Wander, Adventure Village and Forest Nights have 100 times the land, twelve lands and 49 to 123 places to find each. A round map in the corner with the compass on its rim, a big map on a tap, and flying to any place you found.
 - Done (Joe: just stand in the ring and it does the task, like a movie, with explosions): a gold ring at every place plays a scene by itself. In Team Work it takes the place of the five jobs for two, which are archived. Captain Snag at the square is the finale.

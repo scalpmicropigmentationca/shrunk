@@ -34,6 +34,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | More, less, same; shapes; sorting; patterns | | |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
 | Directions: north, south, east, west | Team Work | built: walk where the clue says, with a compass |
+| Reading a clock: o'clock | Zodiac Hall | built, 2 steps: hear the hour and find it, then read it from the hands. The answer is the animal you walk to |
 | Following a map to a place | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: walk your own dot to the X |
 | Counting out dollars | Corner Market (in Driving) | built |
 | Days, weather, feelings, taking turns | | |
@@ -44,7 +45,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Typing with all fingers | Type Hop | built |
 | Times tables to 10x10 | Plushie Brawl | built, 3 steps (2, 5, 10; 3, 4; 6 to 9): charge up the table to the bot's number |
 | Dividing | Rocket-Bike Rush (after the Plushie Brawl arena) | built: share the tank into equal packs, ride over the right one |
-| Clock and time word problems | | |
+| Clock and time word problems | Zodiac Hall | built, 3 steps: hours later, hours ago, minutes on the long hand by 5s. Time to the minute is not built |
 | Measure in centimeters, half and quarter inches | Snip & Bridge | built |
 | Area and perimeter | Forest Nights (the garden) | built: fence pieces go around, seeds fill the inside |
 | Skip counting, by 2 to 9 | Forest Nights (the cave) | built: step on the stones in order |
@@ -72,6 +73,6 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Old skills come back | built inside ABC Garden (letters, rhymes, blending). Measuring and angles are marked "good to play again today" on the grown-ups page, the games do not bring them up by themselves yet |
 | Reading out loud | built: `say87('...')`. The voice only speaks in the learning games listed in `voiceOn` (add a new game's name there) and once sound is on. Single letter sounds: `snd111('s_m')` |
 | Grown-ups page behind settings | built: the gear on the planet screen, Grown-ups |
-| Certificates | built: one for each of the 27 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
+| Certificates | built: one for each of the 29 lines on the grown-ups page, earned when the notebook says "Knows it", kept for good. A certificate of completion, never school credit or a diploma |
 
 For the next builder: call `mark104('skill', rightOnFirstTry)` once for every try, give the skill a number of steps in `ST104`, and add a line to `PT104` so it shows on the grown-ups page (`nx:1` means still being made). Add its certificate to `CT133` in src133 (key, then 0 for little or 1 for big): say only what the game really shows. `due104('skill')` says when an old one should come back.
