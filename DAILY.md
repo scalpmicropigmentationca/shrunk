@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the collection, and presents**
+- Done: 24 little knitted friends of our own, in two sets. Presents appear now and then in the four big worlds; walk up and one hops out. Alone one is enough; with a friend near, two pull the ribbon and both get it. Christmas Friends come every December. Four kinds: common, uncommon, rare, super rare.
+- Rare means seen less often. Nothing is for sale, no present holds one you already have, so a set is done after 12 presents. At most 5 new ones a day. Each plushie has its own book (planet screen, beside the lantern). To look at Christmas early: ?presents=xmas.
+- Short lines to read in the book protect reading. Checked in all four worlds, with a friend by code, on a small screen, and 4,000 pretend sets, in a computer test. Not on a real phone. Saved on this device only: no account yet.
+
 **Jan 1, 2027, the Golden Staff comes alive**
 - Done (Joe: cool effects for the Monkey King's staff): four moves of our own with trails of glowing yarn: a wheel, a figure eight, a whirl overhead, and a giant staff that comes down in stars. Each tap is the next move. Hold and let go: a huge spin with three little copies, now on Flower Fruit Mountain too. The Monkey King does them on the mountain and in his ring scenes, where his staff sweeps the whole field.
 - Looks only. Protects which is more and comparing fractions on the mountain (checked: a wrong pick is still explained, the right one still opens the way).
