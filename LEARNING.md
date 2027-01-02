@@ -35,6 +35,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Patterns: hear or see it, then repeat it | The singing stone (Team Work, Wander, Adventure Village, Forest Nights) | built, grows from 3 to 7 notes |
 | Which is more, which is less, up to 10 | Flower Fruit Mountain | built, 2 steps (to 5, to 10): stand on the staff with more pieces, only that one reaches |
 | Shapes and their corners | The Costume Wall | built, 2 steps (circle, triangle, square by picture; then 3 to 6 corners by number): two plushies each bring a patch of the missing shape |
+| Sorting by color | Digging spots in the four big lands | built: bring the basket of buttons to the bowl of the same color |
 | Sorting by pattern, then by pattern and kind | Dress-Up | built, 2 steps: find the clothes that fit the picture card, put them on |
 | The same amount | The Great Aquarium | built, 2 steps: fill your bucket to match the middle one (3 to 5 as pictures; then up to 8 from a number) |
 | Add and take away within 5, then 10 | Rocket-Bike Rush (after the Plushie Brawl arena) | adding built: ride over the two packs that fill the tank. Taking away within 10 built in Forest Nights (the garden): how many more? |
@@ -74,7 +75,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Word parts | Plush Mountain | built, 3 steps (un, re, pre; ful, less, er; mis, dis, ness): hug the part that makes the meaning, from both sides |
 | Spelling | The Christmas Display | built, 3 steps (short words; silent and double letters; tricky ones), with a clue: hang the missing letters |
 | Sentences, paragraphs | | |
-| Maps: compass directions and distance | Team Work | built |
+| Maps: compass directions and distance | Team Work, digging spots in the four big lands | built. At the digging spots: walk the map, such as 3 steps north and 2 steps east |
 | Maps: reading a grid (D3) | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: tap the square, a wrong square says how to get to the right one |
 | California history and maps | The Golden Gate | built, 3 steps (big moments with years; without years; places from north to south with a map): light the lamp that comes next |
 | Energy, waves, animals, plants, landforms | | |

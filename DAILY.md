@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Dig & Discover**
+- Done: digging spots beside nearly every town of Team Work, Wander, Adventure Village and Forest Nights, and one near home. Two dig together: one has the yarn shovel, the other the basket and the lantern. Soft sand, packed yarn, then a last layer that needs three squeezes together. Twelve new treasures (buttons, shells, tiny plush friends, golden stars) with their own page in the collection book. Free, no clock, nothing to lose.
+- Skills: sorting by color (little, new: bring the basket to the bowl of the same color), map steps north, south, east and west (big, new: walk to the next spot). A wrong bowl or turn is explained kindly. Counting out loud and following paw prints, heard but not tracked. No teaching was taken away: the compass clue and the treasure map only wait while somebody digs.
+- Checked in a computer test: a whole dig alone in all four lands, little and big, also on a small screen and with the other job; with one friend by code, also when the friend puts the phone down. Not on a real phone, not with three or four players, and the voice and the sounds were not heard.
+
 **Jan 1, 2027, the ending, polished**
 - Done: the last place, the Checkout, can be finished alone again. The partner walked behind you and never took his own spot: now he holds the button, boosts you up, rings the far bell and holds on to the star with you. Opening the game right there works again. In the photo the star is between the two who share it. Nothing new, same story.
 - Skills: none, this is a fix. No teaching was taken away.
