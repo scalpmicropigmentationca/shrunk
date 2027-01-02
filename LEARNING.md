@@ -45,7 +45,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Days of the week | The Bike Aisle | built, 2 steps (what comes next; then tomorrow and yesterday): stand the bike before the right gate |
 | Feelings | Plush Mountain | built, 2 steps (find the face for the word; then who would say this): hug the right plush friend from both sides |
 | Weather | The Costume Aisle | built, 2 steps (the weather is shown; then only a clue): dress the model for it |
-| Taking turns | | |
+| Taking turns | The Golden Gate | built, 2 steps (the sign says whose turn; then two turns each, from memory): light the lamps of the bridge |
 
 ## Path: big
 | Skill | Game | Status |
@@ -75,7 +75,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Sentences, paragraphs | | |
 | Maps: compass directions and distance | Team Work | built |
 | Maps: reading a grid (D3) | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: tap the square, a wrong square says how to get to the right one |
-| California history and maps | | |
+| California history and maps | The Golden Gate | built, 3 steps (big moments with years; without years; places from north to south with a map): light the lamp that comes next |
 | Energy, waves, animals, plants, landforms | | |
 
 ## Shared parts

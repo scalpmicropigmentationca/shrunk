@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Bay Bridges take two**
+- Done: in the Golden Gate (the Adventure, eleventh level) two of you light the bridge: one holds the light, one stands on the blue mat and says go, then you trade, and the fog rolls back. Later the same with paper lanterns, backwards. Two ring for the cable car and for the ladder; cable car, dragon and paper boat steer when both lean. Same story, same order.
+- Skills: taking turns (little, new), California in order and on the map (big, new). Counting on and big numbers come back on the paper boat. A miss says why, the same row comes again. No timer.
+- Checked in a computer test: lamps, cable car, dragon and boat alone, the lamps on a small screen and with one friend by code, also when the friend falls asleep. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, the Christmas Display takes two**
 - Done: in the Christmas Display (the Adventure, tenth level) the snowball only rolls when two push, and it grows. Two trees to trim: one brings the next letter to a seesaw, the other one jumps on the far end and it flies up, then they trade. Bells need two, the sled steers when both lean. Same story, same order.
 - Skills: writing your own name (little, new), spelling (big, new). A miss shows the letter, a new pick of the same one comes. No timer.
