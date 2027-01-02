@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 2, 2027, the boutique (Joe: putting on clothes was confusing, drag and drop from an elegant shelf)**
+- Done: Dress-Up and the castle closet are one clear picture now. Drag clothes from the shelf onto a plushie, drag them off again. No rope, no mats, no waiting.
+- Protects: sorting by pattern and kind (little), putting clues together (big). Same cards, same steps, a miss still gets its kind reason.
+- Checked in a computer test: dragging on and off, tapping, three cards, Girl and Boy, Done, keys, two and five plushies, a tablet shape, the castle closet. Not on a real phone, not with a friend by code.
+
 **Jan 1, 2027, inside the castle (Joe: any castle door goes in, the exit is the door you came from)**
 - Done: seven rooms behind every castle door in Team Work, Wander, Adventure Village and Forest Nights. This is the first of the big buildings to walk around inside.
 - Skills: place words (little, new); putting two or three clues together (big, comes back). A miss says what you found and what is needed, then the same clue again. Takes no teaching away.
