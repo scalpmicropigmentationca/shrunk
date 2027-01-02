@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, Plush Mountain takes two**
+- Done: in Plush Mountain (the Adventure, eighth level) three big plush friends sit before every climb. Two of you hug the right one, one from each side, and the stairs come up. Jaxon wakes up from three squeezes. The pillow and the rocket steer when both lean, a rocket part needs two. Same story, same order.
+- Skills: feelings (little, new), word parts (big, new). Counting on and big numbers come back in the rocket. A miss says why, the same one comes again. No timer.
+- Checked in a computer test: alone at both levels, the hugs on a small screen, the hugs and the squeezes with one friend by code, also when the friend falls asleep. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, the Bike Aisle takes two**
 - Done: in the Bike Aisle (the Adventure, seventh level) there is a real bike for two again. The front steers, the back rings the bell. The bike waits at every gate: pick one, ring, it opens, then swap seats. Same story, same order, Big Bass is as he was.
 - Skills: the days of the week (little, new), word problems about money (big, new). A miss says why, and a new one of the same kind comes. No timer.

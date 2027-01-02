@@ -43,7 +43,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Following a map to a place | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: walk your own dot to the X |
 | Counting out dollars | Corner Market (in Driving) | built |
 | Days of the week | The Bike Aisle | built, 2 steps (what comes next; then tomorrow and yesterday): stand the bike before the right gate |
-| Weather, feelings, taking turns | | |
+| Feelings | Plush Mountain | built, 2 steps (find the face for the word; then who would say this): hug the right plush friend from both sides |
+| Weather, taking turns | | |
 
 ## Path: big
 | Skill | Game | Status |
@@ -66,7 +67,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Money word problems | The Bike Aisle | built, 3 steps (one step; two steps and change; dollars and cents): stand the bike before the right gate |
 | Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
 | Reading: details | | |
-| Spelling, word parts, sentences, paragraphs | | |
+| Word parts | Plush Mountain | built, 3 steps (un, re, pre; ful, less, er; mis, dis, ness): hug the part that makes the meaning, from both sides |
+| Spelling, sentences, paragraphs | | |
 | Maps: compass directions and distance | Team Work | built |
 | Maps: reading a grid (D3) | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: tap the square, a wrong square says how to get to the right one |
 | California history and maps | | |
