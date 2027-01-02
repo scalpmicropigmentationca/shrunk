@@ -65,6 +65,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Fractions: add with the same bottom number | The Costume Wall | built, 3 steps (fourths and sixths; eighths; tenths and twelfths, and making 1 whole): two ribbons, one from each plushie, make the length it needs |
 | Quarters make a whole; rows times columns | Adventure Village, Forest Nights (quarter hearts, magnet blocks) | started: shown and said when it happens, not tracked yet |
 | Living off grid: food, water, warmth, light, power; what plants need; coins left after buying | Adventure Village (the home you build, the two shops) | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
+| Quarters of a bucket; counting to five; facts about what you dig up | Pirate Beach, in every big land | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
 | Angles in degrees | Sky Mail | built |
 | Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |
 | Money word problems | The Bike Aisle | built, 3 steps (one step; two steps and change; dollars and cents): stand the bike before the right gate |
