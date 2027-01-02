@@ -1,5 +1,12 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 2, 2027, butterflies, flowers and zombie friends (Jade, Joe)**
+- Done: gardens of one color and butterflies in the four big lands. A butterfly comes along with you, bring it to the flowers of its color. Flowers and butterflies on the worms' ice too, only to look at.
+- Done: day zombies are friends now. They put on a flower crown and follow you, up to five. The ones that come at night still attack. Far fewer bursts.
+- Done: the portals in Adventure Village are gone, nobody leaves the game by accident. All games are on the planets as before.
+- Skills: matching colors (little), what a butterfly does for a flower (big), counting to five and how many more make five. Shown and said, not tracked yet; the butterfly facts need the check against the science standards.
+- Checked in a computer test in all four lands. Not on a real phone.
+
 **Jan 2, 2027, the big Wiggle Worms (Joe)**
 - Done: ten times more ice with a small map, twelve other worms, rounds of three minutes. A star appears at random: for ten seconds (thirteen for little kids) you run through everybody and take their beads. A head that touches a side pops, the other one plays on. Three lives; you come back whole and the long body grows back a bead at a time. Every friend by code has their own picture.
 - No new skill, no teaching taken away: eat this color for three stays as it was.

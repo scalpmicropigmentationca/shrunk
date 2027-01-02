@@ -68,6 +68,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Quarters make a whole; rows times columns | Adventure Village, Forest Nights (quarter hearts, magnet blocks) | started: shown and said when it happens, not tracked yet |
 | Living off grid: food, water, warmth, light, power; what plants need; coins left after buying | Adventure Village (the home you build, the two shops) | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
 | Quarters of a bucket; counting to five; facts about what you dig up | Pirate Beach, in every big land | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
+| What a butterfly does for a flower (pollen, nectar, caterpillar); matching colors for the little ones | The gardens, in every big land | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
 | Adding prices, coins left after buying; quarters of a turn; counting down and counting bounces; gravity | The Big Park, the playgrounds and the toy shops, in every big land | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
 | Putting clues together | Dress-Up, and inside any castle | built: no clue is enough alone, together they leave one hiding place |
 | Angles in degrees | Sky Mail | built |

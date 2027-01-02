@@ -21,7 +21,9 @@ var ZC198=[["#9fc48a","#4a9fd8","#d8604a","#7a4a34","#d8a0a4",1],["#a8c88c","#c4
     sti(s*.6-.05,1.45+s*m*.05,.5,.6,.13),sti(s*.6+.06,1.45+s*m*.05,.56,.6,.13)]),
    ...[0,1,2,3].map(i=>d("#7a5040",.66*m+Math.sin(i)*.03,1.1-i*.08,.72,.028,.05,.028))]},
  zk198=v=>zo198({d:K75.u,R:K75.C,T:K75.w,N:K75.N},v);
+// a friend wears a flower crown
+var zf198=v=>[...zk198(v),...[...Array(10)].flatMap((_,i)=>{let a=i*.628,x=Math.sin(a)*.74,z=Math.cos(a)*.64,c=["#ff6f9f","#ffd23d","#ffffff","#b48aff","#ff8f3d"][i%5];return[K75.u(c,x,2.56,z,.19,.15,.19),K75.u(c==="#ffd23d"?"#c9762a":"#ffd23d",x*1.18,2.6,z*1.18,.075)]})];
 // they stroll through the four big lands
-function S198(o,V,t,X){let q=V.q191,L=V.W.big;if(!q?.zo||!L||V.mv)return;
- for(let[i,b]of q.zo.entries()){if(X.dist(b.P)>70||!X.ahead(b.P))continue;let u=b.out||0,m=X.item("zo"+i,"zb"+b.v,()=>K75.I(zk198(b.v)),b.P,0,1),w=b.w*5,sit=b.s==="sit",k=Math.min(1,b.t2*3);
-  X.veh(m,{P:b.P,h:b.h-.04+(u?Math.sin(Math.min(1,u/.8)*Math.PI)*3.4:sit?-.15:Math.abs(Math.sin(w*.5))*.14),f:b.f,pi:u?u*9:sit?-.2:.06,ro:u?u*5:Math.sin(w*.5)*(sit?.2:.1)});let s=1.08*k*(u>.5?Math.max(.01,1-(u-.5)*3.3):1);m.scale.set(s,s*(sit?.9:1+Math.sin(w)*.03),s)}}
+function S198(o,V,t,X){let q=V.q191,L=V.W.big;if(!q?.zo||!L||V.mv||V.ri&&0)return;
+ for(let[i,b]of q.zo.entries()){let fr=b.by!=null;if(fr&&V.ri||X.dist(b.P)>70||!X.ahead(b.P))continue;let m=X.item("zo"+i,(fr?"zf":"zb")+b.v,()=>K75.I(fr?zf198(b.v):zk198(b.v)),b.P,0,1),w=b.w*5,k=Math.min(1,b.t2*3),j=b.hop>0?Math.abs(Math.sin(b.hop*8))*1.1:0;
+  X.veh(m,{P:b.P,h:b.h-.04+j+Math.abs(Math.sin(w*.5))*.14,f:b.f,pi:.06,ro:Math.sin(w*.5+(j?t*9:0))*.1});let s=(fr?.62:1.08)*k;m.scale.set(s,s*(1+Math.sin(w)*.03),s)}}
