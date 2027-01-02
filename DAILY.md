@@ -1,5 +1,13 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 2, 2027, build real houses, the toy box, first person, sounds (Joe and his son)**
+- Done: a new building set in Adventure Village and Forest Nights. Floor, wall, door, window, ceiling, roof, stairs, low wall, in four styles: log cabin, brick house, castle with towers, shipping container. Pick a piece and tap where it goes, or build a whole house with one button. It is free. You walk in, go upstairs and stand on the roof. What was built with the old blocks stays; fire, pot, garden and solar panel are one button away.
+- Done: the toy box in all four big lands: 39 things to put anywhere, turn, make big or small. Cows, gardens, parked cars and friendly zombies can be picked up too.
+- Done: first person view in the four big lands (the eye button). The camera turns with a shorter swipe and stays where you left it.
+- Done: footsteps for every floor, birds, crickets, an owl, water, doors, zombies. Your sound choice is remembered, and a speaker button is in every game. The bag fits every phone shape and scrolls.
+- Protects: counting pieces aloud (little), rows times columns (big, now with floors), tens and ones of the things you place.
+- Checked in a computer test: placing, swapping, undo, four whole houses, walking in and upstairs, first person in three lands, the bag upright and lying down, sound on. Not on a real phone, and nobody has listened to the new sounds.
+
 **Jan 2, 2027, Zombie Garden (Jaxon), no more zoom (Joe)**
 - Done: a new planet, Hygiea. Drag plants into the garden to keep the cover zombies away from the house. A zombie who has had enough puts on flowers, dances and goes home. Plants, sheep and rules are our own.
 - Skills, new and tracked: what a plant needs (little), what roots and leaves do (big). A plant stops, you look, you bring water, light or pull the weeds. A miss says what to look at, then the same plant asks again. The facts still need the check against the science standards.

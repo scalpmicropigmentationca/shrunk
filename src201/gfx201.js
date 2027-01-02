@@ -8,8 +8,8 @@ var FC201=["#ff6f9f","#ffd23d","#5f9ff0","#a47cf0","#ff8f3d","#ffffff"],
 function S201(o,V,t,X){let q=V.q191,F=q?.ja201;if(!F||!V.W.big||V.mv)return;
  F.g.forEach((g,i)=>{if(X.dist(g.P)>85||!X.ahead(g.P))return;let k=Math.min(1,g.t*2),b=g.bl>0?1+Math.sin(Math.min(1,g.bl)*Math.PI*.5)*.32:1,m=X.item("jg"+i,"gd"+g.c,()=>K75.I(gar201(g.c)),g.P,0,1);X.veh(m,{P:g.P,h:g.h-.05,f:g.f,pi:0,ro:Math.sin(t*1.4+i)*.02});m.scale.setScalar(k*b);if(g.bl>0)X.glowAt(g.P,g.h+.3,9+Math.sin(t*3),FC201[g.c])});
  F.b.forEach((b,i)=>{if(X.dist(b.P)>55||!X.ahead(b.P))return;let fl=Math.sin(t*(b.sit?3:15)+i*2)*(b.sit?.5:.85),v={P:b.P,h:b.h,f:b.f,pi:b.sit?0:.15,ro:0};
-  let m=X.item("jb"+i,"bb",()=>K75.I(bod201()),b.P,0,1.6);X.veh(m,v);m.scale.setScalar(b.by!=null?1.05:1.6);
-  for(let s of[-1,1]){let w=X.item("jw"+i+s,"bw"+b.c+s,()=>K75.I(wng201(FC201[b.c],s)),b.P,0,1.6);X.veh(w,{...v,ro:s*(fl+.25)});w.scale.setScalar(b.by!=null?1.05:1.6)}
+  let m=X.item("jb"+i,"bb",()=>K75.I(bod201()),b.P,0,1.6);X.veh(m,v);m.scale.setScalar(b.by!=null?1:1.3);
+  for(let s of[-1,1]){let w=X.item("jw"+i+s,"bw"+b.c+s,()=>K75.I(wng201(FC201[b.c],s)),b.P,0,1.6);X.veh(w,{...v,ro:s*(fl+.25)});w.scale.setScalar(b.by!=null?1:1.3)}
   if(b.by!=null)X.glowAt(b.P,b.h,1.6,FC201[b.c])})}
 // over the worms' ice they only fly for fun
 function W201(i,t,c,see){for(let j=0;j<16;j++){let k=j%22,a=k*2.4,r=Math.sqrt((k+.6)/22)*.86,x=Math.cos(a)*r*66.4+Math.sin(t*.5+j)*4+Math.sin(t*1.3+j*2)*1.3,z=Math.sin(a)*r*39.5+Math.cos(t*.4+j*1.7)*3.4;if(!see(x,z))continue;let y=2.3+Math.sin(t*2+j)*.5,yw=Math.atan2(Math.cos(t*.5+j)*2+Math.cos(t*1.3+j*2)*1.7,-Math.sin(t*.4+j*1.7)*1.4),f=Math.sin(t*15+j*2)*.85,C=FC201[j%6];
