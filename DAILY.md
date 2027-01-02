@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, inside the castle (Joe: any castle door goes in, the exit is the door you came from)**
+- Done: seven rooms behind every castle door in Team Work, Wander, Adventure Village and Forest Nights. This is the first of the big buildings to walk around inside.
+- Skills: place words (little, new); putting two or three clues together (big, comes back). A miss says what you found and what is needed, then the same clue again. Takes no teaching away.
+- Checked in a computer test: in and out of castle doors in all four lands, every room, both levels, two plushies on one phone. Not on a real phone, not with a friend by code, and the voice was not heard.
+- Still owed: insides for the other big buildings.
+
 **Jan 1, 2027, Dig & Discover**
 - Done: digging spots beside nearly every town of Team Work, Wander, Adventure Village and Forest Nights, and one near home. Two dig together: one has the yarn shovel, the other the basket and the lantern. Soft sand, packed yarn, then a last layer that needs three squeezes together. Twelve new treasures (buttons, shells, tiny plush friends, golden stars) with their own page in the collection book. Free, no clock, nothing to lose.
 - Skills: sorting by color (little, new: bring the basket to the bowl of the same color), map steps north, south, east and west (big, new: walk to the next spot). A wrong bowl or turn is explained kindly. Counting out loud and following paw prints, heard but not tracked. No teaching was taken away: the compass clue and the treasure map only wait while somebody digs.

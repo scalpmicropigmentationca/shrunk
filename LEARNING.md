@@ -46,6 +46,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Days of the week | The Bike Aisle | built, 2 steps (what comes next; then tomorrow and yesterday): stand the bike before the right gate |
 | Feelings | Plush Mountain | built, 2 steps (find the face for the word; then who would say this): hug the right plush friend from both sides |
 | Weather | The Costume Aisle | built, 2 steps (the weather is shown; then only a clue): dress the model for it |
+| Place words: on, under, in, behind, next to, in front of | Inside any castle, in the four big lands | built: a jewel hides in every room, the little word says where |
 | Taking turns | The Golden Gate | built, 2 steps (the sign says whose turn; then two turns each, from memory): light the lamps of the bridge |
 
 ## Path: big
@@ -68,6 +69,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Living off grid: food, water, warmth, light, power; what plants need; coins left after buying | Adventure Village (the home you build, the two shops) | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
 | Quarters of a bucket; counting to five; facts about what you dig up | Pirate Beach, in every big land | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
 | Adding prices, coins left after buying; quarters of a turn; counting down and counting bounces; gravity | The Big Park, the playgrounds and the toy shops, in every big land | started: shown and said when it happens, not tracked yet. Needs the check against the science standards |
+| Putting clues together | Dress-Up, and inside any castle | built: no clue is enough alone, together they leave one hiding place |
 | Angles in degrees | Sky Mail | built |
 | Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |
 | Money word problems | The Bike Aisle | built, 3 steps (one step; two steps and change; dollars and cents): stand the bike before the right gate |
