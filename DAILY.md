@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 2, 2027, the big Wiggle Worms (Joe)**
+- Done: ten times more ice with a small map, twelve other worms, rounds of three minutes. A star appears at random: for ten seconds (thirteen for little kids) you run through everybody and take their beads. A head that touches a side pops, the other one plays on. Three lives; you come back whole and the long body grows back a bead at a time. Every friend by code has their own picture.
+- No new skill, no teaching taken away: eat this color for three stays as it was.
+- Checked in a computer test: popping others, popping myself, the star, growing back, the last life, two on one phone, four players, a friend's own picture drawn. Not on a real phone, and no two phones were really joined.
+
 **Jan 2, 2027, more shelves, the cover zombies, and a place for a friend's code (Joe)**
 - Done: the Costume Wall opens on a big lit shelf of 35 costumes, drag and drop. Seven are free from the start, the rest wear a padlock. Sewing is one button away, with the same shape questions. The Mask Shop and Flower Shop have the shelf too, with price tags.
 - Done: the zombies from the cover are in the game: Night Shift (now called Zombie Night Shift on the map), Forest Nights, and the lands with the dinosaurs and the cars. Ten make a round.
