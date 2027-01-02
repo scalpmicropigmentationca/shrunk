@@ -46,6 +46,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Days of the week | The Bike Aisle | built, 2 steps (what comes next; then tomorrow and yesterday): stand the bike before the right gate |
 | Feelings | Plush Mountain | built, 2 steps (find the face for the word; then who would say this): hug the right plush friend from both sides |
 | Weather | The Costume Aisle | built, 2 steps (the weather is shown; then only a clue): dress the model for it |
+| What a plant needs: water, light, room | Zombie Garden | built, 2 steps (the bubble shows it; then only by looking): bring the right tool to the plant that stopped |
 | Place words: on, under, in, behind, next to, in front of | Inside any castle, in the four big lands | built: a jewel hides in every room, the little word says where |
 | Taking turns | The Golden Gate | built, 2 steps (the sign says whose turn; then two turns each, from memory): light the lamps of the bridge |
 
@@ -82,7 +83,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Maps: compass directions and distance | Team Work, digging spots in the four big lands | built. At the digging spots: walk the map, such as 3 steps north and 2 steps east |
 | Maps: reading a grid (D3) | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: tap the square, a wrong square says how to get to the right one |
 | California history and maps | The Golden Gate | built, 3 steps (big moments with years; without years; places from north to south with a map): light the lamp that comes next |
-| Energy, waves, animals, plants, landforms | | |
+| Plants: what roots and leaves do | Zombie Garden | built, 2 steps (from what you see; then from what the roots and leaves do): bring the right tool. Needs the check against the science standards |
+| Energy, waves, animals, landforms | | |
 
 ## Shared parts
 | Part | Status |

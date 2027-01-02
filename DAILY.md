@@ -1,5 +1,11 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 2, 2027, Zombie Garden (Jaxon), no more zoom (Joe)**
+- Done: a new planet, Hygiea. Drag plants into the garden to keep the cover zombies away from the house. A zombie who has had enough puts on flowers, dances and goes home. Plants, sheep and rules are our own.
+- Skills, new and tracked: what a plant needs (little), what roots and leaves do (big). A plant stops, you look, you bring water, light or pull the weeds. A miss says what to look at, then the same plant asks again. The facts still need the check against the science standards.
+- Done: no pinch zoom in the lands, tilting the view stays. The big map can still zoom, and can always go back out.
+- Checked in a computer test: planting, tools right and wrong, the sheep, the hearts, winning. Not on a real phone, not with a friend by code.
+
 **Jan 2, 2027, butterflies, flowers and zombie friends (Jade, Joe)**
 - Done: gardens of one color and butterflies in the four big lands. A butterfly comes along with you, bring it to the flowers of its color. Flowers and butterflies on the worms' ice too, only to look at.
 - Done: day zombies are friends now. They put on a flower crown and follow you, up to five. The ones that come at night still attack. Far fewer bursts.
