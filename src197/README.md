@@ -9,3 +9,5 @@ Joe, 2 Jan 2027: "the putting on clothes is really confusing ... drag and drop a
 * Archived, not deleted: the rope, the mats, the star and the castle rack. `ROPE165=1`.
 
 Build: `python3 patch197.py in.html out.html`, after patch196.
+
+2 Jan 2027, later: the same shelf is now the Costume Wall (it opens on it, sewing is one button away and nothing was taken from it) and the Mask Shop and Flower Shop (`Q76.bout`, the coins-left sum stays). Seven costumes are free from the start, the others wear a padlock until they are won or sewn.

@@ -1,5 +1,12 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 2, 2027, more shelves, the cover zombies, and a place for a friend's code (Joe)**
+- Done: the Costume Wall opens on a big lit shelf of 35 costumes, drag and drop. Seven are free from the start, the rest wear a padlock. Sewing is one button away, with the same shape questions. The Mask Shop and Flower Shop have the shelf too, with price tags.
+- Done: the zombies from the cover are in the game: Night Shift (now called Zombie Night Shift on the map), Forest Nights, and the lands with the dinosaurs and the cars. Ten make a round.
+- Done: "I have a code" on the Invite card in every game. On the planets the Join button is called Enter code.
+- Protects: shapes and ribbons that fit (Costume Wall), taking coins away (shops), counting to ten (little) and how many more make ten (big), heard and seen but not tracked.
+- Checked in a computer test: dragging, tapping, buying, sewing, zombies in all four lands by foot and by car, a forest night, phone and tablet shapes. Not on a real phone, and no two phones were really joined.
+
 **Jan 2, 2027, the boutique (Joe: putting on clothes was confusing, drag and drop from an elegant shelf)**
 - Done: Dress-Up and the castle closet are one clear picture now. Drag clothes from the shelf onto a plushie, drag them off again. No rope, no mats, no waiting.
 - Protects: sorting by pattern and kind (little), putting clues together (big). Same cards, same steps, a miss still gets its kind reason.
