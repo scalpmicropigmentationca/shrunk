@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Costume Aisle takes two**
+- Done: in the Costume Aisle (the Adventure, ninth level) there is a fitting room, three times. One of you hops through the hats, the other one through the coats. Both right? To the mat together: ta-da. The flight past the Queen of Fans steers when both lean. Same story, same order.
+- Skills: weather and what we wear (little, new), reading details (big, new). A miss says which half and why, the same one goes on. No timer.
+- Checked in a computer test: alone at both levels, on a small screen, and the fitting room with one friend by code, also when the friend falls asleep. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, Plush Mountain takes two**
 - Done: in Plush Mountain (the Adventure, eighth level) three big plush friends sit before every climb. Two of you hug the right one, one from each side, and the stairs come up. Jaxon wakes up from three squeezes. The pillow and the rocket steer when both lean, a rocket part needs two. Same story, same order.
 - Skills: feelings (little, new), word parts (big, new). Counting on and big numbers come back in the rocket. A miss says why, the same one comes again. No timer.

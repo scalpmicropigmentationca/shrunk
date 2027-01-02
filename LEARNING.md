@@ -44,7 +44,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Counting out dollars | Corner Market (in Driving) | built |
 | Days of the week | The Bike Aisle | built, 2 steps (what comes next; then tomorrow and yesterday): stand the bike before the right gate |
 | Feelings | Plush Mountain | built, 2 steps (find the face for the word; then who would say this): hug the right plush friend from both sides |
-| Weather, taking turns | | |
+| Weather | The Costume Aisle | built, 2 steps (the weather is shown; then only a clue): dress the model for it |
+| Taking turns | | |
 
 ## Path: big
 | Skill | Game | Status |
@@ -67,7 +68,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Money: pay the exact price, make change | Corner Market (in Driving) | built, 3 steps: quarters; nickels and dimes; change |
 | Money word problems | The Bike Aisle | built, 3 steps (one step; two steps and change; dollars and cents): stand the bike before the right gate |
 | Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
-| Reading: details | | |
+| Reading: details | The Costume Aisle | built, 3 steps (two facts; with something that is not it; in a longer story): dress the model the way the story says |
 | Word parts | Plush Mountain | built, 3 steps (un, re, pre; ful, less, er; mis, dis, ness): hug the part that makes the meaning, from both sides |
 | Spelling, sentences, paragraphs | | |
 | Maps: compass directions and distance | Team Work | built |
