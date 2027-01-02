@@ -1,0 +1,14 @@
+// the Christmas Display for two (src180): the snowball that grows, the tree, three letter ornaments and a seesaw
+function G180(e,i,t,k,y){let W=e.W,p0=e.p[0];if(!W)return;
+ for(let f of W.sn180||[]){if(Math.abs(f.z1-p0.z)>50)continue;let on=W.steps[e.R.s]===f,dn=e.R.s>f.si,n=f.at.length-1,g=dn?n:on?f.g180=(f.g180||0)+((f.k||0)-(f.g180||0))*.08:0,u=dn?1:on&&f.in?Math.min(1,f.in):0,s=.5+.5*g/n,r=1.95*s,x=dn?0:f.bx??f.at[0][0],z=dn?f.z1-.4:f.bz??f.at[0][1];if(u){x*=1-u;z+=(f.z1-.4-z)*u}
+  let b=i("sb180"+f.si,"sb180",()=>I([d("#f6fbff",0,0,0,1.95),...Array.from({length:12},(e,t)=>d("#dfeefc",Math.cos(t*2.4)*1.62,Math.sin(t*1.7)*1.52,Math.sin(t*2.4)*1.42,.42))]));b.position.set(x,f.y+r*(1-u)+2.85*u+Math.sin(u*P)*1.6,z);b.scale.setScalar(s);if(!dn)b.rotation.set(b.rotation.x+(f.vz||0)*.01,0,b.rotation.z-(f.vx||0)*.01);if(on&&!f.in)y(f.bx,f.y,f.bz,"#ffe04d",0,1+r)}
+ for(let f of W.tr180||[]){if(Math.abs(f.z-p0.z)>50)continue;let on=W.steps[e.R.s]===f,dn=e.R.s>f.si,q=f.q180,u=dn?(f.dt180=Math.min(1,(f.dt180||0)+.008)):0,ok=f.ok||0,X=f.sx*u,Z=f.z-6.4,key=f.si,m=i("xt180"+key,"xt180",()=>Nt.tree().clone().scale(3.5,3.5,3.5));m.position.set(X,f.y,Z);m.scale.setScalar(1+(ok?Math.sin(ok*9)*.03:0));m.rotation.y=ok?ok*1.6:0;
+  // what hangs there already: one ornament for every letter, then the lights
+  let n=q?q.n:0;if(dn)n=q?q.bl.length:0;for(let j=0;j<n;j++){let a=j*1.25-1.5,h=1.9+j*.62,r=2.5-j*.3;i("hg180"+key+j,"ob180"+j%3,()=>I(OB180(j%3))).position.set(X+Math.sin(a)*r,f.y+h,Z+Math.abs(Math.cos(a))*r+.3);i("hg180"+key+j,"ob180"+j%3).scale.setScalar(.5)}
+  if(ok||dn)for(let j=0;j<14;j++){let a=j*.9+(ok?ok*2:0),h=1.2+j*.42,r=2.9-j*.17;k(Pt.glow,X+Math.sin(a)*r,f.y+h,Z+Math.abs(Math.cos(a))*r+.5,.55,1,.55,0,0,0,["#ffd23d","#ff8fa8","#8fe0ff","#a8f0b0"][j%4])}
+  if(dn||!q)continue;
+  let F=q.fl,tl=F?Math.max(-1,1-F.t*6)*(q.f?-1:1):q.ld?(q.f?-1:1):q.tl||0;q.tl=F?tl:q.ld?tl:tl*.96;
+  i("sw180"+key,"sw180",()=>I([$("#8e3a2a",0,.5,0,.95,1),R("#e0a63f",0,.95,0,.16,.16,1.7,[P/2,0,0])])).position.set(0,f.y,f.z+2.2);let pl=i("pl180"+key,"pl180",()=>I([T("#eeddce",0,0,0,7.6,.2,1.3,[0,0,0],.08),R("#e07a4e",-3.1,.14,0,.92,.96,.16),R("#3b9aa3",3.1,.14,0,.92,.96,.16),...[-1.6,-.8,0,.8,1.6].map(x=>T("#c9902f",x,.12,0,.12,.05,1,[0,0,0],.02))]));pl.position.set(0,f.y+.75,f.z+2.2);pl.rotation.z=(q.tl||0)*.19;
+  if(!ok)[0,1,2].forEach(j=>{let o=q.o[j];if(!o)return;let b=i("op180"+key+j,"ob180"+j,()=>I(OB180(j))),p=window.ps180(f,j);b.position.set(p[0],p[1]+(j===q.h||q.T<0?0:Math.abs(Math.sin(t*2+j))*.12),p[2]);b.scale.setScalar(q.T<0?Math.max(.01,1+q.T/.5):1);b.rotation.set(0,0,Math.sin(t*1.7+j)*.1)});
+  if(on&&!ok)[0,1].forEach(j=>k(Pt.glow,j?3.1:-3.1,f.y+.3,f.z+2.3,3.2,1,3.2,0,0,0,j===q.f?"#ffb84d":"#8fe0ff"))}}
+function OB180(j){let c=["#d9402e","#e0a63f","#2b8a94"][j];return[d(c,0,0,0,1),N("#fff6e6",0,-.42,0,.9,.06,[P/2,0,0]),N("#fff6e6",0,.42,0,.9,.06,[P/2,0,0]),R("#ffd23d",0,1.02,0,.24,.26,.24),N("#ffd23d",0,1.26,0,.14,.045)]}

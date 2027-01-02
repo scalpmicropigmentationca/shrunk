@@ -28,7 +28,7 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Clap the beats (syllables) in a word | The Sports Aisle | built, 2 steps (1 to 3 beats with a drum and dots; then 2 to 4 without): jump once for every beat, then throw through the word with that many |
 | Blend three-letter words | ABC Garden, the Sound Zipper | built, 3 steps: pull a zipper past three letters, each says its sound, then run to the word they make |
 | Common words | Bedtime Book | built: find the word on each page of a new random story |
-| Writing your name | | |
+| Writing your name | The Christmas Display | built, 2 steps (copy it; then from your head): hang the letters on the tree in order. Writing by hand is not built |
 | Count to 10, 20, 100; how many | Plushie Brawl, Survival (bring the basket exactly as many buttons as it asks for), Plushie Kitchen (scoops), Forest Nights (cave stones, counting on up to 20) | built to 10: the charge move counts up to the bot's number |
 | Counting on: what comes next, to 20, then to 100 | The RC Racetrack | built, 2 steps: lean together and drive through the gate with the next number |
 | Measure by counting blocks, 1 to 10 | Snip & Bridge | built |
@@ -70,7 +70,8 @@ No child's name, age or grade goes in this file. Skills are in our own words. Th
 | Reading: main idea, new words | Bedtime Book | built: find the word that means..., then what the whole story was about |
 | Reading: details | The Costume Aisle | built, 3 steps (two facts; with something that is not it; in a longer story): dress the model the way the story says |
 | Word parts | Plush Mountain | built, 3 steps (un, re, pre; ful, less, er; mis, dis, ness): hug the part that makes the meaning, from both sides |
-| Spelling, sentences, paragraphs | | |
+| Spelling | The Christmas Display | built, 3 steps (short words; silent and double letters; tricky ones), with a clue: hang the missing letters |
+| Sentences, paragraphs | | |
 | Maps: compass directions and distance | Team Work | built |
 | Maps: reading a grid (D3) | Team Work, Wander, Adventure Village, Forest Nights (treasure hunt) | built: tap the square, a wrong square says how to get to the right one |
 | California history and maps | | |

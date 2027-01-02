@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the Christmas Display takes two**
+- Done: in the Christmas Display (the Adventure, tenth level) the snowball only rolls when two push, and it grows. Two trees to trim: one brings the next letter to a seesaw, the other one jumps on the far end and it flies up, then they trade. Bells need two, the sled steers when both lean. Same story, same order.
+- Skills: writing your own name (little, new), spelling (big, new). A miss shows the letter, a new pick of the same one comes. No timer.
+- Checked in a computer test: alone at both levels, the tree on a small screen, the snowball and the tree with one friend by code, also when the friend falls asleep. Not on a real phone, not with three or four players, and the voice was not heard.
+
 **Jan 1, 2027, the Costume Aisle takes two**
 - Done: in the Costume Aisle (the Adventure, ninth level) there is a fitting room, three times. One of you hops through the hats, the other one through the coats. Both right? To the mat together: ta-da. The flight past the Queen of Fans steers when both lean. Same story, same order.
 - Skills: weather and what we wear (little, new), reading details (big, new). A miss says which half and why, the same one goes on. No timer.
