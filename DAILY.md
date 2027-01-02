@@ -1,5 +1,10 @@
 # Daily log (newest first, last 30 days)
 
+**Jan 1, 2027, the ending, polished**
+- Done: the last place, the Checkout, can be finished alone again. The partner walked behind you and never took his own spot: now he holds the button, boosts you up, rings the far bell and holds on to the star with you. Opening the game right there works again. In the photo the star is between the two who share it. Nothing new, same story.
+- Skills: none, this is a fix. No teaching was taken away.
+- Checked in a computer test: the whole Checkout alone as either kid, and with one friend by code, also when the friend falls asleep; the ending scene, the photo and the end screen. Not on a real phone, not with three or four players, and the voice and the music were not heard.
+
 **Jan 1, 2027, the Bay Bridges take two**
 - Done: in the Golden Gate (the Adventure, eleventh level) two of you light the bridge: one holds the light, one stands on the blue mat and says go, then you trade, and the fog rolls back. Later the same with paper lanterns, backwards. Two ring for the cable car and for the ladder; cable car, dragon and paper boat steer when both lean. Same story, same order.
 - Skills: taking turns (little, new), California in order and on the map (big, new). Counting on and big numbers come back on the paper boat. A miss says why, the same row comes again. No timer.
